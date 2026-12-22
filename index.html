@@ -4,50 +4,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন</title>
-
 <meta name="description" content="এ বি সমিতি ২০১২ - বন্ধুত্ব, সম্মিলিত সঞ্চয় ও আর্থিক স্বচ্ছতার একটি সম্মিলিত উদ্যোগ।">
 
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 
+<style>
 :root{
   --primary:#102c60;
-  --primary-light:#0756b5;
+  --blue:#0756b5;
   --green:#087c70;
   --green-dark:#056357;
-  --background:#f4f7fc;
+  --bg:#f4f7fc;
   --text:#172b4d;
   --muted:#748198;
-  --white:#ffffff;
+  --white:#fff;
 }
 
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
+*{margin:0;padding:0;box-sizing:border-box}
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth}
 
 body{
   font-family:'Hind Siliguri',sans-serif;
-  background:var(--background);
+  background:var(--bg);
   color:var(--text);
 }
 
 /* HEADER */
 
 header{
-  background:var(--white);
-  padding:17px 7%;
+  background:#fff;
+  padding:15px 7%;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  box-shadow:0 3px 20px rgba(0,0,0,.04);
+  box-shadow:0 3px 20px rgba(0,0,0,.05);
 }
 
 .logo{
@@ -57,9 +49,9 @@ header{
 }
 
 .logo-icon{
-  width:49px;
-  height:49px;
-  background:linear-gradient(135deg,#0756b5,#102c60);
+  width:48px;
+  height:48px;
+  background:linear-gradient(135deg,var(--blue),var(--primary));
   color:white;
   border-radius:14px;
   display:grid;
@@ -68,29 +60,87 @@ header{
   font-weight:700;
 }
 
-.logo h3{
-  font-size:19px;
-  color:var(--primary);
-}
-
-.logo small{
-  color:var(--muted);
-  font-size:12px;
-}
+.logo h3{font-size:19px;color:var(--primary)}
+.logo small{color:var(--muted);font-size:12px}
 
 .header-tag{
   color:var(--green);
   background:#e8f7f2;
-  padding:8px 16px;
+  padding:7px 15px;
   border-radius:30px;
   font-size:13px;
 }
 
-/* HERO SECTION */
+/* 12 FRIENDS SECTION */
+
+.friends-section{
+  max-width:1100px;
+  margin:38px auto 0;
+  padding:0 25px;
+  text-align:center;
+}
+
+.friends-box{
+  background:linear-gradient(135deg,#102c60,#0756b5);
+  border-radius:22px;
+  padding:28px 20px;
+  color:#fff;
+  box-shadow:0 12px 30px rgba(16,44,96,.13);
+}
+
+.friends-box h2{
+  font-size:27px;
+  margin-bottom:5px;
+}
+
+.friends-box p{
+  color:#d6e7ff;
+  font-size:14px;
+  margin-bottom:22px;
+}
+
+.friends-grid{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:12px;
+  max-width:850px;
+  margin:auto;
+}
+
+.friend{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:7px;
+}
+
+.friend-avatar{
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:rgba(255,255,255,.16);
+  border:2px solid rgba(255,255,255,.65);
+  display:grid;
+  place-items:center;
+  font-size:27px;
+  transition:.3s;
+}
+
+.friend:hover .friend-avatar{
+  transform:translateY(-5px);
+  background:rgba(255,255,255,.28);
+}
+
+.friend span{
+  font-size:11px;
+  color:#e3edff;
+}
+
+/* HERO */
 
 .hero{
-  max-width:1200px;
-  margin:65px auto;
+  max-width:1150px;
+  margin:55px auto;
   padding:0 25px;
   display:grid;
   grid-template-columns:1.15fr .85fr;
@@ -102,33 +152,29 @@ header{
   color:var(--green);
   font-weight:600;
   font-size:15px;
-  margin-bottom:17px;
+  margin-bottom:15px;
 }
 
 .hero h1{
-  font-size:clamp(36px,5vw,58px);
+  font-size:clamp(36px,5vw,56px);
   line-height:1.35;
   color:var(--primary);
-  margin-bottom:18px;
+  margin-bottom:17px;
 }
 
-.hero h1 span{
-  color:var(--green);
-}
+.hero h1 span{color:var(--green)}
 
 .hero p{
   color:var(--muted);
-  font-size:17px;
+  font-size:16px;
   line-height:1.9;
   max-width:550px;
 }
 
-/* BUTTON */
-
 .cta{
   display:inline-block;
-  margin-top:28px;
-  padding:15px 27px;
+  margin-top:25px;
+  padding:14px 25px;
   background:var(--green);
   color:white;
   border-radius:10px;
@@ -147,10 +193,10 @@ header{
 
 .hero-card{
   background:linear-gradient(145deg,#102c60,#0756b5);
-  border-radius:26px;
-  padding:43px 32px;
+  border-radius:25px;
+  padding:40px 30px;
   color:white;
-  box-shadow:0 20px 45px rgba(16,44,96,.2);
+  box-shadow:0 18px 40px rgba(16,44,96,.18);
   position:relative;
   overflow:hidden;
 }
@@ -158,8 +204,8 @@ header{
 .hero-card:after{
   content:"";
   position:absolute;
-  width:230px;
-  height:230px;
+  width:220px;
+  height:220px;
   border:1px solid rgba(255,255,255,.15);
   border-radius:50%;
   right:-90px;
@@ -167,37 +213,19 @@ header{
 }
 
 .hero-card .symbol{
-  font-size:48px;
-  margin-bottom:20px;
+  font-size:45px;
+  margin-bottom:15px;
 }
 
 .hero-card h2{
-  font-size:28px;
-  margin-bottom:12px;
+  font-size:27px;
+  margin-bottom:10px;
 }
 
 .hero-card p{
   color:#d8e7ff;
   font-size:15px;
   line-height:1.9;
-}
-
-/* SECTION TITLE */
-
-.section-title{
-  text-align:center;
-  margin-bottom:30px;
-}
-
-.section-title h2{
-  color:var(--primary);
-  font-size:30px;
-  margin-bottom:8px;
-}
-
-.section-title p{
-  color:var(--muted);
-  font-size:15px;
 }
 
 /* FEATURES */
@@ -212,9 +240,9 @@ header{
 }
 
 .feature{
-  background:white;
-  border-radius:18px;
-  padding:30px 23px;
+  background:#fff;
+  border-radius:17px;
+  padding:27px 22px;
   border:1px solid #e9eef5;
   transition:.3s;
 }
@@ -225,14 +253,14 @@ header{
 }
 
 .feature .icon{
-  font-size:30px;
-  margin-bottom:13px;
+  font-size:29px;
+  margin-bottom:12px;
 }
 
 .feature h3{
   color:var(--primary);
   font-size:19px;
-  margin-bottom:9px;
+  margin-bottom:8px;
 }
 
 .feature p{
@@ -241,155 +269,162 @@ header{
   line-height:1.8;
 }
 
-/* CONTACT */
+/* SECTION TITLE */
+
+.section-title{
+  text-align:center;
+  margin-bottom:22px;
+}
+
+.section-title h2{
+  color:var(--primary);
+  font-size:27px;
+}
+
+.section-title p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* COMPACT CONTACT */
 
 .contact-section{
-  max-width:1100px;
-  margin:65px auto;
+  max-width:900px;
+  margin:60px auto 50px;
   padding:0 25px;
 }
 
-.contact-card{
-  background:white;
-  border:1px solid #e9eef5;
-  border-radius:22px;
-  padding:40px 20px;
-  text-align:center;
-  box-shadow:0 8px 30px rgba(0,0,0,.04);
+.contact-bar{
+  background:#fff;
+  border:1px solid #e7edf5;
+  border-radius:14px;
+  padding:17px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  box-shadow:0 5px 18px rgba(0,0,0,.035);
+}
+
+.contact-person{
+  display:flex;
+  align-items:center;
+  gap:12px;
 }
 
 .contact-icon{
-  width:65px;
-  height:65px;
-  margin:0 auto 18px;
+  width:42px;
+  height:42px;
+  border-radius:11px;
   background:#e8f7f2;
   color:var(--green);
-  border-radius:50%;
   display:grid;
   place-items:center;
-  font-size:29px;
-}
-
-.contact-card h2{
-  color:var(--primary);
-  font-size:27px;
-  margin-bottom:10px;
-}
-
-.contact-card p{
-  color:var(--muted);
-  margin-bottom:20px;
-  font-size:15px;
-}
-
-.contact-card h3{
-  color:var(--primary);
   font-size:21px;
-  margin-bottom:7px;
+}
+
+.contact-person h3{
+  color:var(--primary);
+  font-size:16px;
+}
+
+.contact-person small{
+  color:var(--muted);
+  font-size:12px;
+}
+
+.contact-right{
+  display:flex;
+  align-items:center;
+  gap:15px;
 }
 
 .contact-number{
-  display:inline-block;
   color:var(--green);
-  font-size:22px;
+  font-size:16px;
   font-weight:700;
   text-decoration:none;
 }
 
-.contact-number:hover{
-  color:var(--green-dark);
-}
-
 .call-button{
-  display:inline-block;
-  margin-top:18px;
-  padding:12px 25px;
   background:var(--green);
-  color:white;
-  border-radius:9px;
+  color:#fff;
   text-decoration:none;
+  padding:9px 17px;
+  border-radius:8px;
+  font-size:13px;
   font-weight:600;
   transition:.3s;
 }
 
-.call-button:hover{
-  background:var(--green-dark);
-}
+.call-button:hover{background:var(--green-dark)}
 
 /* FOOTER */
 
 footer{
   text-align:center;
-  padding:30px 15px;
+  padding:25px 15px;
   background:var(--primary);
   color:#dce8f8;
-  font-size:14px;
+  font-size:13px;
   line-height:2;
 }
 
-footer span{
-  color:#66d8c2;
-}
+footer span{color:#66d8c2}
+footer .tagline{color:#b8cce8;font-size:12px}
 
-footer .tagline{
-  color:#b8cce8;
-  font-size:13px;
-}
-
-/* MOBILE RESPONSIVE */
+/* MOBILE */
 
 @media(max-width:750px){
 
-  header{
-    padding:14px 5%;
+  header{padding:13px 5%}
+  .header-tag{display:none}
+  .logo h3{font-size:17px}
+
+  .friends-section{margin-top:25px;padding:0 15px}
+  .friends-box{padding:24px 12px}
+  .friends-box h2{font-size:23px}
+  .friends-grid{
+    grid-template-columns:repeat(4,1fr);
+    gap:17px 8px;
   }
 
-  .header-tag{
-    display:none;
-  }
-
-  .logo h3{
-    font-size:17px;
+  .friend-avatar{
+    width:48px;
+    height:48px;
+    font-size:25px;
   }
 
   .hero{
     grid-template-columns:1fr;
     margin:38px auto;
-    gap:28px;
+    gap:25px;
   }
 
-  .hero h1{
-    font-size:38px;
-  }
-
-  .hero p{
-    font-size:15px;
-  }
-
-  .hero-card{
-    padding:32px 25px;
-  }
+  .hero h1{font-size:37px}
+  .hero p{font-size:15px}
+  .hero-card{padding:30px 25px}
 
   .features{
     grid-template-columns:1fr;
     margin:45px auto;
   }
 
-  .section-title h2{
-    font-size:25px;
+  .contact-section{margin:45px auto}
+  .contact-bar{
+    flex-direction:column;
+    align-items:stretch;
+    padding:17px;
+    gap:13px;
   }
 
-  .contact-section{
-    margin:45px auto;
+  .contact-right{
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
   }
 
-  .contact-card{
-    padding:32px 17px;
-  }
-
-  .contact-number{
-    font-size:20px;
-  }
+  .contact-number{font-size:15px}
 }
 
 </style>
@@ -400,36 +435,54 @@ footer .tagline{
 <!-- HEADER -->
 
 <header>
-
   <div class="logo">
-
     <div class="logo-icon">AB</div>
-
     <div>
       <h3>এ বি সমিতি ২০১২</h3>
       <small>বন্ধুত্বের বন্ধন</small>
     </div>
-
   </div>
 
   <div class="header-tag">
     একসাথে এগিয়ে যাওয়ার প্রত্যয়
   </div>
-
 </header>
 
+<main>
+
+<!-- 12 FRIENDS -->
+
+<section class="friends-section">
+  <div class="friends-box">
+
+    <h2>১২ বন্ধু, এক বন্ধন ❤️</h2>
+    <p>বন্ধুত্ব থেকে শুরু, ঐক্য ও বিশ্বাসে আমাদের পথচলা</p>
+
+    <div class="friends-grid">
+
+      <div class="friend"><div class="friend-avatar">👨🏻</div><span>বন্ধু ০১</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏽</div><span>বন্ধু ০২</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏼</div><span>বন্ধু ০৩</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏾</div><span>বন্ধু ০৪</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏻‍🦱</div><span>বন্ধু ০৫</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏽‍🦱</div><span>বন্ধু ০৬</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏼‍🦰</div><span>বন্ধু ০৭</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏿</div><span>বন্ধু ০৮</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏻‍🦰</div><span>বন্ধু ০৯</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏽‍🦰</div><span>বন্ধু ১০</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏼‍🦱</div><span>বন্ধু ১১</span></div>
+      <div class="friend"><div class="friend-avatar">👨🏾‍🦱</div><span>বন্ধু ১২</span></div>
+
+    </div>
+  </div>
+</section>
 
 <!-- HERO -->
-
-<main>
 
 <section class="hero">
 
   <div>
-
-    <div class="welcome">
-      ✦ স্বাগতম আমাদের ওয়েবসাইটে
-    </div>
+    <div class="welcome">✦ স্বাগতম আমাদের ওয়েবসাইটে</div>
 
     <h1>
       একসাথে গড়ি<br>
@@ -445,115 +498,74 @@ footer .tagline{
 
     <a class="cta"
        href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec">
-
        ওয়েব অ্যাপে প্রবেশ করুন →
-
     </a>
-
   </div>
 
-
   <div class="hero-card">
-
     <div class="symbol">✦</div>
-
     <h2>বন্ধুত্বের বন্ধন</h2>
-
     <p>
       বিশ্বাস, ঐক্য ও সহযোগিতার মাধ্যমে
       আমাদের সম্মিলিত পথচলা।
       একসাথে সঞ্চয়, একসাথে সমৃদ্ধি।
     </p>
-
   </div>
 
 </section>
-
 
 <!-- FEATURES -->
 
 <section class="features">
 
   <div class="feature">
-
     <div class="icon">🤝</div>
-
     <h3>ঐক্য ও বন্ধুত্ব</h3>
-
-    <p>
-      পারস্পরিক বিশ্বাস ও সহযোগিতায়
-      আমাদের সম্মিলিত পথচলা।
-    </p>
-
+    <p>পারস্পরিক বিশ্বাস ও সহযোগিতায় আমাদের সম্মিলিত পথচলা।</p>
   </div>
 
-
   <div class="feature">
-
     <div class="icon">💰</div>
-
     <h3>সম্মিলিত সঞ্চয়</h3>
-
-    <p>
-      সুশৃঙ্খল সঞ্চয় ও পরিকল্পিত
-      আর্থিক ব্যবস্থাপনা।
-    </p>
-
+    <p>সুশৃঙ্খল সঞ্চয় ও পরিকল্পিত আর্থিক ব্যবস্থাপনা।</p>
   </div>
 
-
   <div class="feature">
-
     <div class="icon">📊</div>
-
     <h3>স্বচ্ছ হিসাব</h3>
-
-    <p>
-      হিসাবের স্বচ্ছতা ও দায়িত্বশীল
-      ব্যবস্থাপনায় আমাদের অঙ্গীকার।
-    </p>
-
+    <p>হিসাবের স্বচ্ছতা ও দায়িত্বশীল ব্যবস্থাপনায় আমাদের অঙ্গীকার।</p>
   </div>
 
 </section>
-
 
 <!-- CONTACT -->
 
 <section class="contact-section">
 
   <div class="section-title">
-
-    <h2>যোগাযোগ করুন</h2>
-
-    <p>
-      যেকোনো প্রয়োজনে আমাদের সঙ্গে যোগাযোগ করুন।
-    </p>
-
+    <h2>যোগাযোগ</h2>
+    <p>প্রয়োজনে আমাদের সঙ্গে যোগাযোগ করুন</p>
   </div>
 
+  <div class="contact-bar">
 
-  <div class="contact-card">
+    <div class="contact-person">
+      <div class="contact-icon">☎</div>
+      <div>
+        <h3>Abdul Mazed</h3>
+        <small>এ বি সমিতি ২০১২</small>
+      </div>
+    </div>
 
-    <div class="contact-icon">☎</div>
+    <div class="contact-right">
+      <a class="contact-number" href="tel:+8801866416007">
+        +8801866416007
+      </a>
 
-    <h3>Abdul Mazed</h3>
-
-    <a class="contact-number"
-       href="tel:+8801866416007">
-
-       +8801866416007
-
-    </a>
-
-    <br>
-
-    <a class="call-button"
-       href="tel:+8801866416007">
-
-       ☎ কল করুন
-
-    </a>
+      <a class="call-button" href="tel:+8801866416007">
+        ☎ কল করুন
+      </a>
+    </div>
 
   </div>
 
@@ -561,19 +573,11 @@ footer .tagline{
 
 </main>
 
-
 <!-- FOOTER -->
 
 <footer>
-
-  <div>
-    © 2025 <span>এ বি সমিতি ২০১২</span>
-  </div>
-
-  <div class="tagline">
-    বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা
-  </div>
-
+  <div>© 2026 <span>এ বি সমিতি ২০১২</span></div>
+  <div class="tagline">বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা</div>
 </footer>
 
 </body>
