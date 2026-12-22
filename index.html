@@ -4,106 +4,120 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন</title>
 <meta name="description" content="এ বি সমিতি ২০১২ - বন্ধুত্ব, সম্মিলিত সঞ্চয় ও আর্থিক স্বচ্ছতার একটি সম্মিলিত উদ্যোগ।">
 
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root{
-  --primary:#102c60;
+  --primary:#092d67;
   --blue:#0756b5;
-  --green:#087c70;
-  --green-dark:#056357;
-  --bg:#f4f7fc;
-  --text:#172b4d;
-  --muted:#748198;
+  --green:#07834f;
+  --green-dark:#05683f;
+  --bg:#eef5ff;
+  --text:#152d53;
+  --muted:#667995;
   --white:#fff;
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
 
-html{scroll-behavior:smooth}
-
 body{
   font-family:'Hind Siliguri',sans-serif;
-  background:var(--bg);
+  background:linear-gradient(180deg,#f7fbff,#eaf3ff);
   color:var(--text);
 }
+
+img{max-width:100%;display:block}
+a{text-decoration:none}
 
 /* HEADER */
 
 header{
   background:#fff;
-  padding:15px 7%;
+  padding:13px 4%;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  box-shadow:0 3px 20px rgba(0,0,0,.05);
+  box-shadow:0 3px 20px rgba(0,0,0,.06);
 }
 
 .logo{
   display:flex;
   align-items:center;
-  gap:12px;
+  gap:13px;
 }
 
 .logo-icon{
-  width:48px;
-  height:48px;
-  background:linear-gradient(135deg,var(--blue),var(--primary));
-  color:white;
-  border-radius:14px;
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#0756b5,#092d67);
+  border:4px solid #e4f0ff;
   display:grid;
   place-items:center;
-  font-size:19px;
-  font-weight:700;
+  color:white;
+  font-size:21px;
+  font-weight:800;
 }
 
-.logo h3{font-size:19px;color:var(--primary)}
-.logo small{color:var(--muted);font-size:12px}
+.logo h3{
+  font-size:22px;
+  color:var(--primary);
+}
 
-.header-tag{
-  color:var(--green);
-  background:#e8f7f2;
-  padding:7px 15px;
-  border-radius:30px;
+.logo small{
+  color:var(--muted);
   font-size:13px;
 }
 
-/* 12 FRIENDS SECTION */
+.header-tag{
+  background:#e3f7ee;
+  color:var(--green-dark);
+  padding:10px 22px;
+  border-radius:30px;
+  font-weight:700;
+  font-size:15px;
+}
+
+/* FRIENDS */
 
 .friends-section{
-  max-width:1100px;
-  margin:38px auto 0;
-  padding:0 25px;
-  text-align:center;
+  max-width:1500px;
+  margin:15px auto 0;
+  padding:0 18px;
 }
 
 .friends-box{
-  background:linear-gradient(135deg,#102c60,#0756b5);
-  border-radius:22px;
-  padding:28px 20px;
-  color:#fff;
-  box-shadow:0 12px 30px rgba(16,44,96,.13);
+  background:linear-gradient(120deg,#06316f,#0756b5);
+  border:2px solid #b5d7ff;
+  border-radius:23px;
+  padding:22px 18px;
+  color:white;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(9,45,103,.17);
 }
 
 .friends-box h2{
-  font-size:27px;
-  margin-bottom:5px;
+  font-size:30px;
+  margin-bottom:2px;
 }
 
+.friends-box h2 span{color:#ffe54d}
+
 .friends-box p{
-  color:#d6e7ff;
-  font-size:14px;
-  margin-bottom:22px;
+  color:#d8eaff;
+  font-size:15px;
+  margin-bottom:19px;
 }
 
 .friends-grid{
   display:grid;
-  grid-template-columns:repeat(12,1fr);
+  grid-template-columns:repeat(12,minmax(0,1fr));
   gap:12px;
-  max-width:850px;
+  max-width:1250px;
   margin:auto;
 }
 
@@ -112,118 +126,153 @@ header{
   flex-direction:column;
   align-items:center;
   gap:7px;
+  min-width:0;
 }
 
-.friend-avatar{
-  width:52px;
-  height:52px;
+.friend img{
+  width:76px;
+  height:76px;
   border-radius:50%;
-  background:rgba(255,255,255,.16);
-  border:2px solid rgba(255,255,255,.65);
-  display:grid;
-  place-items:center;
-  font-size:27px;
+  object-fit:cover;
+  border:3px solid white;
+  box-shadow:0 3px 12px rgba(0,0,0,.2);
   transition:.3s;
+  background:#dbe8f8;
 }
 
-.friend:hover .friend-avatar{
-  transform:translateY(-5px);
-  background:rgba(255,255,255,.28);
+.friend img:hover{
+  transform:translateY(-5px) scale(1.05);
 }
 
 .friend span{
-  font-size:11px;
-  color:#e3edff;
+  font-size:13px;
+  color:white;
+  font-weight:600;
 }
 
 /* HERO */
 
 .hero{
-  max-width:1150px;
-  margin:55px auto;
+  max-width:1500px;
+  margin:30px auto 25px;
   padding:0 25px;
   display:grid;
-  grid-template-columns:1.15fr .85fr;
-  gap:45px;
+  grid-template-columns:1fr 1.5fr .75fr;
+  gap:20px;
   align-items:center;
 }
 
 .welcome{
-  color:var(--green);
-  font-weight:600;
+  display:inline-block;
+  color:white;
+  background:var(--green);
+  padding:8px 17px;
+  border-radius:30px;
   font-size:15px;
-  margin-bottom:15px;
+  font-weight:700;
+  margin-bottom:18px;
 }
 
 .hero h1{
-  font-size:clamp(36px,5vw,56px);
-  line-height:1.35;
   color:var(--primary);
-  margin-bottom:17px;
+  font-size:clamp(34px,3.2vw,49px);
+  line-height:1.3;
+  margin-bottom:15px;
+  font-weight:800;
 }
 
 .hero h1 span{color:var(--green)}
 
-.hero p{
-  color:var(--muted);
+.hero-text p{
+  color:#455b7b;
   font-size:16px;
   line-height:1.9;
-  max-width:550px;
 }
 
 .cta{
   display:inline-block;
-  margin-top:25px;
-  padding:14px 25px;
-  background:var(--green);
+  margin-top:20px;
+  background:linear-gradient(135deg,#078b55,#056a40);
   color:white;
-  border-radius:10px;
-  text-decoration:none;
-  font-weight:600;
+  padding:13px 23px;
+  border-radius:30px;
+  font-size:15px;
+  font-weight:700;
+  box-shadow:0 6px 15px rgba(0,120,75,.2);
   transition:.3s;
-  box-shadow:0 8px 20px rgba(8,124,112,.18);
 }
 
 .cta:hover{
-  background:var(--green-dark);
   transform:translateY(-3px);
+  background:var(--green-dark);
 }
 
-/* HERO CARD */
+/* MAIN BIG IMAGE */
+
+.hero-image{
+  position:relative;
+  min-height:390px;
+  height:100%;
+  border-radius:22px;
+  overflow:hidden;
+  background:#dbe9f8;
+  box-shadow:0 12px 30px rgba(9,45,103,.14);
+}
+
+.hero-image img{
+  width:100%;
+  height:100%;
+  min-height:390px;
+  object-fit:cover;
+  position:absolute;
+  inset:0;
+}
+
+.image-caption{
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  padding:65px 20px 22px;
+  text-align:center;
+  color:white;
+  background:linear-gradient(transparent,rgba(0,25,60,.8));
+}
+
+.image-caption h2{
+  font-size:31px;
+  text-shadow:0 2px 8px rgba(0,0,0,.5);
+}
+
+.image-caption p{
+  font-size:14px;
+  color:#e8f2ff;
+}
+
+/* SIDE CARD */
 
 .hero-card{
-  background:linear-gradient(145deg,#102c60,#0756b5);
-  border-radius:25px;
-  padding:40px 30px;
+  background:linear-gradient(150deg,#082f70,#0756b5);
   color:white;
-  box-shadow:0 18px 40px rgba(16,44,96,.18);
-  position:relative;
-  overflow:hidden;
-}
-
-.hero-card:after{
-  content:"";
-  position:absolute;
-  width:220px;
-  height:220px;
-  border:1px solid rgba(255,255,255,.15);
-  border-radius:50%;
-  right:-90px;
-  top:-90px;
+  border-radius:22px;
+  padding:30px 19px;
+  text-align:center;
+  box-shadow:0 12px 30px rgba(9,45,103,.18);
+  border-bottom:8px solid #14a86c;
 }
 
 .hero-card .symbol{
-  font-size:45px;
-  margin-bottom:15px;
+  font-size:47px;
+  margin-bottom:13px;
 }
 
 .hero-card h2{
-  font-size:27px;
+  font-size:25px;
   margin-bottom:10px;
 }
 
 .hero-card p{
-  color:#d8e7ff;
+  color:#dbeaff;
   font-size:15px;
   line-height:1.9;
 }
@@ -231,101 +280,92 @@ header{
 /* FEATURES */
 
 .features{
-  max-width:1100px;
-  margin:65px auto;
+  max-width:1450px;
+  margin:25px auto;
   padding:0 25px;
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:18px;
 }
 
 .feature{
-  background:#fff;
-  border-radius:17px;
-  padding:27px 22px;
-  border:1px solid #e9eef5;
+  background:rgba(255,255,255,.92);
+  border:1px solid #d8e6f8;
+  border-radius:20px;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  gap:17px;
+  box-shadow:0 6px 16px rgba(9,45,103,.08);
   transition:.3s;
 }
 
 .feature:hover{
-  transform:translateY(-5px);
-  box-shadow:0 12px 30px rgba(0,0,0,.06);
+  transform:translateY(-4px);
+  box-shadow:0 12px 25px rgba(9,45,103,.12);
 }
 
-.feature .icon{
+.feature-icon{
+  width:65px;
+  height:65px;
+  flex-shrink:0;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:#0756b5;
+  color:white;
   font-size:29px;
-  margin-bottom:12px;
 }
+
+.feature:nth-child(2) .feature-icon{background:var(--green)}
+.feature:nth-child(3) .feature-icon{background:#0756b5}
 
 .feature h3{
   color:var(--primary);
-  font-size:19px;
-  margin-bottom:8px;
+  font-size:20px;
+  margin-bottom:4px;
 }
 
 .feature p{
   color:var(--muted);
   font-size:14px;
-  line-height:1.8;
+  line-height:1.7;
 }
 
-/* SECTION TITLE */
-
-.section-title{
-  text-align:center;
-  margin-bottom:22px;
-}
-
-.section-title h2{
-  color:var(--primary);
-  font-size:27px;
-}
-
-.section-title p{
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* COMPACT CONTACT */
+/* CONTACT */
 
 .contact-section{
-  max-width:900px;
-  margin:60px auto 50px;
-  padding:0 25px;
+  max-width:950px;
+  margin:20px auto 22px;
+  padding:0 20px;
 }
 
 .contact-bar{
-  background:#fff;
-  border:1px solid #e7edf5;
-  border-radius:14px;
-  padding:17px 22px;
   display:flex;
-  align-items:center;
   justify-content:space-between;
+  align-items:center;
   gap:15px;
-  box-shadow:0 5px 18px rgba(0,0,0,.035);
+  background:rgba(255,255,255,.9);
+  border:1px solid #cfe1f7;
+  border-radius:40px;
+  padding:12px 25px;
+  box-shadow:0 5px 15px rgba(9,45,103,.08);
 }
 
-.contact-person{
+.contact-person,.contact-right{
   display:flex;
   align-items:center;
   gap:12px;
 }
 
 .contact-icon{
-  width:42px;
-  height:42px;
-  border-radius:11px;
-  background:#e8f7f2;
+  font-size:24px;
   color:var(--green);
-  display:grid;
-  place-items:center;
-  font-size:21px;
 }
 
 .contact-person h3{
-  color:var(--primary);
   font-size:16px;
+  color:var(--primary);
 }
 
 .contact-person small{
@@ -333,100 +373,121 @@ header{
   font-size:12px;
 }
 
-.contact-right{
-  display:flex;
-  align-items:center;
-  gap:15px;
-}
-
 .contact-number{
-  color:var(--green);
-  font-size:16px;
+  color:var(--primary);
   font-weight:700;
-  text-decoration:none;
+  font-size:16px;
 }
 
 .call-button{
   background:var(--green);
-  color:#fff;
-  text-decoration:none;
-  padding:9px 17px;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:600;
-  transition:.3s;
+  color:white;
+  padding:9px 20px;
+  border-radius:30px;
+  font-size:14px;
+  font-weight:700;
 }
-
-.call-button:hover{background:var(--green-dark)}
 
 /* FOOTER */
 
 footer{
   text-align:center;
-  padding:25px 15px;
-  background:var(--primary);
-  color:#dce8f8;
-  font-size:13px;
-  line-height:2;
+  background:linear-gradient(90deg,#08275d,#0756b5);
+  color:white;
+  padding:16px;
+  border-top:5px solid #078b55;
+  font-size:14px;
 }
 
-footer span{color:#66d8c2}
-footer .tagline{color:#b8cce8;font-size:12px}
+footer span{color:#ffe34d}
+footer small{color:#d5e5ff}
 
 /* MOBILE */
 
-@media(max-width:750px){
+@media(max-width:900px){
 
-  header{padding:13px 5%}
-  .header-tag{display:none}
-  .logo h3{font-size:17px}
-
-  .friends-section{margin-top:25px;padding:0 15px}
-  .friends-box{padding:24px 12px}
-  .friends-box h2{font-size:23px}
   .friends-grid{
-    grid-template-columns:repeat(4,1fr);
-    gap:17px 8px;
-  }
-
-  .friend-avatar{
-    width:48px;
-    height:48px;
-    font-size:25px;
+    grid-template-columns:repeat(6,1fr);
+    row-gap:17px;
   }
 
   .hero{
-    grid-template-columns:1fr;
-    margin:38px auto;
-    gap:25px;
+    grid-template-columns:1fr 1fr;
   }
 
+  .hero-text{grid-column:1/-1}
+  .hero-image{min-height:330px}
+  .hero-image img{min-height:330px}
+
+  .features{grid-template-columns:1fr}
+}
+
+@media(max-width:550px){
+
+  header{padding:12px 4%}
+  .logo-icon{width:47px;height:47px}
+  .logo h3{font-size:17px}
+  .logo small{font-size:11px}
+  .header-tag{display:none}
+
+  .friends-section{padding:0 10px;margin-top:12px}
+  .friends-box{padding:19px 10px}
+  .friends-box h2{font-size:23px}
+  .friends-box p{font-size:12px;margin-bottom:17px}
+
+  .friends-grid{
+    grid-template-columns:repeat(4,1fr);
+    gap:17px 5px;
+  }
+
+  .friend img{
+    width:58px;
+    height:58px;
+  }
+
+  .friend span{font-size:11px}
+
+  .hero{
+    grid-template-columns:1fr;
+    margin:25px auto;
+    padding:0 15px;
+    gap:18px;
+  }
+
+  .hero-text{grid-column:auto}
   .hero h1{font-size:37px}
-  .hero p{font-size:15px}
-  .hero-card{padding:30px 25px}
+  .hero-text p{font-size:15px}
+
+  .hero-image,.hero-image img{min-height:260px}
+  .hero-card{padding:25px 20px}
 
   .features{
     grid-template-columns:1fr;
-    margin:45px auto;
+    padding:0 15px;
+    gap:12px;
   }
 
-  .contact-section{margin:45px auto}
+  .feature{padding:16px}
+  .feature-icon{width:53px;height:53px;font-size:24px}
+  .feature h3{font-size:18px}
+
+  .contact-section{padding:0 14px}
   .contact-bar{
+    border-radius:15px;
     flex-direction:column;
     align-items:stretch;
-    padding:17px;
-    gap:13px;
+    padding:15px;
+    gap:12px;
   }
 
   .contact-right{
     justify-content:space-between;
     flex-wrap:wrap;
-    gap:10px;
   }
 
-  .contact-number{font-size:15px}
+  .contact-number{font-size:14px}
+  .call-button{padding:8px 15px}
 }
-
 </style>
 </head>
 
@@ -444,34 +505,81 @@ footer .tagline{color:#b8cce8;font-size:12px}
   </div>
 
   <div class="header-tag">
-    একসাথে এগিয়ে যাওয়ার প্রত্যয়
+    🤝 একসাথে এগিয়ে যাওয়ার প্রত্যয়
   </div>
 </header>
 
 <main>
 
-<!-- 12 FRIENDS -->
+<!-- 12 FRIENDS: CHANGE IMAGE LINKS BELOW -->
 
 <section class="friends-section">
   <div class="friends-box">
 
-    <h2>১২ বন্ধু, এক বন্ধন ❤️</h2>
+    <h2>১২ বন্ধু, <span>এক বন্ধন</span> ❤️</h2>
     <p>বন্ধুত্ব থেকে শুরু, ঐক্য ও বিশ্বাসে আমাদের পথচলা</p>
 
     <div class="friends-grid">
 
-      <div class="friend"><div class="friend-avatar">👨🏻</div><span>বন্ধু ০১</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏽</div><span>বন্ধু ০২</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏼</div><span>বন্ধু ০৩</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏾</div><span>বন্ধু ০৪</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏻‍🦱</div><span>বন্ধু ০৫</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏽‍🦱</div><span>বন্ধু ০৬</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏼‍🦰</div><span>বন্ধু ০৭</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏿</div><span>বন্ধু ০৮</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏻‍🦰</div><span>বন্ধু ০৯</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏽‍🦰</div><span>বন্ধু ১০</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏼‍🦱</div><span>বন্ধু ১১</span></div>
-      <div class="friend"><div class="friend-avatar">👨🏾‍🦱</div><span>বন্ধু ১২</span></div>
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/1.jpg" alt="বন্ধু ০১">
+        <span>বন্ধু ০১</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="বন্ধু ০২">
+        <span>বন্ধু ০২</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/3.jpg" alt="বন্ধু ০৩">
+        <span>বন্ধু ০৩</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/4.jpg" alt="বন্ধু ০৪">
+        <span>বন্ধু ০৪</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/5.jpg" alt="বন্ধু ০৫">
+        <span>বন্ধু ০৫</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/6.jpg" alt="বন্ধু ০৬">
+        <span>বন্ধু ০৬</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/7.jpg" alt="বন্ধু ০৭">
+        <span>বন্ধু ০৭</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/8.jpg" alt="বন্ধু ০৮">
+        <span>বন্ধু ০৮</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/9.jpg" alt="বন্ধু ০৯">
+        <span>বন্ধু ০৯</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/10.jpg" alt="বন্ধু ১০">
+        <span>বন্ধু ১০</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="বন্ধু ১১">
+        <span>বন্ধু ১১</span>
+      </div>
+
+      <div class="friend">
+        <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="বন্ধু ১২">
+        <span>বন্ধু ১২</span>
+      </div>
 
     </div>
   </div>
@@ -481,8 +589,9 @@ footer .tagline{color:#b8cce8;font-size:12px}
 
 <section class="hero">
 
-  <div>
-    <div class="welcome">✦ স্বাগতম আমাদের ওয়েবসাইটে</div>
+  <div class="hero-text">
+
+    <div class="welcome">★ স্বাগতম আমাদের ওয়েবসাইটে</div>
 
     <h1>
       একসাথে গড়ি<br>
@@ -498,12 +607,30 @@ footer .tagline{color:#b8cce8;font-size:12px}
 
     <a class="cta"
        href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec">
-       ওয়েব অ্যাপে প্রবেশ করুন →
+       ➜ ওয়েব অ্যাপে প্রবেশ করুন
     </a>
+
   </div>
 
+  <!-- BIG IMAGE: REPLACE THIS IMAGE LINK -->
+
+  <div class="hero-image">
+
+    <img
+      src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85"
+      alt="বন্ধুদের একসাথে ছবি">
+
+    <div class="image-caption">
+      <h2>বন্ধুত্বের বন্ধন</h2>
+      <p>একসাথে পথচলা, একসাথে সমৃদ্ধি</p>
+    </div>
+
+  </div>
+
+  <!-- SIDE CARD -->
+
   <div class="hero-card">
-    <div class="symbol">✦</div>
+    <div class="symbol">🤝</div>
     <h2>বন্ধুত্বের বন্ধন</h2>
     <p>
       বিশ্বাস, ঐক্য ও সহযোগিতার মাধ্যমে
@@ -519,21 +646,27 @@ footer .tagline{color:#b8cce8;font-size:12px}
 <section class="features">
 
   <div class="feature">
-    <div class="icon">🤝</div>
-    <h3>ঐক্য ও বন্ধুত্ব</h3>
-    <p>পারস্পরিক বিশ্বাস ও সহযোগিতায় আমাদের সম্মিলিত পথচলা।</p>
+    <div class="feature-icon">🤝</div>
+    <div>
+      <h3>ঐক্য ও বন্ধুত্ব</h3>
+      <p>পারস্পরিক বিশ্বাস ও সহযোগিতায় আমাদের সম্মিলিত পথচলা।</p>
+    </div>
   </div>
 
   <div class="feature">
-    <div class="icon">💰</div>
-    <h3>সম্মিলিত সঞ্চয়</h3>
-    <p>সুশৃঙ্খল সঞ্চয় ও পরিকল্পিত আর্থিক ব্যবস্থাপনা।</p>
+    <div class="feature-icon">💰</div>
+    <div>
+      <h3>সম্মিলিত সঞ্চয়</h3>
+      <p>সুশৃঙ্খল সঞ্চয় ও পরিকল্পিত আর্থিক ব্যবস্থাপনা।</p>
+    </div>
   </div>
 
   <div class="feature">
-    <div class="icon">📊</div>
-    <h3>স্বচ্ছ হিসাব</h3>
-    <p>হিসাবের স্বচ্ছতা ও দায়িত্বশীল ব্যবস্থাপনায় আমাদের অঙ্গীকার।</p>
+    <div class="feature-icon">🛡️</div>
+    <div>
+      <h3>স্বচ্ছ হিসাব</h3>
+      <p>হিসাবের স্বচ্ছতা ও দায়িত্বশীল ব্যবস্থাপনায় আমাদের অঙ্গীকার।</p>
+    </div>
   </div>
 
 </section>
@@ -542,29 +675,26 @@ footer .tagline{color:#b8cce8;font-size:12px}
 
 <section class="contact-section">
 
-  <div class="section-title">
-    <h2>যোগাযোগ</h2>
-    <p>প্রয়োজনে আমাদের সঙ্গে যোগাযোগ করুন</p>
-  </div>
-
   <div class="contact-bar">
 
     <div class="contact-person">
       <div class="contact-icon">☎</div>
       <div>
-        <h3>Abdul Mazed</h3>
+        <h3>যোগাযোগ: Abdul Mazed</h3>
         <small>এ বি সমিতি ২০১২</small>
       </div>
     </div>
 
     <div class="contact-right">
+
       <a class="contact-number" href="tel:+8801866416007">
-        +8801866416007
+        ☎ +8801866416007
       </a>
 
       <a class="call-button" href="tel:+8801866416007">
-        ☎ কল করুন
+        কল করুন
       </a>
+
     </div>
 
   </div>
@@ -577,7 +707,7 @@ footer .tagline{color:#b8cce8;font-size:12px}
 
 <footer>
   <div>© 2026 <span>এ বি সমিতি ২০১২</span></div>
-  <div class="tagline">বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা</div>
+  <small>বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা</small>
 </footer>
 
 </body>
