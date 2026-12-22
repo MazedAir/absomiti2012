@@ -508,16 +508,57 @@ footer small{color:#d5e5ff}
     box-shadow: 0 8px 25px rgba(18, 184, 134, 0.55);
 }
 
-@keyframes appPulse {
-    0% {
-        box-shadow: 0 0 0 0 rgba(18, 184, 134, 0.65);
+.app-entry-btn {
+    position: relative;
+    display: inline-block;
+    padding: 15px 32px;
+    background: linear-gradient(135deg, #087f5b, #12b886);
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 12px;
+    z-index: 1;
+    transition: 0.3s ease;
+}
+
+/* লাল অ্যানিমেটেড বর্ডার */
+.app-entry-btn::before {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 15px;
+    background: conic-gradient(
+        from 0deg,
+        transparent 0deg,
+        #ff0000 60deg,
+        #ff4d4d 100deg,
+        transparent 150deg,
+        transparent 360deg
+    );
+    animation: redBorderMove 2s linear infinite;
+    z-index: -2;
+}
+
+/* ভিতরের ব্যাকগ্রাউন্ড */
+.app-entry-btn::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: linear-gradient(135deg, #087f5b, #12b886);
+    border-radius: 10px;
+    z-index: -1;
+}
+
+@keyframes redBorderMove {
+    to {
+        transform: rotate(360deg);
     }
-    70% {
-        box-shadow: 0 0 0 13px rgba(18, 184, 134, 0);
-    }
-    100% {
-        box-shadow: 0 0 0 0 rgba(18, 184, 134, 0);
-    }
+}
+
+.app-entry-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 22px rgba(255, 0, 0, 0.5);
 }
   
 </style>
