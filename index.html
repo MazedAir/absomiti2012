@@ -2,40 +2,579 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>এ বি সমিতি ২০১২</title>
-  <style>
-    body {
-      font-family: Arial, "Noto Sans Bengali", sans-serif;
-      text-align: center;
-      padding: 50px 15px;
-      background: #f3f6fb;
-    }
-    .card {
-      background: white;
-      padding: 30px;
-      border-radius: 15px;
-      max-width: 450px;
-      margin: auto;
-    }
-    a {
-      display: inline-block;
-      padding: 13px 25px;
-      background: #1769d2;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন</title>
+
+<meta name="description" content="এ বি সমিতি ২০১২ - বন্ধুত্ব, সম্মিলিত সঞ্চয় ও আর্থিক স্বচ্ছতার একটি সম্মিলিত উদ্যোগ।">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+
+:root{
+  --primary:#102c60;
+  --primary-light:#0756b5;
+  --green:#087c70;
+  --green-dark:#056357;
+  --background:#f4f7fc;
+  --text:#172b4d;
+  --muted:#748198;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Hind Siliguri',sans-serif;
+  background:var(--background);
+  color:var(--text);
+}
+
+/* HEADER */
+
+header{
+  background:var(--white);
+  padding:17px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  box-shadow:0 3px 20px rgba(0,0,0,.04);
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo-icon{
+  width:49px;
+  height:49px;
+  background:linear-gradient(135deg,#0756b5,#102c60);
+  color:white;
+  border-radius:14px;
+  display:grid;
+  place-items:center;
+  font-size:19px;
+  font-weight:700;
+}
+
+.logo h3{
+  font-size:19px;
+  color:var(--primary);
+}
+
+.logo small{
+  color:var(--muted);
+  font-size:12px;
+}
+
+.header-tag{
+  color:var(--green);
+  background:#e8f7f2;
+  padding:8px 16px;
+  border-radius:30px;
+  font-size:13px;
+}
+
+/* HERO SECTION */
+
+.hero{
+  max-width:1200px;
+  margin:65px auto;
+  padding:0 25px;
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:45px;
+  align-items:center;
+}
+
+.welcome{
+  color:var(--green);
+  font-weight:600;
+  font-size:15px;
+  margin-bottom:17px;
+}
+
+.hero h1{
+  font-size:clamp(36px,5vw,58px);
+  line-height:1.35;
+  color:var(--primary);
+  margin-bottom:18px;
+}
+
+.hero h1 span{
+  color:var(--green);
+}
+
+.hero p{
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.9;
+  max-width:550px;
+}
+
+/* BUTTON */
+
+.cta{
+  display:inline-block;
+  margin-top:28px;
+  padding:15px 27px;
+  background:var(--green);
+  color:white;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+  box-shadow:0 8px 20px rgba(8,124,112,.18);
+}
+
+.cta:hover{
+  background:var(--green-dark);
+  transform:translateY(-3px);
+}
+
+/* HERO CARD */
+
+.hero-card{
+  background:linear-gradient(145deg,#102c60,#0756b5);
+  border-radius:26px;
+  padding:43px 32px;
+  color:white;
+  box-shadow:0 20px 45px rgba(16,44,96,.2);
+  position:relative;
+  overflow:hidden;
+}
+
+.hero-card:after{
+  content:"";
+  position:absolute;
+  width:230px;
+  height:230px;
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:50%;
+  right:-90px;
+  top:-90px;
+}
+
+.hero-card .symbol{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero-card h2{
+  font-size:28px;
+  margin-bottom:12px;
+}
+
+.hero-card p{
+  color:#d8e7ff;
+  font-size:15px;
+  line-height:1.9;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.section-title h2{
+  color:var(--primary);
+  font-size:30px;
+  margin-bottom:8px;
+}
+
+.section-title p{
+  color:var(--muted);
+  font-size:15px;
+}
+
+/* FEATURES */
+
+.features{
+  max-width:1100px;
+  margin:65px auto;
+  padding:0 25px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.feature{
+  background:white;
+  border-radius:18px;
+  padding:30px 23px;
+  border:1px solid #e9eef5;
+  transition:.3s;
+}
+
+.feature:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 30px rgba(0,0,0,.06);
+}
+
+.feature .icon{
+  font-size:30px;
+  margin-bottom:13px;
+}
+
+.feature h3{
+  color:var(--primary);
+  font-size:19px;
+  margin-bottom:9px;
+}
+
+.feature p{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.8;
+}
+
+/* CONTACT */
+
+.contact-section{
+  max-width:1100px;
+  margin:65px auto;
+  padding:0 25px;
+}
+
+.contact-card{
+  background:white;
+  border:1px solid #e9eef5;
+  border-radius:22px;
+  padding:40px 20px;
+  text-align:center;
+  box-shadow:0 8px 30px rgba(0,0,0,.04);
+}
+
+.contact-icon{
+  width:65px;
+  height:65px;
+  margin:0 auto 18px;
+  background:#e8f7f2;
+  color:var(--green);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-size:29px;
+}
+
+.contact-card h2{
+  color:var(--primary);
+  font-size:27px;
+  margin-bottom:10px;
+}
+
+.contact-card p{
+  color:var(--muted);
+  margin-bottom:20px;
+  font-size:15px;
+}
+
+.contact-card h3{
+  color:var(--primary);
+  font-size:21px;
+  margin-bottom:7px;
+}
+
+.contact-number{
+  display:inline-block;
+  color:var(--green);
+  font-size:22px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.contact-number:hover{
+  color:var(--green-dark);
+}
+
+.call-button{
+  display:inline-block;
+  margin-top:18px;
+  padding:12px 25px;
+  background:var(--green);
+  color:white;
+  border-radius:9px;
+  text-decoration:none;
+  font-weight:600;
+  transition:.3s;
+}
+
+.call-button:hover{
+  background:var(--green-dark);
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:30px 15px;
+  background:var(--primary);
+  color:#dce8f8;
+  font-size:14px;
+  line-height:2;
+}
+
+footer span{
+  color:#66d8c2;
+}
+
+footer .tagline{
+  color:#b8cce8;
+  font-size:13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:750px){
+
+  header{
+    padding:14px 5%;
+  }
+
+  .header-tag{
+    display:none;
+  }
+
+  .logo h3{
+    font-size:17px;
+  }
+
+  .hero{
+    grid-template-columns:1fr;
+    margin:38px auto;
+    gap:28px;
+  }
+
+  .hero h1{
+    font-size:38px;
+  }
+
+  .hero p{
+    font-size:15px;
+  }
+
+  .hero-card{
+    padding:32px 25px;
+  }
+
+  .features{
+    grid-template-columns:1fr;
+    margin:45px auto;
+  }
+
+  .section-title h2{
+    font-size:25px;
+  }
+
+  .contact-section{
+    margin:45px auto;
+  }
+
+  .contact-card{
+    padding:32px 17px;
+  }
+
+  .contact-number{
+    font-size:20px;
+  }
+}
+
+</style>
 </head>
+
 <body>
-  <div class="card">
-    <h2>এ বি সমিতি ২০১২</h2>
-    <p>আমাদের সমিতির ওয়েবসাইটে স্বাগতম।</p>
-    <a href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec">
-      ওয়েব অ্যাপে প্রবেশ করুন
-    </a>
+
+<!-- HEADER -->
+
+<header>
+
+  <div class="logo">
+
+    <div class="logo-icon">AB</div>
+
+    <div>
+      <h3>এ বি সমিতি ২০১২</h3>
+      <small>বন্ধুত্বের বন্ধন</small>
+    </div>
+
   </div>
+
+  <div class="header-tag">
+    একসাথে এগিয়ে যাওয়ার প্রত্যয়
+  </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<main>
+
+<section class="hero">
+
+  <div>
+
+    <div class="welcome">
+      ✦ স্বাগতম আমাদের ওয়েবসাইটে
+    </div>
+
+    <h1>
+      একসাথে গড়ি<br>
+      <span>সমৃদ্ধ আগামীর</span> পথ
+    </h1>
+
+    <p>
+      এ বি সমিতি ২০১২ একটি বন্ধুত্ব ও পারস্পরিক
+      সহযোগিতার বন্ধন। আমাদের লক্ষ্য সম্মিলিত
+      সঞ্চয়, স্বচ্ছতা এবং পারস্পরিক উন্নয়নের
+      মাধ্যমে এগিয়ে যাওয়া।
+    </p>
+
+    <a class="cta"
+       href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec">
+
+       ওয়েব অ্যাপে প্রবেশ করুন →
+
+    </a>
+
+  </div>
+
+
+  <div class="hero-card">
+
+    <div class="symbol">✦</div>
+
+    <h2>বন্ধুত্বের বন্ধন</h2>
+
+    <p>
+      বিশ্বাস, ঐক্য ও সহযোগিতার মাধ্যমে
+      আমাদের সম্মিলিত পথচলা।
+      একসাথে সঞ্চয়, একসাথে সমৃদ্ধি।
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features">
+
+  <div class="feature">
+
+    <div class="icon">🤝</div>
+
+    <h3>ঐক্য ও বন্ধুত্ব</h3>
+
+    <p>
+      পারস্পরিক বিশ্বাস ও সহযোগিতায়
+      আমাদের সম্মিলিত পথচলা।
+    </p>
+
+  </div>
+
+
+  <div class="feature">
+
+    <div class="icon">💰</div>
+
+    <h3>সম্মিলিত সঞ্চয়</h3>
+
+    <p>
+      সুশৃঙ্খল সঞ্চয় ও পরিকল্পিত
+      আর্থিক ব্যবস্থাপনা।
+    </p>
+
+  </div>
+
+
+  <div class="feature">
+
+    <div class="icon">📊</div>
+
+    <h3>স্বচ্ছ হিসাব</h3>
+
+    <p>
+      হিসাবের স্বচ্ছতা ও দায়িত্বশীল
+      ব্যবস্থাপনায় আমাদের অঙ্গীকার।
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact-section">
+
+  <div class="section-title">
+
+    <h2>যোগাযোগ করুন</h2>
+
+    <p>
+      যেকোনো প্রয়োজনে আমাদের সঙ্গে যোগাযোগ করুন।
+    </p>
+
+  </div>
+
+
+  <div class="contact-card">
+
+    <div class="contact-icon">☎</div>
+
+    <h3>Abdul Mazed</h3>
+
+    <a class="contact-number"
+       href="tel:+8801866416007">
+
+       +8801866416007
+
+    </a>
+
+    <br>
+
+    <a class="call-button"
+       href="tel:+8801866416007">
+
+       ☎ কল করুন
+
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+  <div>
+    © 2025 <span>এ বি সমিতি ২০১২</span>
+  </div>
+
+  <div class="tagline">
+    বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা
+  </div>
+
+</footer>
+
 </body>
 </html>
