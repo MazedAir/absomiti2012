@@ -29,7 +29,7 @@
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{
   font-family:'Hind Siliguri',sans-serif;
   background:var(--bg);
@@ -58,7 +58,8 @@ section{padding:75px 0}
 
 /* HEADER */
 header{
-  background:rgba(255,255,255,.97);
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(14px);
   box-shadow:0 3px 18px rgba(0,0,0,.05);
   position:sticky;top:0;z-index:100;
 }
@@ -74,17 +75,27 @@ header{
   display:flex;align-items:center;gap:22px;
   font-size:15px;font-weight:600;
 }
+.nav-links a{transition:.25s}
 .nav-links a:hover{color:var(--green)}
 .nav-button{
   background:var(--green);color:white!important;
   padding:10px 19px;border-radius:30px;
+  box-shadow:0 5px 15px rgba(7,131,79,.17);
 }
 
 /* FRIENDS */
 .friends-banner{
-  background:linear-gradient(110deg,#082d67,#0756b5,#07834f);
-  color:white;padding:30px 0 34px;text-align:center;
+  background:linear-gradient(115deg,#071f4b,#0756b5 55%,#07834f);
+  color:white;padding:32px 0 38px;text-align:center;
+  position:relative;overflow:hidden;
 }
+.friends-banner:before,.friends-banner:after{
+  content:"";position:absolute;border:1px solid rgba(255,255,255,.1);
+  border-radius:50%;pointer-events:none;
+}
+.friends-banner:before{width:330px;height:330px;top:-220px;left:-100px}
+.friends-banner:after{width:400px;height:400px;bottom:-300px;right:-100px}
+.friends-banner .container{position:relative;z-index:1}
 .friends-banner h2{font-size:clamp(23px,4vw,32px);margin-bottom:5px}
 .friends-banner>div>p{color:#e8f2ff;font-size:16px}
 .friend-message{
@@ -97,13 +108,19 @@ header{
 }
 .friend{
   background:rgba(255,255,255,.13);
-  border:1px solid rgba(255,255,255,.17);
-  padding:13px 8px;border-radius:15px;transition:.3s;
+  border:1px solid rgba(255,255,255,.2);
+  padding:14px 8px;border-radius:17px;
+  transition:.3s;backdrop-filter:blur(8px);
 }
-.friend:hover{transform:translateY(-5px);background:rgba(255,255,255,.23)}
+.friend:hover{
+  transform:translateY(-6px);
+  background:rgba(255,255,255,.23);
+  box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
 .friend img{
-  width:75px;height:75px;border-radius:50%;
+  width:78px;height:78px;border-radius:50%;
   object-fit:cover;border:3px solid white;margin:0 auto 8px;
+  background:#eaf3ff;
 }
 .friend h4{font-size:14px;color:white}
 .friend small{color:#dcecff;font-size:12px}
@@ -111,41 +128,42 @@ header{
 .extra-friend.show{display:block}
 .show-friends{
   border:1px solid white;background:transparent;color:white;
-  padding:9px 25px;border-radius:30px;margin-top:22px;
-  cursor:pointer;font-size:15px;font-weight:600;
+  padding:10px 27px;border-radius:30px;margin-top:23px;
+  cursor:pointer;font-size:15px;font-weight:600;transition:.3s;
 }
 .show-friends:hover{background:white;color:var(--navy)}
 
-/* NOTICE BOARD */
-.notice-section{padding:35px 0;background:#f4f7fc}
+/* NOTICE */
+.notice-section{padding:38px 0;background:#f4f7fc}
 .notice-board{
-  max-width:900px;margin:auto;background:white;
-  border:1px solid #e5edf7;border-radius:18px;
+  max-width:930px;margin:auto;background:white;
+  border:1px solid #e5edf7;border-radius:20px;
   box-shadow:var(--shadow);overflow:hidden;
 }
 .notice-heading{
   display:flex;align-items:center;gap:14px;
-  padding:20px 24px;
-  background:linear-gradient(110deg,#eaf3ff,#f0fff7);
+  padding:21px 25px;
+  background:linear-gradient(110deg,#eaf3ff,#effff6);
   border-bottom:1px solid #e8eef6;
 }
 .notice-icon{
-  width:48px;height:48px;flex-shrink:0;
+  width:50px;height:50px;flex-shrink:0;
   display:grid;place-items:center;
-  background:white;border-radius:14px;font-size:25px;
+  background:white;border-radius:15px;font-size:25px;
+  box-shadow:0 4px 12px rgba(9,45,103,.06);
 }
 .notice-heading h2{font-size:22px;color:var(--navy)}
 .notice-heading p{font-size:13px;color:var(--muted)}
-.notice-list{padding:5px 24px}
+.notice-list{padding:5px 25px}
 .notice-item{
   display:flex;align-items:flex-start;gap:15px;
-  padding:15px 0;border-bottom:1px solid #edf1f6;
+  padding:16px 0;border-bottom:1px solid #edf1f6;
 }
 .notice-item:last-child{border-bottom:0}
 .notice-date{
-  min-width:75px;text-align:center;
+  min-width:80px;text-align:center;
   background:#eaf3ff;color:var(--blue);
-  padding:7px 9px;border-radius:10px;
+  padding:8px 9px;border-radius:10px;
   font-size:12px;font-weight:700;
 }
 .notice-info{flex:1;min-width:0}
@@ -159,87 +177,101 @@ header{
 .notice-empty{text-align:center;color:var(--muted);padding:25px}
 
 /* HERO */
-.hero{padding:65px 0;background:linear-gradient(135deg,#edf5ff,#f6fff9)}
+.hero{
+  padding:75px 0;
+  background:
+    radial-gradient(circle at 10% 10%,rgba(7,131,79,.08),transparent 30%),
+    linear-gradient(135deg,#edf5ff,#f6fff9);
+}
 .hero-grid{
   display:grid;grid-template-columns:1fr 1fr;
-  align-items:center;gap:45px;
+  align-items:center;gap:48px;
 }
 .hero-tag{
   display:inline-block;background:#e2f6ec;color:var(--green);
   padding:7px 17px;border-radius:30px;
-  font-size:14px;font-weight:700;margin-bottom:16px;
+  font-size:14px;font-weight:700;margin-bottom:17px;
 }
 .hero h1{
-  font-size:clamp(34px,5vw,52px);
+  font-size:clamp(34px,5vw,54px);
   color:var(--navy);line-height:1.3;margin-bottom:17px;
 }
 .hero h1 em{color:var(--green);font-style:normal}
-.hero-text{color:#53657a;font-size:17px;margin-bottom:25px}
+.hero-text{color:#53657a;font-size:17px;margin-bottom:27px}
 .primary-button{
   display:inline-block;background:var(--green);color:white;
-  padding:13px 25px;border-radius:12px;font-weight:700;
+  padding:13px 26px;border-radius:12px;font-weight:700;
   box-shadow:0 7px 20px rgba(7,131,79,.2);transition:.3s;
 }
 .primary-button:hover{background:var(--green-dark);transform:translateY(-3px)}
 .hero-image{
-  position:relative;overflow:hidden;border-radius:25px;
-  box-shadow:var(--shadow);min-height:390px;
+  position:relative;overflow:hidden;border-radius:27px;
+  box-shadow:0 22px 55px rgba(9,45,103,.17);
+  min-height:410px;border:5px solid white;
 }
 .hero-image img{
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
 }
 .image-caption{
   position:absolute;bottom:0;left:0;right:0;
-  padding:35px 23px 20px;color:white;
-  background:linear-gradient(transparent,rgba(0,0,0,.8));
+  padding:55px 25px 22px;color:white;
+  background:linear-gradient(transparent,rgba(0,0,0,.82));
 }
-.image-caption h3{font-size:24px}
+.image-caption h3{font-size:25px}
 .image-caption p{font-size:14px}
 
-/* STATISTICS */
-.stats-section{padding:45px 0;background:white}
+/* STATS */
+.stats-section{padding:48px 0;background:white}
 .stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .stat-card{
-  padding:28px 15px;text-align:center;
-  border:1px solid #e8eef6;border-radius:18px;
+  padding:29px 15px;text-align:center;
+  border:1px solid #e8eef6;border-radius:20px;
   background:linear-gradient(145deg,#fff,#f5f9ff);
   box-shadow:0 5px 18px rgba(9,45,103,.04);
+  transition:.3s;
 }
-.stat-icon{font-size:29px;margin-bottom:5px}
-.stat-number{font-size:35px;color:var(--blue);font-weight:800;line-height:1.3}
+.stat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.stat-icon{font-size:30px;margin-bottom:5px}
+.stat-number{font-size:36px;color:var(--blue);font-weight:800;line-height:1.3}
 .stat-card p{color:var(--muted);font-weight:600}
 
 /* ABOUT */
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.about-card{background:white;padding:30px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-card{
+  background:white;padding:32px;border-radius:var(--radius);
+  box-shadow:var(--shadow);border:1px solid #edf1f7;
+}
 .about-card h3{color:var(--navy);font-size:22px;margin-bottom:12px}
 .about-card p{color:var(--muted)}
 .goal-list{display:grid;gap:13px;margin-top:18px}
 .goal-item{display:flex;align-items:center;gap:12px;font-weight:600}
 .goal-item span{
-  width:35px;height:35px;flex-shrink:0;
-  display:grid;place-items:center;background:#e8f7ef;border-radius:10px;
+  width:38px;height:38px;flex-shrink:0;
+  display:grid;place-items:center;background:#e8f7ef;
+  border-radius:11px;
 }
 
 /* ALBUM */
 .album-section{background:#fff}
-.album-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.album-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}
 .album-card{
-  position:relative;overflow:hidden;border-radius:18px;
+  position:relative;overflow:hidden;border-radius:19px;
   background:#eef3f8;box-shadow:var(--shadow);cursor:pointer;
+  transition:.3s;border:1px solid #edf1f6;
 }
+.album-card:hover{transform:translateY(-5px)}
 .album-card img{
   width:100%;height:250px;object-fit:cover;transition:transform .5s;
 }
 .album-card:hover img{transform:scale(1.06)}
-.album-caption{padding:15px 17px;background:white}
+.album-caption{padding:16px 18px;background:white}
 .album-caption h3{color:var(--navy);font-size:18px}
-.album-caption p{color:var(--muted);font-size:14px}
+.album-caption p{color:var(--muted);font-size:14px;margin-top:4px}
 
 /* LIGHTBOX */
 .lightbox{
   position:fixed;inset:0;z-index:500;
-  background:rgba(0,0,0,.92);display:none;
+  background:rgba(0,0,0,.93);display:none;
   align-items:center;justify-content:center;padding:20px;
 }
 .lightbox.active{display:flex}
@@ -261,7 +293,10 @@ header{
   border:5px solid #cde6da;background:var(--green);
   border-radius:50%;z-index:1;
 }
-.timeline-content{background:white;padding:20px 23px;border-radius:15px;box-shadow:var(--shadow)}
+.timeline-content{
+  background:white;padding:21px 24px;border-radius:16px;
+  box-shadow:var(--shadow);border:1px solid #edf1f7;
+}
 .timeline-content small{color:var(--green);font-weight:700}
 .timeline-content h3{color:var(--navy);font-size:19px;margin:4px 0}
 .timeline-content p{color:var(--muted);font-size:14px}
@@ -270,8 +305,9 @@ header{
 .commitment-section{background:linear-gradient(135deg,#edf5ff,#f3fff8)}
 .commitment-list{max-width:850px;margin:auto;display:grid;gap:12px}
 .commitment-item{
-  display:flex;gap:13px;background:white;padding:15px 18px;
-  border-radius:13px;box-shadow:0 4px 15px rgba(9,45,103,.04);
+  display:flex;gap:13px;background:white;padding:16px 19px;
+  border-radius:14px;box-shadow:0 4px 15px rgba(9,45,103,.04);
+  border:1px solid #edf1f7;
 }
 .commitment-item span{color:var(--green);font-weight:800;flex-shrink:0}
 .commitment-ending{
@@ -281,13 +317,14 @@ header{
 
 /* CONTACT */
 .contact-section{
-  padding:75px 0;
-  background:linear-gradient(135deg,#edf5ff,#f4f7fc);
+  padding:80px 0;
+  background:
+    radial-gradient(circle at 90% 15%,rgba(7,131,79,.08),transparent 28%),
+    linear-gradient(135deg,#edf5ff,#f4f7fc);
 }
-.contact-heading{text-align:center;margin-bottom:38px}
+.contact-heading{text-align:center;margin-bottom:40px}
 .contact-tag{
-  display:inline-block;
-  background:#e4f7ee;color:var(--green);
+  display:inline-block;background:#e4f7ee;color:var(--green);
   padding:5px 16px;border-radius:30px;
   font-size:13px;font-weight:700;
 }
@@ -296,83 +333,63 @@ header{
   margin-top:12px;line-height:1.4;
 }
 .contact-heading p{color:var(--muted);margin-top:6px}
-
 .contact-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:22px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:23px;
 }
 .contact-card{
-  background:white;
-  border:1px solid #e4ebf5;
-  border-radius:20px;
-  padding:28px 22px;
-  text-align:center;
-  box-shadow:var(--shadow);
+  background:white;border:1px solid #e4ebf5;
+  border-radius:22px;padding:27px 22px;
+  text-align:center;box-shadow:var(--shadow);
   transition:transform .3s,box-shadow .3s;
+  overflow:hidden;position:relative;
+}
+.contact-card:before{
+  content:"";position:absolute;top:0;left:0;right:0;
+  height:5px;background:linear-gradient(90deg,var(--blue),var(--green));
 }
 .contact-card:hover{
-  transform:translateY(-6px);
+  transform:translateY(-7px);
   box-shadow:0 18px 38px rgba(9,45,103,.13);
 }
-.contact-icon{
-  width:65px;height:65px;
-  margin:0 auto 15px;
-  display:grid;place-items:center;
-  background:#eaf3ff;
-  border-radius:18px;
-  font-size:29px;
+.contact-photo{
+  width:112px;height:112px;border-radius:50%;
+  object-fit:cover;margin:0 auto 15px;
+  border:5px solid #eaf3ff;
+  box-shadow:0 5px 18px rgba(9,45,103,.12);
+  background:#edf3fa;
 }
 .contact-label{
-  color:var(--blue);
-  font-size:11px;font-weight:800;
+  color:var(--blue);font-size:11px;font-weight:800;
   letter-spacing:1px;
 }
-.contact-card h3{
-  color:var(--navy);
-  font-size:21px;margin:9px 0;
-}
+.contact-card h3{color:var(--navy);font-size:21px;margin:8px 0}
 .contact-card p{
-  color:var(--muted);
-  font-size:14px;line-height:1.8;
+  color:var(--muted);font-size:14px;line-height:1.8;
   min-height:76px;
 }
 .contact-person{
-  border-top:1px solid #edf1f6;
-  padding:15px 0 12px;
-  margin-top:15px;
-  color:var(--navy);
-  font-size:15px;
-  font-weight:700;
+  border-top:1px solid #edf1f6;padding:14px 0 12px;
+  margin-top:14px;color:var(--navy);font-size:15px;font-weight:700;
 }
-.contact-call{
-  display:block;
-  background:var(--blue);
-  color:white!important;
-  padding:12px 15px;
-  border-radius:11px;
-  font-size:15px;
-  font-weight:700;
-  transition:.3s;
+.contact-actions{display:grid;gap:9px}
+.contact-call,.contact-email{
+  display:block;padding:11px 12px;border-radius:11px;
+  font-size:14px;font-weight:700;transition:.3s;
 }
+.contact-call{background:var(--blue);color:white!important}
 .contact-call:hover{background:var(--navy)}
+.contact-email{background:#e8f7ef;color:var(--green-dark)!important}
+.contact-email:hover{background:#d3f0e0}
 .contact-footer-note{
-  margin-top:28px;
-  padding:16px;
-  border-radius:13px;
-  background:#e5f1ff;
-  color:var(--navy);
-  text-align:center;
-  font-weight:600;
+  margin-top:30px;padding:17px;border-radius:14px;
+  background:#e5f1ff;color:var(--navy);
+  text-align:center;font-weight:600;
 }
 
 /* FOOTER */
-footer{
-  background:#061d42;color:white;
-  padding:22px 15px;text-align:center;
-}
+footer{background:#061d42;color:white;padding:25px 15px;text-align:center}
 .footer-content{max-width:700px;margin:auto}
-footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
+footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 
 /* FLOATING BUTTONS */
 .floating-buttons{
@@ -380,7 +397,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   display:grid;gap:10px;
 }
 .float-btn{
-  width:48px;height:48px;border-radius:50%;
+  width:49px;height:49px;border-radius:50%;
   display:grid;place-items:center;color:white;font-size:22px;
   box-shadow:0 5px 15px rgba(0,0,0,.18);
 }
@@ -388,7 +405,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
 .top-button{background:var(--blue);border:none;cursor:pointer;font-size:19px}
 
 /* ANIMATION */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 /* RESPONSIVE */
@@ -398,7 +415,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   .album-grid{grid-template-columns:repeat(2,1fr)}
   .contact-grid{grid-template-columns:repeat(2,1fr)}
 }
-
 @media(max-width:650px){
   section{padding:55px 0}
   .navbar{min-height:68px}
@@ -420,7 +436,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   .notice-date{min-width:65px;font-size:11px}
   .notice-info h3{font-size:14px}
   .notice-info p{font-size:13px}
-  .hero{padding:45px 0}
+  .hero{padding:48px 0}
   .hero-grid,.about-grid{grid-template-columns:1fr}
   .hero h1{font-size:36px}
   .hero-image{min-height:270px}
@@ -438,12 +454,8 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   .contact-card{padding:25px 20px}
   .contact-card p{min-height:auto}
 }
-
 @media(prefers-reduced-motion:reduce){
-  *,*:before,*:after{
-    scroll-behavior:auto!important;
-    transition:none!important;
-  }
+  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
 }
 </style>
 </head>
@@ -460,7 +472,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
         <p>বন্ধুত্বের বন্ধন</p>
       </div>
     </a>
-
     <nav class="nav-links">
       <a href="#notice">নোটিশ</a>
       <a href="#about">আমাদের সম্পর্কে</a>
@@ -482,7 +493,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   </div>
 </div>
 
-<!-- NOTICE BOARD -->
+<!-- NOTICE -->
 <section class="notice-section" id="notice">
   <div class="container">
     <div class="notice-board">
@@ -517,7 +528,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   </div>
 </section>
 
-<!-- STATISTICS -->
+<!-- STATS -->
 <section class="stats-section">
   <div class="container"><div class="stats-grid" id="statsGrid"></div></div>
 </section>
@@ -583,7 +594,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
   <div class="container">
-
     <div class="contact-heading reveal">
       <span class="contact-tag">GET IN TOUCH</span>
       <h2>📞 আমাদের সাথে যোগাযোগ</h2>
@@ -592,49 +602,52 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
 
     <div class="contact-grid">
 
-      <!-- INVESTMENT -->
+      <!-- AB02 -->
       <div class="contact-card reveal">
-        <div class="contact-icon">💼</div>
-        <span class="contact-label">INVESTMENT PROPOSAL</span>
+        <img class="contact-photo"
+          src="https://drive.google.com/thumbnail?id=1yN71-gKaDY_tdFb78WzF_x9z2fmxqakk&sz=w400"
+          alt="MD HASAN TAREQ"
+          loading="lazy">
+        <span class="contact-label">AB02 · INVESTMENT PROPOSAL</span>
         <h3>বিনিয়োগের প্রস্তাব</h3>
-        <p>
-          সমিতির জন্য কোনো বিনিয়োগের প্রস্তাব থাকলে
-          বিস্তারিত আলোচনার জন্য যোগাযোগ করুন।
-        </p>
+        <p>সমিতির জন্য কোনো বিনিয়োগের প্রস্তাব থাকলে বিস্তারিত আলোচনার জন্য যোগাযোগ করুন।</p>
         <div class="contact-person">MD HASAN TAREQ</div>
-        <a class="contact-call" href="tel:+8801715273069">
-          📞 01715273069
-        </a>
+        <div class="contact-actions">
+          <a class="contact-call" href="tel:+8801715273069">📞 01715273069</a>
+          <a class="contact-email" href="mailto:your-email@example.com?subject=Investment%20Proposal">✉ ইমেইল করুন</a>
+        </div>
       </div>
 
-      <!-- DEPOSIT ACCOUNT -->
+      <!-- AB10 -->
       <div class="contact-card reveal">
-        <div class="contact-icon">💰</div>
-        <span class="contact-label">DEPOSIT ACCOUNT</span>
+        <img class="contact-photo"
+          src="https://drive.google.com/thumbnail?id=1qrZBYq0DOuOhrZ-l-kVCLHqswgmUt0Iq&sz=w400"
+          alt="MD SOHEL UDDIN"
+          loading="lazy">
+        <span class="contact-label">AB10 · DEPOSIT ACCOUNT</span>
         <h3>জমার হিসাব আপডেট</h3>
-        <p>
-          আপনার জমার হিসাব আপডেট না হলে
-          অথবা কোনো অসংগতি থাকলে যোগাযোগ করুন।
-        </p>
+        <p>আপনার জমার হিসাব আপডেট না হলে অথবা কোনো অসংগতি থাকলে যোগাযোগ করুন।</p>
         <div class="contact-person">MD SOHEL UDDIN</div>
-        <a class="contact-call" href="tel:+8801831554818">
-          📞 01831554818
-        </a>
+        <div class="contact-actions">
+          <a class="contact-call" href="tel:+8801831554818">📞 01831554818</a>
+          <a class="contact-email" href="mailto:your-email@example.com?subject=Deposit%20Account%20Update">✉ ইমেইল করুন</a>
+        </div>
       </div>
 
-      <!-- WEBSITE SUPPORT -->
+      <!-- AB06 -->
       <div class="contact-card reveal">
-        <div class="contact-icon">🌐</div>
-        <span class="contact-label">WEBSITE SUPPORT</span>
+        <img class="contact-photo"
+          src="https://drive.google.com/thumbnail?id=1OWBgPIoTcg2adLbnPnucsMvOxNi93XOe&sz=w400"
+          alt="MD ABDUL MAZED"
+          loading="lazy">
+        <span class="contact-label">AB06 · WEBSITE SUPPORT</span>
         <h3>ওয়েবসাইট আপডেট</h3>
-        <p>
-          ওয়েবসাইটে কোনো তথ্য সংযোজন, সংশোধন
-          বা আপডেটের জন্য যোগাযোগ করুন।
-        </p>
+        <p>ওয়েবসাইটে কোনো তথ্য সংযোজন, সংশোধন বা আপডেটের জন্য যোগাযোগ করুন।</p>
         <div class="contact-person">MD ABDUL MAZED</div>
-        <a class="contact-call" href="tel:+8801866416007">
-          📞 01866416007
-        </a>
+        <div class="contact-actions">
+          <a class="contact-call" href="tel:+8801866416007">📞 01866416007</a>
+          <a class="contact-email" href="mailto:your-email@example.com?subject=Website%20Support">✉ ইমেইল করুন</a>
+        </div>
       </div>
 
     </div>
@@ -642,7 +655,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
     <div class="contact-footer-note reveal">
       🤝 আপনাদের সহযোগিতা ও অংশগ্রহণই আমাদের সমিতির শক্তি।
     </div>
-
   </div>
 </section>
 
@@ -668,7 +680,18 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
 
 <script>
 /* =====================================================
-   EDITABLE WEBSITE CONTENT
+   IMPORTANT SETTINGS
+===================================================== */
+
+// এখানে নিজের ইমেইল ঠিকানা বসাবেন
+const CONTACT_EMAIL = "your-email@example.com";
+
+// ওয়েব অ্যাপ লিংক
+const APP_URL = "https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec";
+
+
+/* =====================================================
+   WEBSITE CONTENT
 ===================================================== */
 
 const SITE_CONTENT = {
@@ -770,7 +793,6 @@ const SITE_CONTENT = {
   ],
 
   commitmentEnding:"সমিতি থাকবে, হিসাব থাকবে, কিন্তু সবার আগে থাকবে আমাদের বন্ধুত্ব। ❤️",
-
   footerCopyright:"© 2026 এ বি সমিতি ২০১২",
   footerCaption:"বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা"
 };
@@ -887,7 +909,6 @@ function renderFriends(){
   }).join("");
 }
 
-
 function renderNotices(){
   const list=document.getElementById("noticeList");
 
@@ -910,7 +931,6 @@ function renderNotices(){
   `).join("");
 }
 
-
 function renderStats(){
   document.getElementById("statsGrid").innerHTML=
     SITE_CONTENT.stats.map(item=>`
@@ -922,7 +942,6 @@ function renderStats(){
     `).join("");
 }
 
-
 function renderGoals(){
   document.getElementById("goalList").innerHTML=
     SITE_CONTENT.goals.map(item=>`
@@ -932,7 +951,6 @@ function renderGoals(){
       </div>
     `).join("");
 }
-
 
 function renderGallery(){
   document.getElementById("albumGrid").innerHTML=
@@ -947,7 +965,6 @@ function renderGallery(){
     `).join("");
 }
 
-
 function renderTimeline(){
   document.getElementById("timeline").innerHTML=
     SITE_CONTENT.timeline.map(item=>`
@@ -961,7 +978,6 @@ function renderTimeline(){
       </div>
     `).join("");
 }
-
 
 function renderRules(){
   document.getElementById("commitmentList").innerHTML=
@@ -1010,6 +1026,15 @@ function applyContent(){
   setText("commitmentEnding",SITE_CONTENT.commitmentEnding);
   setText("footerCopyright",SITE_CONTENT.footerCopyright);
   setText("footerCaption",SITE_CONTENT.footerCaption);
+
+  // সব যোগাযোগ কার্ডে একই ইমেইল ঠিকানা বসাবে
+  document.querySelectorAll(".contact-email").forEach(link=>{
+    const subject=new URLSearchParams(
+      link.getAttribute("href").split("?")[1] || ""
+    ).get("subject") || "AB Somiti 2012";
+
+    link.href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent(subject);
+  });
 }
 
 
@@ -1080,7 +1105,6 @@ const counterObserver=new IntersectionObserver(entries=>{
   });
 },{threshold:.5});
 
-
 const revealObserver=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
     if(entry.isIntersecting){
@@ -1089,7 +1113,6 @@ const revealObserver=new IntersectionObserver(entries=>{
     }
   });
 },{threshold:.12});
-
 
 function activateAnimations(){
   document.querySelectorAll(".reveal").forEach(element=>{
