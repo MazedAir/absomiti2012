@@ -291,20 +291,13 @@ header{
   padding:12px 25px;border-radius:30px;margin-top:20px;font-weight:700;
 }
 
-/* FOOTER */
+/* FOOTER - CONTACT REMOVED */
 footer{
   background:#061d42;color:white;
   padding:22px 15px;text-align:center;
 }
-.footer-content{max-width:430px;margin:auto}
+.footer-content{max-width:700px;margin:auto}
 footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
-.footer-contact{
-  width:fit-content;max-width:100%;
-  margin:8px auto 0;padding:7px 18px;
-  border:1px solid rgba(255,255,255,.16);
-  border-radius:12px;font-size:13px;
-}
-.footer-contact a{color:white;font-weight:700;white-space:nowrap}
 
 /* FLOATING BUTTONS */
 .floating-buttons{
@@ -507,7 +500,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   </div>
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT: CONTACT DETAILS APPEAR ONLY HERE -->
 <section class="contact-section" id="contact">
   <div class="container reveal">
     <h2 id="contactTitle"></h2>
@@ -517,15 +510,11 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- FOOTER: NO DUPLICATE CONTACT -->
 <footer>
   <div class="container footer-content">
     <p id="footerCopyright">© 2026 এ বি সমিতি ২০১২</p>
     <p id="footerCaption">বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা</p>
-    <div class="footer-contact">
-      <div>যোগাযোগ: Abdul Mazed</div>
-      <a href="tel:+8801866416007">+8801866416007</a>
-    </div>
   </div>
 </footer>
 
@@ -658,12 +647,7 @@ const SITE_CONTENT = {
 
 /* =====================================================
    NOTICE BOARD
-   নতুন নোটিশ যোগ করতে নিচের তালিকায় নতুন item দিন।
-
-   date: তারিখ
-   title: নোটিশের শিরোনাম
-   description: বিস্তারিত
-   isNew: নতুন হলে true, না হলে false
+   নতুন নোটিশ যোগ করতে নিচের তালিকায় item যোগ করুন।
 ===================================================== */
 
 const NOTICES = [
