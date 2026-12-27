@@ -450,7 +450,8 @@ header {
   line-height:1.8;
 }
 
-/* OUR COMMITMENT */
+  /* OUR COMMITMENT */
+/* ALL INFORMATION LIST */
 
 .commitment-section {
   padding:55px 0;
@@ -472,39 +473,43 @@ header {
   background:rgba(255,255,255,.09);
   border:1px solid rgba(255,255,255,.2);
   border-radius:23px;
-  padding:30px;
+  padding:25px;
 }
 
 .commitment-list {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
+  display:flex;
+  flex-direction:column;
+  gap:0;
 }
 
 .commitment-item {
   display:flex;
-  align-items:center;
-  gap:12px;
-  padding:15px;
-  background:rgba(255,255,255,.08);
-  border-radius:13px;
+  align-items:flex-start;
+  gap:13px;
+  padding:13px 8px;
+  border-bottom:1px solid rgba(255,255,255,.18);
   font-size:16px;
-  font-weight:600;
-  line-height:1.7;
+  font-weight:500;
+  line-height:1.8;
+}
+
+.commitment-item:last-child {
+  border-bottom:none;
 }
 
 .commitment-item span {
   color:var(--gold);
-  font-size:23px;
+  font-size:20px;
+  font-weight:700;
   flex-shrink:0;
 }
 
 .commitment-ending {
   text-align:center;
   border-top:1px solid rgba(255,255,255,.25);
-  margin-top:25px;
-  padding-top:22px;
-  font-size:21px;
+  margin-top:15px;
+  padding-top:20px;
+  font-size:20px;
   font-weight:700;
   line-height:1.8;
 }
@@ -512,8 +517,7 @@ header {
 .commitment-ending span {
   color:var(--gold);
 }
-
-/* TRANSPARENCY */
+  /* TRANSPARENCY */
 
 .transparency-section {
   padding:55px 0;
@@ -1318,40 +1322,50 @@ footer small {
 
 </section>
 
-<!-- OUR COMMITMENT -->
+<!-- ALL INFORMATION LIST -->
 
 <section class="commitment-section">
 
   <div class="container">
 
     <div class="section-title">
-      <h2>আমাদের অঙ্গীকার ❤️</h2>
-      <p>বন্ধুত্বের বন্ধন অটুট রাখতে আমাদের সম্মিলিত প্রতিশ্রুতি</p>
+      <h2>আমাদের সকল তথ্য ও নিয়মাবলি ❤️</h2>
+      <p>এ বি সমিতি ২০১২ • বন্ধুত্বের বন্ধন</p>
     </div>
 
     <div class="commitment-card">
 
       <div class="commitment-list">
 
-        <div class="commitment-item">
-          <span>✓</span>
-          <div>বিপদে একজন, পাশে থাকব সবাই।</div>
-        </div>
+        <div class="commitment-item"><span>✓</span><div>এ বি সমিতি ২০১২ আমাদের বন্ধুত্ব, ঐক্য ও পারস্পরিক সহযোগিতার একটি সম্মিলিত উদ্যোগ।</div></div>
 
-        <div class="commitment-item">
-          <span>✓</span>
-          <div>কারও সাফল্যে হিংসা নয়, আনন্দ ভাগাভাগি।</div>
-        </div>
+        <div class="commitment-item"><span>✓</span><div>আমাদের মূল লক্ষ্য সম্মিলিত সঞ্চয়, আর্থিক উন্নয়ন ও সুন্দর ভবিষ্যৎ গড়ে তোলা।</div></div>
 
-        <div class="commitment-item">
-          <span>✓</span>
-          <div>সবার প্রতি সম্মান, সবার প্রতি দায়িত্ব।</div>
-        </div>
+        <div class="commitment-item"><span>✓</span><div>প্রত্যেক সদস্যের প্রতি সম্মান, বিশ্বাস ও দায়িত্বশীল আচরণ বজায় রাখতে হবে।</div></div>
 
-        <div class="commitment-item">
-          <span>✓</span>
-          <div>বন্ধুত্বের বন্ধন অটুট রাখব আজীবন।</div>
-        </div>
+        <div class="commitment-item"><span>✓</span><div>প্রতি শেয়ারের মাসিক জমা নির্ধারিত নিয়ম অনুযায়ী প্রদান করতে হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>নির্ধারিত সময়ের মধ্যে মাসিক জমা পরিশোধ করতে হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>বিলম্বে জমা প্রদান করলে সমিতির নির্ধারিত নিয়ম অনুযায়ী জরিমানা প্রযোজ্য হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>প্রত্যেক সদস্যের জমা, বকেয়া ও আর্থিক লেনদেনের হিসাব সংরক্ষণ করা হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>সমিতির আয়, ব্যয়, সঞ্চয় ও বিনিয়োগের হিসাব স্বচ্ছভাবে পরিচালিত হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>সমিতির অর্থ ব্যবহারে সততা, দায়িত্বশীলতা ও জবাবদিহিতা বজায় রাখতে হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>প্রত্যেক সদস্য নিজের জমা ও বকেয়ার বিষয়ে সচেতন থাকবেন।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>সমিতির গুরুত্বপূর্ণ সিদ্ধান্ত পারস্পরিক আলোচনা ও সম্মতির ভিত্তিতে গ্রহণ করা হবে।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>বিপদে একজন, পাশে থাকব সবাই।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>কারও সাফল্যে হিংসা নয়, আনন্দ ভাগাভাগি।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>সুখে-দুঃখে একে অপরের পাশে থাকব।</div></div>
+
+        <div class="commitment-item"><span>✓</span><div>বন্ধুত্বের বন্ধন অটুট রাখব আজীবন।</div></div>
 
       </div>
 
@@ -1365,8 +1379,6 @@ footer small {
   </div>
 
 </section>
-
-<!-- TRANSPARENCY -->
 
 <section class="transparency-section">
 
