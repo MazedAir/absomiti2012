@@ -20,7 +20,7 @@
   --green:#07834f;
   --green-dark:#05683f;
   --gold:#ffe54d;
-  --white:#ffffff;
+  --white:#fff;
   --bg:#f4f7fc;
   --text:#26364b;
   --muted:#718096;
@@ -28,801 +28,346 @@
   --radius:22px;
 }
 
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{
   font-family:'Hind Siliguri',sans-serif;
   background:var(--bg);
   color:var(--text);
   line-height:1.7;
 }
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.container{width:min(1160px,92%);margin:auto}
+section{padding:75px 0}
 
-a{
-  text-decoration:none;
-  color:inherit;
-}
-
-img{
-  max-width:100%;
-  display:block;
-}
-
-.container{
-  width:min(1160px,92%);
-  margin:auto;
-}
-
-section{
-  padding:75px 0;
-}
-
-.section-heading{
-  text-align:center;
-  margin-bottom:38px;
-}
-
+.section-heading{text-align:center;margin-bottom:38px}
 .section-heading span{
-  display:inline-block;
-  color:var(--green);
-  font-weight:700;
-  font-size:14px;
-  background:#e4f7ee;
-  padding:5px 16px;
-  border-radius:30px;
-  margin-bottom:10px;
+  display:inline-block;color:var(--green);
+  font-weight:700;font-size:14px;
+  background:#e4f7ee;padding:5px 16px;
+  border-radius:30px;margin-bottom:10px;
 }
-
 .section-heading h2{
   color:var(--navy);
   font-size:clamp(26px,4vw,36px);
   line-height:1.35;
 }
-
-.section-heading p{
-  color:var(--muted);
-  margin-top:8px;
-}
+.section-heading p{color:var(--muted);margin-top:8px}
 
 /* HEADER */
-
 header{
   background:rgba(255,255,255,.97);
   box-shadow:0 3px 18px rgba(0,0,0,.05);
-  position:sticky;
-  top:0;
-  z-index:100;
+  position:sticky;top:0;z-index:100;
 }
-
 .navbar{
-  min-height:78px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+  min-height:78px;display:flex;
+  align-items:center;justify-content:space-between;gap:20px;
 }
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.brand img{
-  width:55px;
-  height:55px;
-  object-fit:contain;
-}
-
-.brand h2{
-  font-size:21px;
-  color:var(--navy);
-  line-height:1.3;
-}
-
-.brand p{
-  font-size:13px;
-  color:var(--green);
-  font-weight:600;
-}
-
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:55px;height:55px;object-fit:contain}
+.brand h2{font-size:21px;color:var(--navy);line-height:1.3}
+.brand p{font-size:13px;color:var(--green);font-weight:600}
 .nav-links{
-  display:flex;
-  align-items:center;
-  gap:22px;
-  font-size:15px;
-  font-weight:600;
+  display:flex;align-items:center;gap:22px;
+  font-size:15px;font-weight:600;
 }
-
-.nav-links a:hover{
-  color:var(--green);
-}
-
+.nav-links a:hover{color:var(--green)}
 .nav-button{
-  background:var(--green);
-  color:white!important;
-  padding:10px 19px;
-  border-radius:30px;
+  background:var(--green);color:white!important;
+  padding:10px 19px;border-radius:30px;
 }
 
-/* FRIENDS BANNER */
-
+/* FRIENDS */
 .friends-banner{
   background:linear-gradient(110deg,#082d67,#0756b5,#07834f);
-  color:white;
-  padding:30px 0 34px;
-  text-align:center;
+  color:white;padding:30px 0 34px;text-align:center;
 }
-
-.friends-banner h2{
-  font-size:clamp(23px,4vw,32px);
-  margin-bottom:5px;
-}
-
-.friends-banner>div>p{
-  color:#e8f2ff;
-  font-size:16px;
-}
-
+.friends-banner h2{font-size:clamp(23px,4vw,32px);margin-bottom:5px}
+.friends-banner>div>p{color:#e8f2ff;font-size:16px}
 .friend-message{
-  min-height:30px;
-  margin-top:8px;
-  color:var(--gold);
-  font-weight:600;
-  transition:opacity .4s;
+  min-height:30px;margin-top:8px;color:var(--gold);
+  font-weight:600;transition:opacity .4s;
 }
-
 .friends-grid{
-  display:grid;
-  grid-template-columns:repeat(6,1fr);
-  gap:17px;
-  margin-top:25px;
+  display:grid;grid-template-columns:repeat(6,1fr);
+  gap:17px;margin-top:25px;
 }
-
 .friend{
   background:rgba(255,255,255,.13);
   border:1px solid rgba(255,255,255,.17);
-  padding:13px 8px;
-  border-radius:15px;
-  transition:.3s;
+  padding:13px 8px;border-radius:15px;transition:.3s;
 }
-
-.friend:hover{
-  transform:translateY(-5px);
-  background:rgba(255,255,255,.23);
-}
-
+.friend:hover{transform:translateY(-5px);background:rgba(255,255,255,.23)}
 .friend img{
-  width:75px;
-  height:75px;
-  border-radius:50%;
-  object-fit:cover;
-  border:3px solid white;
-  margin:0 auto 8px;
+  width:75px;height:75px;border-radius:50%;
+  object-fit:cover;border:3px solid white;margin:0 auto 8px;
 }
-
-.friend h4{
-  font-size:14px;
-  color:white;
-}
-
-.friend small{
-  color:#dcecff;
-  font-size:12px;
-}
-
-.extra-friend{
-  display:none;
-}
-
-.extra-friend.show{
-  display:block;
-}
-
+.friend h4{font-size:14px;color:white}
+.friend small{color:#dcecff;font-size:12px}
+.extra-friend{display:none}
+.extra-friend.show{display:block}
 .show-friends{
-  border:1px solid white;
-  background:transparent;
-  color:white;
-  padding:9px 25px;
-  border-radius:30px;
-  margin-top:22px;
-  cursor:pointer;
-  font-family:inherit;
-  font-size:15px;
-  font-weight:600;
+  border:1px solid white;background:transparent;color:white;
+  padding:9px 25px;border-radius:30px;margin-top:22px;
+  cursor:pointer;font-size:15px;font-weight:600;
 }
+.show-friends:hover{background:white;color:var(--navy)}
 
-.show-friends:hover{
-  background:white;
-  color:var(--navy);
+/* NOTICE BOARD */
+.notice-section{padding:35px 0;background:#f4f7fc}
+.notice-board{
+  max-width:900px;margin:auto;background:white;
+  border:1px solid #e5edf7;border-radius:18px;
+  box-shadow:var(--shadow);overflow:hidden;
 }
+.notice-heading{
+  display:flex;align-items:center;gap:14px;
+  padding:20px 24px;
+  background:linear-gradient(110deg,#eaf3ff,#f0fff7);
+  border-bottom:1px solid #e8eef6;
+}
+.notice-icon{
+  width:48px;height:48px;flex-shrink:0;
+  display:grid;place-items:center;
+  background:white;border-radius:14px;font-size:25px;
+}
+.notice-heading h2{font-size:22px;color:var(--navy)}
+.notice-heading p{font-size:13px;color:var(--muted)}
+.notice-list{padding:5px 24px}
+.notice-item{
+  display:flex;align-items:flex-start;gap:15px;
+  padding:15px 0;border-bottom:1px solid #edf1f6;
+}
+.notice-item:last-child{border-bottom:0}
+.notice-date{
+  min-width:75px;text-align:center;
+  background:#eaf3ff;color:var(--blue);
+  padding:7px 9px;border-radius:10px;
+  font-size:12px;font-weight:700;
+}
+.notice-info{flex:1;min-width:0}
+.notice-info h3{font-size:16px;color:var(--navy);line-height:1.5}
+.notice-info p{font-size:14px;color:var(--muted);margin-top:3px}
+.notice-new{
+  display:inline-block;background:#fff0e9;color:#d35400;
+  font-size:10px;padding:2px 8px;border-radius:20px;
+  margin-left:6px;vertical-align:middle;font-weight:700;
+}
+.notice-empty{text-align:center;color:var(--muted);padding:25px}
 
 /* HERO */
-
-.hero{
-  padding:65px 0;
-  background:linear-gradient(135deg,#edf5ff,#f6fff9);
-}
-
+.hero{padding:65px 0;background:linear-gradient(135deg,#edf5ff,#f6fff9)}
 .hero-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:45px;
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;gap:45px;
 }
-
 .hero-tag{
-  display:inline-block;
-  background:#e2f6ec;
-  color:var(--green);
-  padding:7px 17px;
-  border-radius:30px;
-  font-size:14px;
-  font-weight:700;
-  margin-bottom:16px;
+  display:inline-block;background:#e2f6ec;color:var(--green);
+  padding:7px 17px;border-radius:30px;
+  font-size:14px;font-weight:700;margin-bottom:16px;
 }
-
 .hero h1{
   font-size:clamp(34px,5vw,52px);
-  color:var(--navy);
-  line-height:1.3;
-  margin-bottom:17px;
+  color:var(--navy);line-height:1.3;margin-bottom:17px;
 }
-
-.hero h1 em{
-  color:var(--green);
-  font-style:normal;
-}
-
-.hero-text{
-  color:#53657a;
-  font-size:17px;
-  margin-bottom:25px;
-}
-
+.hero h1 em{color:var(--green);font-style:normal}
+.hero-text{color:#53657a;font-size:17px;margin-bottom:25px}
 .primary-button{
-  display:inline-block;
-  background:var(--green);
-  color:white;
-  padding:13px 25px;
-  border-radius:12px;
-  font-weight:700;
-  box-shadow:0 7px 20px rgba(7,131,79,.2);
-  transition:.3s;
+  display:inline-block;background:var(--green);color:white;
+  padding:13px 25px;border-radius:12px;font-weight:700;
+  box-shadow:0 7px 20px rgba(7,131,79,.2);transition:.3s;
 }
-
-.primary-button:hover{
-  background:var(--green-dark);
-  transform:translateY(-3px);
-}
-
+.primary-button:hover{background:var(--green-dark);transform:translateY(-3px)}
 .hero-image{
-  position:relative;
-  overflow:hidden;
-  border-radius:25px;
-  box-shadow:var(--shadow);
-  min-height:390px;
+  position:relative;overflow:hidden;border-radius:25px;
+  box-shadow:var(--shadow);min-height:390px;
 }
-
 .hero-image img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
 }
-
 .image-caption{
-  position:absolute;
-  bottom:0;
-  left:0;
-  right:0;
-  padding:35px 23px 20px;
-  color:white;
+  position:absolute;bottom:0;left:0;right:0;
+  padding:35px 23px 20px;color:white;
   background:linear-gradient(transparent,rgba(0,0,0,.8));
 }
-
-.image-caption h3{
-  font-size:24px;
-}
-
-.image-caption p{
-  font-size:14px;
-}
+.image-caption h3{font-size:24px}
+.image-caption p{font-size:14px}
 
 /* STATISTICS */
-
-.stats-section{
-  padding:45px 0;
-  background:white;
-}
-
-.stats-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-
+.stats-section{padding:45px 0;background:white}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .stat-card{
-  padding:28px 15px;
-  text-align:center;
-  border:1px solid #e8eef6;
-  border-radius:18px;
+  padding:28px 15px;text-align:center;
+  border:1px solid #e8eef6;border-radius:18px;
   background:linear-gradient(145deg,#fff,#f5f9ff);
   box-shadow:0 5px 18px rgba(9,45,103,.04);
 }
-
-.stat-icon{
-  font-size:29px;
-  margin-bottom:5px;
-}
-
-.stat-number{
-  font-size:35px;
-  color:var(--blue);
-  font-weight:800;
-  line-height:1.3;
-}
-
-.stat-card p{
-  color:var(--muted);
-  font-weight:600;
-}
+.stat-icon{font-size:29px;margin-bottom:5px}
+.stat-number{font-size:35px;color:var(--blue);font-weight:800;line-height:1.3}
+.stat-card p{color:var(--muted);font-weight:600}
 
 /* ABOUT */
-
-.about-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-}
-
-.about-card{
-  background:white;
-  padding:30px;
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-}
-
-.about-card h3{
-  color:var(--navy);
-  font-size:22px;
-  margin-bottom:12px;
-}
-
-.about-card p{
-  color:var(--muted);
-}
-
-.goal-list{
-  display:grid;
-  gap:13px;
-  margin-top:18px;
-}
-
-.goal-item{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  font-weight:600;
-}
-
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.about-card{background:white;padding:30px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-card h3{color:var(--navy);font-size:22px;margin-bottom:12px}
+.about-card p{color:var(--muted)}
+.goal-list{display:grid;gap:13px;margin-top:18px}
+.goal-item{display:flex;align-items:center;gap:12px;font-weight:600}
 .goal-item span{
-  width:35px;
-  height:35px;
-  flex-shrink:0;
-  display:grid;
-  place-items:center;
-  background:#e8f7ef;
-  border-radius:10px;
+  width:35px;height:35px;flex-shrink:0;
+  display:grid;place-items:center;background:#e8f7ef;border-radius:10px;
 }
 
-/* PHOTO ALBUM */
-
-.album-section{
-  background:#fff;
-}
-
-.album-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-
+/* ALBUM */
+.album-section{background:#fff}
+.album-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .album-card{
-  position:relative;
-  overflow:hidden;
-  border-radius:18px;
-  background:#eef3f8;
-  box-shadow:var(--shadow);
-  cursor:pointer;
+  position:relative;overflow:hidden;border-radius:18px;
+  background:#eef3f8;box-shadow:var(--shadow);cursor:pointer;
 }
-
 .album-card img{
-  width:100%;
-  height:250px;
-  object-fit:cover;
-  transition:transform .5s;
+  width:100%;height:250px;object-fit:cover;transition:transform .5s;
 }
-
-.album-card:hover img{
-  transform:scale(1.06);
-}
-
-.album-caption{
-  padding:15px 17px;
-  background:white;
-}
-
-.album-caption h3{
-  color:var(--navy);
-  font-size:18px;
-}
-
-.album-caption p{
-  color:var(--muted);
-  font-size:14px;
-}
+.album-card:hover img{transform:scale(1.06)}
+.album-caption{padding:15px 17px;background:white}
+.album-caption h3{color:var(--navy);font-size:18px}
+.album-caption p{color:var(--muted);font-size:14px}
 
 /* LIGHTBOX */
-
 .lightbox{
-  position:fixed;
-  inset:0;
-  z-index:500;
-  background:rgba(0,0,0,.92);
-  display:none;
-  align-items:center;
-  justify-content:center;
-  padding:20px;
+  position:fixed;inset:0;z-index:500;
+  background:rgba(0,0,0,.92);display:none;
+  align-items:center;justify-content:center;padding:20px;
 }
-
-.lightbox.active{
-  display:flex;
-}
-
-.lightbox img{
-  max-width:95%;
-  max-height:85vh;
-  object-fit:contain;
-  border-radius:10px;
-}
-
+.lightbox.active{display:flex}
+.lightbox img{max-width:95%;max-height:85vh;object-fit:contain;border-radius:10px}
 .lightbox-close{
-  position:absolute;
-  top:20px;
-  right:25px;
-  color:white;
-  font-size:35px;
-  cursor:pointer;
-  background:none;
-  border:none;
+  position:absolute;top:20px;right:25px;color:white;
+  font-size:35px;cursor:pointer;background:none;border:none;
 }
 
 /* TIMELINE */
-
-.timeline{
-  max-width:750px;
-  margin:auto;
-  position:relative;
-}
-
+.timeline{max-width:750px;margin:auto;position:relative}
 .timeline:before{
-  content:"";
-  position:absolute;
-  left:19px;
-  top:10px;
-  bottom:10px;
-  width:3px;
-  background:#d8e8f8;
+  content:"";position:absolute;left:19px;top:10px;bottom:10px;
+  width:3px;background:#d8e8f8;
 }
-
-.timeline-item{
-  position:relative;
-  padding-left:60px;
-  margin-bottom:25px;
-}
-
+.timeline-item{position:relative;padding-left:60px;margin-bottom:25px}
 .timeline-dot{
-  position:absolute;
-  left:8px;
-  top:8px;
-  width:25px;
-  height:25px;
-  border:5px solid #cde6da;
-  background:var(--green);
-  border-radius:50%;
-  z-index:1;
+  position:absolute;left:8px;top:8px;width:25px;height:25px;
+  border:5px solid #cde6da;background:var(--green);
+  border-radius:50%;z-index:1;
 }
+.timeline-content{background:white;padding:20px 23px;border-radius:15px;box-shadow:var(--shadow)}
+.timeline-content small{color:var(--green);font-weight:700}
+.timeline-content h3{color:var(--navy);font-size:19px;margin:4px 0}
+.timeline-content p{color:var(--muted);font-size:14px}
 
-.timeline-content{
-  background:white;
-  padding:20px 23px;
-  border-radius:15px;
-  box-shadow:var(--shadow);
-}
-
-.timeline-content small{
-  color:var(--green);
-  font-weight:700;
-}
-
-.timeline-content h3{
-  color:var(--navy);
-  font-size:19px;
-  margin:4px 0;
-}
-
-.timeline-content p{
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* COMMITMENT LIST */
-
-.commitment-section{
-  background:linear-gradient(135deg,#edf5ff,#f3fff8);
-}
-
-.commitment-list{
-  max-width:850px;
-  margin:auto;
-  display:grid;
-  gap:12px;
-}
-
+/* COMMITMENT */
+.commitment-section{background:linear-gradient(135deg,#edf5ff,#f3fff8)}
+.commitment-list{max-width:850px;margin:auto;display:grid;gap:12px}
 .commitment-item{
-  display:flex;
-  gap:13px;
-  background:white;
-  padding:15px 18px;
-  border-radius:13px;
-  box-shadow:0 4px 15px rgba(9,45,103,.04);
+  display:flex;gap:13px;background:white;padding:15px 18px;
+  border-radius:13px;box-shadow:0 4px 15px rgba(9,45,103,.04);
 }
-
-.commitment-item span{
-  color:var(--green);
-  font-weight:800;
-}
-
+.commitment-item span{color:var(--green);font-weight:800;flex-shrink:0}
 .commitment-ending{
-  text-align:center;
-  margin-top:28px;
-  color:var(--navy);
-  font-size:19px;
-  font-weight:700;
+  text-align:center;margin-top:28px;color:var(--navy);
+  font-size:19px;font-weight:700;
 }
 
 /* CONTACT */
-
 .contact-section{
   background:linear-gradient(120deg,#092d67,#0756b5);
-  color:white;
-  text-align:center;
+  color:white;text-align:center;
 }
-
-.contact-section h2{
-  font-size:32px;
-  margin-bottom:10px;
-}
-
-.contact-section p{
-  color:#e4edff;
-}
-
+.contact-section h2{font-size:32px;margin-bottom:10px}
+.contact-section p{color:#e4edff}
 .contact-button{
-  display:inline-block;
-  background:white;
-  color:var(--navy);
-  padding:12px 25px;
-  border-radius:30px;
-  margin-top:20px;
-  font-weight:700;
+  display:inline-block;background:white;color:var(--navy);
+  padding:12px 25px;border-radius:30px;margin-top:20px;font-weight:700;
 }
 
 /* FOOTER */
-
 footer{
-  background:#061d42;
-  color:white;
-  padding:25px 0;
-  text-align:center;
+  background:#061d42;color:white;
+  padding:22px 15px;text-align:center;
 }
-
-footer p{
-  font-size:14px;
-  color:#d4e1f5;
+.footer-content{max-width:430px;margin:auto}
+footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
+.footer-contact{
+  width:fit-content;max-width:100%;
+  margin:8px auto 0;padding:7px 18px;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;font-size:13px;
 }
+.footer-contact a{color:white;font-weight:700;white-space:nowrap}
 
 /* FLOATING BUTTONS */
-
 .floating-buttons{
-  position:fixed;
-  right:17px;
-  bottom:20px;
-  z-index:90;
-  display:grid;
-  gap:10px;
+  position:fixed;right:17px;bottom:20px;z-index:90;
+  display:grid;gap:10px;
 }
-
 .float-btn{
-  width:48px;
-  height:48px;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  color:white;
-  font-size:22px;
+  width:48px;height:48px;border-radius:50%;
+  display:grid;place-items:center;color:white;font-size:22px;
   box-shadow:0 5px 15px rgba(0,0,0,.18);
 }
+.whatsapp{background:#20bd5a}
+.top-button{background:var(--blue);border:none;cursor:pointer;font-size:19px}
 
-.whatsapp{
-  background:#20bd5a;
-}
-
-.top-button{
-  background:var(--blue);
-  border:none;
-  cursor:pointer;
-  font-size:19px;
-}
-
-/* SCROLL ANIMATION */
-
-.reveal{
-  opacity:0;
-  transform:translateY(28px);
-  transition:opacity .7s ease,transform .7s ease;
-}
-
-.reveal.visible{
-  opacity:1;
-  transform:translateY(0);
-}
+/* ANIMATION */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
 
 /* RESPONSIVE */
-
 @media(max-width:900px){
-  .friends-grid{
-    grid-template-columns:repeat(4,1fr);
-  }
-
-  .hero-grid{
-    gap:25px;
-  }
-
-  .album-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
+  .friends-grid{grid-template-columns:repeat(4,1fr)}
+  .hero-grid{gap:25px}
+  .album-grid{grid-template-columns:repeat(2,1fr)}
 }
-
 @media(max-width:650px){
-  section{
-    padding:55px 0;
-  }
-
-  .navbar{
-    min-height:68px;
-  }
-
-  .brand img{
-    width:46px;
-    height:46px;
-  }
-
-  .brand h2{
-    font-size:18px;
-  }
-
-  .nav-links{
-    gap:9px;
-    font-size:12px;
-  }
-
-  .nav-links a:not(.nav-button){
-    display:none;
-  }
-
-  .nav-button{
-    padding:8px 13px;
-  }
-
-  .friends-grid{
-    grid-template-columns:repeat(3,1fr);
-    gap:9px;
-  }
-
-  .friend{
-    padding:10px 4px;
-  }
-
-  .friend img{
-    width:62px;
-    height:62px;
-  }
-
-  .friend h4{
-    font-size:12px;
-  }
-
-  .friend small{
-    font-size:10px;
-  }
-
-  .hero{
-    padding:45px 0;
-  }
-
-  .hero-grid,
-  .about-grid{
-    grid-template-columns:1fr;
-  }
-
-  .hero h1{
-    font-size:36px;
-  }
-
-  .hero-image{
-    min-height:270px;
-  }
-
-  .stats-grid{
-    gap:9px;
-  }
-
-  .stat-card{
-    padding:18px 6px;
-  }
-
-  .stat-number{
-    font-size:25px;
-  }
-
-  .stat-card p{
-    font-size:12px;
-  }
-
-  .stat-icon{
-    font-size:23px;
-  }
-
-  .album-grid{
-    grid-template-columns:1fr;
-  }
-
-  .album-card img{
-    height:230px;
-  }
-
-  .about-card{
-    padding:23px;
-  }
-
-  .timeline-item{
-    padding-left:48px;
-  }
-
-  .commitment-item{
-    padding:12px;
-    font-size:14px;
-  }
-
-  .contact-section h2{
-    font-size:27px;
-  }
+  section{padding:55px 0}
+  .navbar{min-height:68px}
+  .brand img{width:46px;height:46px}
+  .brand h2{font-size:18px}
+  .nav-links{gap:9px;font-size:12px}
+  .nav-links a:not(.nav-button){display:none}
+  .nav-button{padding:8px 13px}
+  .friends-grid{grid-template-columns:repeat(3,1fr);gap:9px}
+  .friend{padding:10px 4px}
+  .friend img{width:62px;height:62px}
+  .friend h4{font-size:12px}
+  .friend small{font-size:10px}
+  .notice-section{padding:25px 0}
+  .notice-heading{padding:16px}
+  .notice-heading h2{font-size:19px}
+  .notice-list{padding:5px 15px}
+  .notice-item{gap:10px}
+  .notice-date{min-width:65px;font-size:11px}
+  .notice-info h3{font-size:14px}
+  .notice-info p{font-size:13px}
+  .hero{padding:45px 0}
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero h1{font-size:36px}
+  .hero-image{min-height:270px}
+  .stats-grid{gap:9px}
+  .stat-card{padding:18px 6px}
+  .stat-number{font-size:25px}
+  .stat-card p{font-size:12px}
+  .stat-icon{font-size:23px}
+  .album-grid{grid-template-columns:1fr}
+  .album-card img{height:230px}
+  .about-card{padding:23px}
+  .timeline-item{padding-left:48px}
+  .commitment-item{padding:12px;font-size:14px}
+  .contact-section h2{font-size:27px}
 }
-
 @media(prefers-reduced-motion:reduce){
-  *,
-  *:before,
-  *:after{
+  *,*:before,*:after{
     scroll-behavior:auto!important;
     transition:none!important;
   }
@@ -835,7 +380,6 @@ footer p{
 <!-- HEADER -->
 <header>
   <div class="container navbar">
-
     <a href="#" class="brand">
       <img src="https://lh3.googleusercontent.com/d/1ZbBGl0Z2cBTecdKZ2GPoz8FqQnvwiqkh" alt="এ বি সমিতি লোগো">
       <div>
@@ -845,237 +389,168 @@ footer p{
     </a>
 
     <nav class="nav-links">
+      <a href="#notice">নোটিশ</a>
       <a href="#about">আমাদের সম্পর্কে</a>
       <a href="#album">স্মৃতির অ্যালবাম</a>
       <a href="#contact">যোগাযোগ</a>
-      <a class="nav-button" href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec" target="_blank">
-        ওয়েব অ্যাপ
-      </a>
+      <a class="nav-button" href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec" target="_blank" rel="noopener">ওয়েব অ্যাপ</a>
     </nav>
-
   </div>
 </header>
-
 
 <!-- FRIENDS -->
 <div class="friends-banner">
   <div class="container">
-
     <h2 id="friendsTitle">আমরা সবাই বন্ধু, এক বন্ধন ❤️</h2>
     <p id="friendsSubtitle">সকলে আমরা সকলের তরে, প্রত্যেকে আমরা পরের তরে।</p>
-
     <div class="friend-message" id="friendMessage"></div>
-
     <div class="friends-grid" id="friendsGrid"></div>
-
-    <button class="show-friends" id="showFriendsBtn" onclick="toggleFriends()">
-      সকল বন্ধু দেখুন ▼
-    </button>
-
+    <button class="show-friends" id="showFriendsBtn" onclick="toggleFriends()">সকল বন্ধু দেখুন ▼</button>
   </div>
 </div>
 
+<!-- NOTICE BOARD -->
+<section class="notice-section" id="notice">
+  <div class="container">
+    <div class="notice-board">
+      <div class="notice-heading">
+        <div class="notice-icon">📢</div>
+        <div>
+          <h2>নোটিশ বোর্ড</h2>
+          <p>এ বি সমিতি ২০১২-এর গুরুত্বপূর্ণ ঘোষণা ও আপডেট</p>
+        </div>
+      </div>
+      <div class="notice-list" id="noticeList"></div>
+    </div>
+  </div>
+</section>
 
 <!-- HERO -->
 <section class="hero">
   <div class="container hero-grid">
-
     <div class="reveal">
       <span class="hero-tag" id="heroTag">★ স্বাগতম আমাদের ওয়েবসাইটে</span>
-
-      <h1 id="heroTitle">
-        একসাথে গড়ি<br>
-        <em>সমৃদ্ধ আগামীর পথ</em>
-      </h1>
-
-      <p class="hero-text" id="heroDescription">
-        এ বি সমিতি ২০১২ একটি বন্ধুত্ব ও পারস্পরিক সহযোগিতার বন্ধন।
-        আমাদের লক্ষ্য সম্মিলিত সঞ্চয়, স্বচ্ছতা এবং পারস্পরিক উন্নয়নের মাধ্যমে এগিয়ে যাওয়া।
-      </p>
-
-      <a class="primary-button"
-         href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec"
-         target="_blank"
-         id="appButton">
-        ➜ ওয়েব অ্যাপে প্রবেশ করুন
-      </a>
+      <h1 id="heroTitle">একসাথে গড়ি<br><em>সমৃদ্ধ আগামীর পথ</em></h1>
+      <p class="hero-text" id="heroDescription"></p>
+      <a class="primary-button" href="https://script.google.com/macros/s/AKfycbwy6LAKNGPv-lf6TO-_HKdRuwU28vb9c1O6HXQsWjd374yzUMlcV4e8-PrSc-ChlXMG/exec" target="_blank" rel="noopener" id="appButton">➜ ওয়েব অ্যাপে প্রবেশ করুন</a>
     </div>
-
     <div class="hero-image reveal">
-      <img
-        src="https://drive.google.com/thumbnail?id=1R8fGUj8amhDMajYQ0ESiVY22PvtTY7zp&sz=w1200"
-        alt="এ বি সমিতি ২০১২ এর গ্রুপ ছবি">
-
+      <img src="https://drive.google.com/thumbnail?id=1R8fGUj8amhDMajYQ0ESiVY22PvtTY7zp&sz=w1200" alt="এ বি সমিতি ২০১২ এর গ্রুপ ছবি">
       <div class="image-caption">
-        <h3 id="heroImageTitle">বন্ধুত্বের বন্ধন</h3>
-        <p id="heroImageCaption">একসাথে পথচলা, একসাথে সমৃদ্ধি</p>
+        <h3 id="heroImageTitle"></h3>
+        <p id="heroImageCaption"></p>
       </div>
     </div>
-
   </div>
 </section>
-
 
 <!-- STATISTICS -->
 <section class="stats-section">
-  <div class="container">
-
-    <div class="stats-grid" id="statsGrid"></div>
-
-  </div>
+  <div class="container"><div class="stats-grid" id="statsGrid"></div></div>
 </section>
-
 
 <!-- ABOUT -->
 <section id="about">
   <div class="container">
-
     <div class="section-heading reveal">
       <span>আমাদের পরিচয়</span>
-      <h2 id="aboutTitle">বন্ধুত্বের বন্ধনে আমাদের পথচলা</h2>
-      <p id="aboutSubtitle">বিশ্বাস, ঐক্য ও সহযোগিতাই আমাদের শক্তি।</p>
+      <h2 id="aboutTitle"></h2>
+      <p id="aboutSubtitle"></p>
     </div>
-
     <div class="about-grid">
-
       <div class="about-card reveal">
-        <h3 id="aboutCardTitle">এ বি সমিতি ২০১২ সম্পর্কে</h3>
-        <p id="aboutDescription">
-          এ বি সমিতি ২০১২ একটি সম্মিলিত উদ্যোগ।
-          বন্ধুত্বের সম্পর্ক অটুট রেখে সঞ্চয়, সহযোগিতা ও
-          আর্থিক স্বচ্ছতার মাধ্যমে এগিয়ে যাওয়াই আমাদের লক্ষ্য।
-        </p>
+        <h3 id="aboutCardTitle"></h3>
+        <p id="aboutDescription"></p>
       </div>
-
       <div class="about-card reveal">
-        <h3 id="goalTitle">আমাদের লক্ষ্য ও উদ্দেশ্য</h3>
+        <h3 id="goalTitle"></h3>
         <div class="goal-list" id="goalList"></div>
       </div>
-
     </div>
   </div>
 </section>
-
 
 <!-- ALBUM -->
 <section class="album-section" id="album">
   <div class="container">
-
     <div class="section-heading reveal">
       <span>আমাদের স্মৃতি</span>
-      <h2 id="albumTitle">বন্ধুত্বের কিছু মুহূর্ত</h2>
-      <p id="albumSubtitle">স্মৃতিগুলোই আমাদের বন্ধনের গল্প বলে।</p>
+      <h2 id="albumTitle"></h2>
+      <p id="albumSubtitle"></p>
     </div>
-
     <div class="album-grid" id="albumGrid"></div>
-
   </div>
 </section>
-
 
 <!-- TIMELINE -->
 <section id="journey">
   <div class="container">
-
     <div class="section-heading reveal">
       <span>আমাদের ইতিহাস</span>
-      <h2 id="journeyTitle">আমাদের পথচলা</h2>
-      <p id="journeySubtitle">একটি বন্ধুত্ব থেকে সম্মিলিত উদ্যোগের গল্প।</p>
+      <h2 id="journeyTitle"></h2>
+      <p id="journeySubtitle"></p>
     </div>
-
     <div class="timeline" id="timeline"></div>
-
   </div>
 </section>
-
 
 <!-- COMMITMENT -->
 <section class="commitment-section" id="rules">
   <div class="container">
-
     <div class="section-heading reveal">
       <span>আমাদের অঙ্গীকার</span>
-      <h2 id="rulesTitle">আমাদের বন্ধন ও নীতিমালা</h2>
-      <p id="rulesSubtitle">একসাথে এগিয়ে যাওয়ার কিছু অঙ্গীকার।</p>
+      <h2 id="rulesTitle"></h2>
+      <p id="rulesSubtitle"></p>
     </div>
-
     <div class="commitment-list" id="commitmentList"></div>
-
-    <div class="commitment-ending reveal" id="commitmentEnding">
-      সমিতি থাকবে, হিসাব থাকবে, কিন্তু সবার আগে থাকবে আমাদের বন্ধুত্ব। ❤️
-    </div>
-
+    <div class="commitment-ending reveal" id="commitmentEnding"></div>
   </div>
 </section>
-
 
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
   <div class="container reveal">
-
-    <h2 id="contactTitle">আমাদের সাথে যোগাযোগ</h2>
-    <p id="contactSubtitle">এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন</p>
-
-    <p style="margin-top:12px;font-size:18px" id="contactPerson">
-      Abdul Mazed
-    </p>
-
-    <a class="contact-button" id="contactButton" href="tel:+8801866416007">
-      ☎ +8801866416007 কল করুন
-    </a>
-
+    <h2 id="contactTitle"></h2>
+    <p id="contactSubtitle"></p>
+    <p style="margin-top:12px;font-size:18px" id="contactPerson"></p>
+    <a class="contact-button" id="contactButton" href="tel:+8801866416007"></a>
   </div>
 </section>
 
-
 <!-- FOOTER -->
 <footer>
-  <div class="container">
+  <div class="container footer-content">
     <p id="footerCopyright">© 2026 এ বি সমিতি ২০১২</p>
     <p id="footerCaption">বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা</p>
+    <div class="footer-contact">
+      <div>যোগাযোগ: Abdul Mazed</div>
+      <a href="tel:+8801866416007">+8801866416007</a>
+    </div>
   </div>
 </footer>
 
-
 <!-- FLOATING BUTTONS -->
 <div class="floating-buttons">
-
-  <a class="float-btn whatsapp"
-     href="https://wa.me/8801866416007"
-     target="_blank"
-     aria-label="WhatsApp">
-    ☎
-  </a>
-
-  <button class="float-btn top-button"
-          onclick="window.scrollTo({top:0,behavior:'smooth'})"
-          aria-label="উপরে যান">
-    ↑
-  </button>
-
+  <a class="float-btn whatsapp" href="https://wa.me/8801866416007" target="_blank" rel="noopener" aria-label="WhatsApp">☎</a>
+  <button class="float-btn top-button" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="উপরে যান">↑</button>
 </div>
 
-
-<!-- IMAGE LIGHTBOX -->
+<!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()">×</button>
-  <img id="lightboxImage" src="" alt="বড় ছবি">
+  <button class="lightbox-close" onclick="event.stopPropagation();closeLightbox()">×</button>
+  <img id="lightboxImage" src="" alt="বড় ছবি" onclick="event.stopPropagation()">
 </div>
-
 
 <script>
-
 /* =====================================================
-   EDIT CONTENT
-   এখান থেকে লেখা, ক্যাপশন, পরিসংখ্যান ও ছবি পরিবর্তন করুন
+   EDITABLE WEBSITE CONTENT
 ===================================================== */
 
 const SITE_CONTENT = {
+  friendsTitle:"আমরা সবাই বন্ধু, এক বন্ধন ❤️",
+  friendsSubtitle:"সকলে আমরা সকলের তরে, প্রত্যেকে আমরা পরের তরে।",
 
-  friendsTitle: "আমরা সবাই বন্ধু, এক বন্ধন ❤️",
-  friendsSubtitle: "সকলে আমরা সকলের তরে, প্রত্যেকে আমরা পরের তরে।",
-
-  messages: [
+  messages:[
     "🤝 বন্ধুত্বের বন্ধন অটুট থাকুক আজীবন।",
     "❤️ একসাথে পথচলা, একসাথে সমৃদ্ধি।",
     "🌿 ঐক্য, বিশ্বাস ও সহযোগিতাই আমাদের শক্তি।",
@@ -1083,112 +558,75 @@ const SITE_CONTENT = {
     "⭐ বন্ধুত্বের বন্ধনে আমরা এক পরিবার।"
   ],
 
-  heroTag: "★ স্বাগতম আমাদের ওয়েবসাইটে",
-  heroTitle: "একসাথে গড়ি",
-  heroTitleHighlight: "সমৃদ্ধ আগামীর পথ",
+  heroTag:"★ স্বাগতম আমাদের ওয়েবসাইটে",
+  heroTitle:"একসাথে গড়ি",
+  heroTitleHighlight:"সমৃদ্ধ আগামীর পথ",
+  heroDescription:"এ বি সমিতি ২০১২ একটি বন্ধুত্ব ও পারস্পরিক সহযোগিতার বন্ধন। আমাদের লক্ষ্য সম্মিলিত সঞ্চয়, স্বচ্ছতা এবং পারস্পরিক উন্নয়নের মাধ্যমে এগিয়ে যাওয়া।",
+  appButton:"➜ ওয়েব অ্যাপে প্রবেশ করুন",
+  heroImageTitle:"বন্ধুত্বের বন্ধন",
+  heroImageCaption:"একসাথে পথচলা, একসাথে সমৃদ্ধি",
 
-  heroDescription:
-    "এ বি সমিতি ২০১২ একটি বন্ধুত্ব ও পারস্পরিক সহযোগিতার বন্ধন। আমাদের লক্ষ্য সম্মিলিত সঞ্চয়, স্বচ্ছতা এবং পারস্পরিক উন্নয়নের মাধ্যমে এগিয়ে যাওয়া।",
+  stats:[
+    {icon:"👥",value:70,suffix:"+",label:"সদস্য"},
+    {icon:"🤝",value:2012,suffix:"",label:"বন্ধুত্বের যাত্রা"},
+    {icon:"💚",value:1,suffix:"",label:"আমাদের বন্ধন"}
+  ],
 
-  appButton: "➜ ওয়েব অ্যাপে প্রবেশ করুন",
+  aboutTitle:"বন্ধুত্বের বন্ধনে আমাদের পথচলা",
+  aboutSubtitle:"বিশ্বাস, ঐক্য ও সহযোগিতাই আমাদের শক্তি।",
+  aboutCardTitle:"এ বি সমিতি ২০১২ সম্পর্কে",
+  aboutDescription:"এ বি সমিতি ২০১২ একটি সম্মিলিত উদ্যোগ। বন্ধুত্বের সম্পর্ক অটুট রেখে সঞ্চয়, সহযোগিতা ও আর্থিক স্বচ্ছতার মাধ্যমে এগিয়ে যাওয়াই আমাদের লক্ষ্য।",
+  goalTitle:"আমাদের লক্ষ্য ও উদ্দেশ্য",
 
-  heroImageTitle: "বন্ধুত্বের বন্ধন",
-  heroImageCaption: "একসাথে পথচলা, একসাথে সমৃদ্ধি",
+  goals:[
+    {icon:"🤝",text:"ঐক্য ও বন্ধুত্ব"},
+    {icon:"💰",text:"সম্মিলিত সঞ্চয়"},
+    {icon:"❤️",text:"পারস্পরিক সহযোগিতা"},
+    {icon:"🛡️",text:"আর্থিক স্বচ্ছতা"}
+  ],
 
-  stats: [
+  albumTitle:"বন্ধুত্বের কিছু মুহূর্ত",
+  albumSubtitle:"স্মৃতিগুলোই আমাদের বন্ধনের গল্প বলে।",
+
+  gallery:[
     {
-      icon: "👥",
-      value: 70,
-      suffix: "+",
-      label: "সদস্য"
+      image:"https://drive.google.com/thumbnail?id=1UgLaiiSbG4f9TuXflwlVyzKpe3QAt1zo&sz=w1200",
+      title:"📅 মাসিক সভা | এ বি সমিতি ২০১২",
+      caption:"আলোচনা, মতবিনিময় ও ভবিষ্যৎ পরিকল্পনায় এ বি সমিতি ২০১২-এর মাসিক সভা। ঐক্য ও ভ্রাতৃত্বের বন্ধনে এগিয়ে যাক আমাদের সমিতি। ❤️"
     },
     {
-      icon: "🤝",
-      value: 2012,
-      suffix: "",
-      label: "বন্ধুত্বের যাত্রা"
+      image:"https://drive.google.com/thumbnail?id=1R8fGUj8amhDMajYQ0ESiVY22PvtTY7zp&sz=w1200",
+      title:"🌙 ইফতার পার্টি ২০২৬",
+      caption:"একসঙ্গে ইফতার, একসঙ্গে আনন্দ—ভালোবাসা, বন্ধুত্ব আর ভ্রাতৃত্বের বন্ধনে কাটানো এক অসাধারণ সন্ধ্যা। স্মৃতির পাতায় আরও একটি সুন্দর আয়োজন। ❤️"
     },
     {
-      icon: "💚",
-      value: 1,
-      suffix: "",
-      label: "আমাদের বন্ধন"
+      image:"https://drive.google.com/thumbnail?id=1z55V9QlLS1QmP8SeLxkD7Ejon25EYjT9&sz=w1200",
+      title:"📝 রেজিস্ট্রেশন জমা ২০২৬",
+      caption:"নতুন পথচলার এক গুরুত্বপূর্ণ অধ্যায়। এ বি সমিতি ২০১২-এর রেজিস্ট্রেশন জমা দেওয়ার স্মরণীয় মুহূর্ত। সবার সহযোগিতা ও ভালোবাসায় এগিয়ে যাক আমাদের সমিতি। 🤝"
+    },
+    {
+      image:"https://drive.google.com/thumbnail?id=1aLhivVVym5j6aCpspVfO2VPdOldftB_0&sz=w1200",
+      title:"💍 বন্ধু শাকিলের বিবাহোৎসব ২০২৬",
+      caption:"প্রিয় বন্ধু শাকিলের জীবনের নতুন অধ্যায়ে আমরা সবাই। বন্ধুদের মিলনমেলা আর আনন্দঘন মুহূর্তে স্মরণীয় হয়ে থাকুক এই দিনটি। নবদম্পতির জন্য রইল অফুরন্ত দোয়া ও শুভকামনা। ❤️"
+    },
+    {
+      image:"https://drive.google.com/thumbnail?id=1HKU4gvFfw8jF2ZP3V_q6Hq2FSPvbtZsL&sz=w1200",
+      title:"🤲 বন্ধু আরিফের পিতার মাগফিরাত কামনায় দোয়া মাহফিল",
+      caption:"প্রিয় বন্ধু আরিফের মরহুম পিতার রুহের মাগফিরাত কামনায় দোয়ার আয়োজন। মহান আল্লাহ তাঁকে জান্নাতুল ফেরদৌস নসিব করুন এবং শোকসন্তপ্ত পরিবারকে ধৈর্য ধারণের শক্তি দিন। আমিন। 🤲"
     }
   ],
 
-  aboutTitle: "বন্ধুত্বের বন্ধনে আমাদের পথচলা",
-  aboutSubtitle: "বিশ্বাস, ঐক্য ও সহযোগিতাই আমাদের শক্তি।",
-
-  aboutCardTitle: "এ বি সমিতি ২০১২ সম্পর্কে",
-  aboutDescription:
-    "এ বি সমিতি ২০১২ একটি সম্মিলিত উদ্যোগ। বন্ধুত্বের সম্পর্ক অটুট রেখে সঞ্চয়, সহযোগিতা ও আর্থিক স্বচ্ছতার মাধ্যমে এগিয়ে যাওয়াই আমাদের লক্ষ্য।",
-
-  goalTitle: "আমাদের লক্ষ্য ও উদ্দেশ্য",
-
-  goals: [
-    {icon:"🤝", text:"ঐক্য ও বন্ধুত্ব"},
-    {icon:"💰", text:"সম্মিলিত সঞ্চয়"},
-    {icon:"❤️", text:"পারস্পরিক সহযোগিতা"},
-    {icon:"🛡️", text:"আর্থিক স্বচ্ছতা"}
+  journeyTitle:"আমাদের পথচলা",
+  journeySubtitle:"একটি বন্ধুত্ব থেকে সম্মিলিত উদ্যোগের গল্প।",
+  timeline:[
+    {date:"২০১২",title:"বন্ধুত্বের সূচনা",description:"বন্ধুত্বের বন্ধনে আমাদের একসাথে পথচলার শুরু।"},
+    {date:"জুলাই ২০২৫",title:"সম্মিলিত সঞ্চয়ের যাত্রা",description:"সদস্যদের সম্মিলিত সঞ্চয় কার্যক্রমের সূচনা।"},
+    {date:"২০২৬",title:"ডিজিটাল ব্যবস্থাপনা",description:"তথ্য, হিসাব ও কার্যক্রমকে আরও সহজ ও স্বচ্ছ করার উদ্যোগ।"}
   ],
 
-  albumTitle: "বন্ধুত্বের কিছু মুহূর্ত",
-  albumSubtitle: "স্মৃতিগুলোই আমাদের বন্ধনের গল্প বলে।",
-
-  /* নতুন ছবি যোগ করতে এই তালিকায় নতুন আইটেম যোগ করুন */
-gallery: [
-  {
-    image: "https://drive.google.com/thumbnail?id=1UgLaiiSbG4f9TuXflwlVyzKpe3QAt1zo&sz=w1200",
-    title: "📅 মাসিক সভা | এ বি সমিতি ২০১২",
-    caption: "আলোচনা, মতবিনিময় ও ভবিষ্যৎ পরিকল্পনায় এ বি সমিতি ২০১২-এর মাসিক সভা। ঐক্য ও ভ্রাতৃত্বের বন্ধনে এগিয়ে যাক আমাদের সমিতি। ❤️"
-  },
-  {
-    image: "https://drive.google.com/thumbnail?id=1R8fGUj8amhDMajYQ0ESiVY22PvtTY7zp&sz=w1200",
-    title: "🌙 ইফতার পার্টি ২০২৬",
-    caption: "একসঙ্গে ইফতার, একসঙ্গে আনন্দ—ভালোবাসা, বন্ধুত্ব আর ভ্রাতৃত্বের বন্ধনে কাটানো এক অসাধারণ সন্ধ্যা। স্মৃতির পাতায় আরও একটি সুন্দর আয়োজন। ❤️"
-  },
-  {
-    image: "https://drive.google.com/thumbnail?id=1z55V9QlLS1QmP8SeLxkD7Ejon25EYjT9&sz=w1200",
-    title: "📝 রেজিস্ট্রেশন জমা ২০২৬",
-    caption: "নতুন পথচলার এক গুরুত্বপূর্ণ অধ্যায়। এ বি সমিতি ২০১২-এর রেজিস্ট্রেশন জমা দেওয়ার স্মরণীয় মুহূর্ত। সবার সহযোগিতা ও ভালোবাসায় এগিয়ে যাক আমাদের সমিতি। 🤝"
-  },
-  {
-    image: "https://drive.google.com/thumbnail?id=1aLhivVVym5j6aCpspVfO2VPdOldftB_0&sz=w1200",
-    title: "💍 বন্ধু শাকিলের বিবাহোৎসব ২০২৬",
-    caption: "প্রিয় বন্ধু শাকিলের জীবনের নতুন অধ্যায়ে আমরা সবাই। বন্ধুদের মিলনমেলা আর আনন্দঘন মুহূর্তে স্মরণীয় হয়ে থাকুক এই দিনটি। নবদম্পতির জন্য রইল অফুরন্ত দোয়া ও শুভকামনা। ❤️"
-  },
-  {
-    image: "https://drive.google.com/thumbnail?id=1HKU4gvFfw8jF2ZP3V_q6Hq2FSPvbtZsL&sz=w1200",
-    title: "🤲 বন্ধু আরিফের পিতার মাগফিরাত কামনায় দোয়া মাহফিল",
-    caption: "প্রিয় বন্ধু আরিফের মরহুম পিতার রুহের মাগফিরাত কামনায় দোয়ার আয়োজন। মহান আল্লাহ তাঁকে জান্নাতুল ফেরদৌস নসিব করুন এবং শোকসন্তপ্ত পরিবারকে ধৈর্য ধারণের শক্তি দিন। আমিন। 🤲"
-  }
-],
-
-  journeyTitle: "আমাদের পথচলা",
-  journeySubtitle: "একটি বন্ধুত্ব থেকে সম্মিলিত উদ্যোগের গল্প।",
-
-  timeline: [
-    {
-      date: "২০১২",
-      title: "বন্ধুত্বের সূচনা",
-      description: "বন্ধুত্বের বন্ধনে আমাদের একসাথে পথচলার শুরু।"
-    },
-    {
-      date: "জুলাই ২০২৫",
-      title: "সম্মিলিত সঞ্চয়ের যাত্রা",
-      description: "সদস্যদের সম্মিলিত সঞ্চয় কার্যক্রমের সূচনা।"
-    },
-    {
-      date: "২০২৬",
-      title: "ডিজিটাল ব্যবস্থাপনা",
-      description: "তথ্য, হিসাব ও কার্যক্রমকে আরও সহজ ও স্বচ্ছ করার উদ্যোগ।"
-    }
-  ],
-
-  rulesTitle: "আমাদের বন্ধন ও নীতিমালা",
-  rulesSubtitle: "একসাথে এগিয়ে যাওয়ার কিছু অঙ্গীকার।",
-
-  rules: [
+  rulesTitle:"আমাদের বন্ধন ও নীতিমালা",
+  rulesSubtitle:"একসাথে এগিয়ে যাওয়ার কিছু অঙ্গীকার।",
+  rules:[
     "এ বি সমিতি ২০১২ আমাদের বন্ধুত্ব, ঐক্য ও পারস্পরিক সহযোগিতার একটি সম্মিলিত উদ্যোগ।",
     "সম্মিলিত সঞ্চয় ও পরিকল্পিত ব্যবস্থাপনার মাধ্যমে আর্থিক উন্নতি সাধন করা।",
     "প্রত্যেক সদস্যের প্রতি সম্মান, বিশ্বাস ও দায়িত্বশীল আচরণ বজায় রাখা।",
@@ -1206,18 +644,38 @@ gallery: [
     "বন্ধুত্বের বন্ধন অটুট রাখব আজীবন।"
   ],
 
-  commitmentEnding:
-    "সমিতি থাকবে, হিসাব থাকবে, কিন্তু সবার আগে থাকবে আমাদের বন্ধুত্ব। ❤️",
+  commitmentEnding:"সমিতি থাকবে, হিসাব থাকবে, কিন্তু সবার আগে থাকবে আমাদের বন্ধুত্ব। ❤️",
 
-  contactTitle: "আমাদের সাথে যোগাযোগ",
-  contactSubtitle: "এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন",
-  contactPerson: "Abdul Mazed",
-  phone: "+8801866416007",
+  contactTitle:"আমাদের সাথে যোগাযোগ",
+  contactSubtitle:"এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন",
+  contactPerson:"Abdul Mazed",
+  phone:"+8801866416007",
 
-  footerCopyright: "© 2026 এ বি সমিতি ২০১২",
-  footerCaption: "বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা"
-
+  footerCopyright:"© 2026 এ বি সমিতি ২০১২",
+  footerCaption:"বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা"
 };
+
+
+/* =====================================================
+   NOTICE BOARD
+   নতুন নোটিশ যোগ করতে নিচের তালিকায় নতুন item দিন।
+
+   date: তারিখ
+   title: নোটিশের শিরোনাম
+   description: বিস্তারিত
+   isNew: নতুন হলে true, না হলে false
+===================================================== */
+
+const NOTICES = [
+  /*
+  {
+    date:"২৭ ডিসেম্বর ২০২৬",
+    title:"জরুরি নোটিশ",
+    description:"সকল সদস্যকে নির্ধারিত সময়ের মধ্যে মাসিক জমা প্রদান করার অনুরোধ করা হলো।",
+    isNew:true
+  }
+  */
+];
 
 
 /* =====================================================
@@ -1225,7 +683,6 @@ gallery: [
 ===================================================== */
 
 const FRIENDS = [
-
   ["AB06","আবদুল মাজেদ","1OWBgPIoTcg2adLbnPnucsMvOxNi93XOe"],
   ["AB14","শাহাদাত হোসেন","19D5d9VWoJPEx4srcS6NX2mQtUpbN0zUw"],
   ["AB02","হাসান তারেক","1yN71-gKaDY_tdFb78WzF_x9z2fmxqakk"],
@@ -1238,7 +695,6 @@ const FRIENDS = [
   ["AB04","রেজওয়ানুর রহমান মৃদুল","1DkHTgZAp0KfDUFjdqgCRt-Awp3dChRnb"],
   ["AB69","আবদুল মাজেদ(খোকন)","11o7X90AYcIWpLOn2mLIBQ9DdYpW4Rx5Q"],
   ["AB11","মারুফ হোসেন","11aSa5g94eG42-pNSyMZZkheZV0JaGL9j"],
-
   ["AB17","ওসমান গনি","1gUlXO6U7XGKKl-3Q7jw2C25tfFkXnhk_"],
   ["AB10","সোহেল উদ্দিন","1qrZBYq0DOuOhrZ-l-kVCLHqswgmUt0Iq"],
   ["AB12","হাম্মাদুর রহমান নাহিদ","1ShJGRyQMpV1n8UPEX-LYUHoop7X2X8lK"],
@@ -1256,178 +712,169 @@ const FRIENDS = [
   ["AB24","নেওয়াজ শরিফ","1UFRUrupYzTchS6X3Pccw63VghmSvibAN"],
   ["AB49","সাইফুল ইসলাম সুজন","1Bjh7BXbadfu08eHlKPUrZICMy_tg4yo-"],
   ["AB55","আহসান হাবীব","1niFjy2NscsQndmGsB0hMHVHfLBze4ZEN"]
-  
-
 ];
 
 
 /* =====================================================
-   RENDER CONTENT
+   SAFE TEXT HELPER
 ===================================================== */
 
-function renderFriends(){
-
-  const grid = document.getElementById("friendsGrid");
-
-  grid.innerHTML = FRIENDS.map((friend,index)=>{
-
-    const extra = index >= 12 ? "extra-friend" : "";
-
-    return `
-      <div class="friend ${extra}">
-        <img
-          src="https://drive.google.com/thumbnail?id=${friend[2]}&sz=w300"
-          alt="${friend[1]}"
-          loading="lazy">
-        <h4>${friend[1]}</h4>
-        <small>${friend[0]}</small>
-      </div>
-    `;
-
-  }).join("");
-
-}
-
-
-function renderStats(){
-
-  document.getElementById("statsGrid").innerHTML =
-    SITE_CONTENT.stats.map((item,index)=>`
-      <div class="stat-card reveal">
-        <div class="stat-icon">${item.icon}</div>
-        <div class="stat-number"
-             data-target="${item.value}"
-             data-suffix="${item.suffix}">
-          0
-        </div>
-        <p>${item.label}</p>
-      </div>
-    `).join("");
-
-}
-
-
-function renderGoals(){
-
-  document.getElementById("goalList").innerHTML =
-    SITE_CONTENT.goals.map(item=>`
-      <div class="goal-item">
-        <span>${item.icon}</span>
-        ${item.text}
-      </div>
-    `).join("");
-
-}
-
-
-function renderGallery(){
-
-  document.getElementById("albumGrid").innerHTML =
-    SITE_CONTENT.gallery.map((item,index)=>`
-      <div class="album-card reveal"
-           onclick="openLightbox('${item.image}')">
-
-        <img src="${item.image}"
-             alt="${item.title}"
-             loading="lazy">
-
-        <div class="album-caption">
-          <h3>${item.title}</h3>
-          <p>${item.caption}</p>
-        </div>
-
-      </div>
-    `).join("");
-
-}
-
-
-function renderTimeline(){
-
-  document.getElementById("timeline").innerHTML =
-    SITE_CONTENT.timeline.map(item=>`
-      <div class="timeline-item reveal">
-        <div class="timeline-dot"></div>
-
-        <div class="timeline-content">
-          <small>${item.date}</small>
-          <h3>${item.title}</h3>
-          <p>${item.description}</p>
-        </div>
-
-      </div>
-    `).join("");
-
-}
-
-
-function renderRules(){
-
-  document.getElementById("commitmentList").innerHTML =
-    SITE_CONTENT.rules.map((item,index)=>`
-      <div class="commitment-item reveal">
-        <span>${String(index+1).padStart(2,"0")}.</span>
-        <p>${item}</p>
-      </div>
-    `).join("");
-
+function escapeHTML(value){
+  return String(value ?? "").replace(/[&<>"']/g,char=>({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  })[char]);
 }
 
 
 /* =====================================================
-   APPLY EDITABLE TEXT
+   RENDER FUNCTIONS
+===================================================== */
+
+function renderFriends(){
+  const grid=document.getElementById("friendsGrid");
+
+  grid.innerHTML=FRIENDS.map((friend,index)=>{
+    const extra=index>=12?"extra-friend":"";
+    return `
+      <div class="friend ${extra}">
+        <img src="https://drive.google.com/thumbnail?id=${encodeURIComponent(friend[2])}&sz=w300"
+             alt="${escapeHTML(friend[1])}" loading="lazy">
+        <h4>${escapeHTML(friend[1])}</h4>
+        <small>${escapeHTML(friend[0])}</small>
+      </div>`;
+  }).join("");
+}
+
+
+function renderNotices(){
+  const list=document.getElementById("noticeList");
+
+  if(!NOTICES.length){
+    list.innerHTML='<div class="notice-empty">📭 বর্তমানে কোনো নতুন নোটিশ নেই।</div>';
+    return;
+  }
+
+  list.innerHTML=NOTICES.map(item=>`
+    <div class="notice-item">
+      <div class="notice-date">${escapeHTML(item.date)}</div>
+      <div class="notice-info">
+        <h3>
+          ${escapeHTML(item.title)}
+          ${item.isNew?'<span class="notice-new">NEW</span>':""}
+        </h3>
+        <p>${escapeHTML(item.description)}</p>
+      </div>
+    </div>
+  `).join("");
+}
+
+
+function renderStats(){
+  document.getElementById("statsGrid").innerHTML=
+    SITE_CONTENT.stats.map(item=>`
+      <div class="stat-card reveal">
+        <div class="stat-icon">${escapeHTML(item.icon)}</div>
+        <div class="stat-number" data-target="${Number(item.value)}" data-suffix="${escapeHTML(item.suffix)}">0</div>
+        <p>${escapeHTML(item.label)}</p>
+      </div>
+    `).join("");
+}
+
+
+function renderGoals(){
+  document.getElementById("goalList").innerHTML=
+    SITE_CONTENT.goals.map(item=>`
+      <div class="goal-item">
+        <span>${escapeHTML(item.icon)}</span>
+        ${escapeHTML(item.text)}
+      </div>
+    `).join("");
+}
+
+
+function renderGallery(){
+  document.getElementById("albumGrid").innerHTML=
+    SITE_CONTENT.gallery.map((item,index)=>`
+      <div class="album-card reveal" onclick="openLightbox(${index})">
+        <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.title)}" loading="lazy">
+        <div class="album-caption">
+          <h3>${escapeHTML(item.title)}</h3>
+          <p>${escapeHTML(item.caption)}</p>
+        </div>
+      </div>
+    `).join("");
+}
+
+
+function renderTimeline(){
+  document.getElementById("timeline").innerHTML=
+    SITE_CONTENT.timeline.map(item=>`
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <small>${escapeHTML(item.date)}</small>
+          <h3>${escapeHTML(item.title)}</h3>
+          <p>${escapeHTML(item.description)}</p>
+        </div>
+      </div>
+    `).join("");
+}
+
+
+function renderRules(){
+  document.getElementById("commitmentList").innerHTML=
+    SITE_CONTENT.rules.map((item,index)=>`
+      <div class="commitment-item reveal">
+        <span>${String(index+1).padStart(2,"0")}.</span>
+        <p>${escapeHTML(item)}</p>
+      </div>
+    `).join("");
+}
+
+
+/* =====================================================
+   APPLY CONTENT
 ===================================================== */
 
 function applyContent(){
-
-  const setText = (id,value)=>{
-    const element = document.getElementById(id);
-    if(element) element.textContent = value;
+  const setText=(id,value)=>{
+    const element=document.getElementById(id);
+    if(element) element.textContent=value;
   };
 
   setText("friendsTitle",SITE_CONTENT.friendsTitle);
   setText("friendsSubtitle",SITE_CONTENT.friendsSubtitle);
-
   setText("heroTag",SITE_CONTENT.heroTag);
   setText("heroDescription",SITE_CONTENT.heroDescription);
   setText("appButton",SITE_CONTENT.appButton);
 
-  document.getElementById("heroTitle").innerHTML =
-    SITE_CONTENT.heroTitle + "<br><em>" +
-    SITE_CONTENT.heroTitleHighlight + "</em>";
+  document.getElementById("heroTitle").innerHTML=
+    escapeHTML(SITE_CONTENT.heroTitle)+"<br><em>"+
+    escapeHTML(SITE_CONTENT.heroTitleHighlight)+"</em>";
 
   setText("heroImageTitle",SITE_CONTENT.heroImageTitle);
   setText("heroImageCaption",SITE_CONTENT.heroImageCaption);
-
   setText("aboutTitle",SITE_CONTENT.aboutTitle);
   setText("aboutSubtitle",SITE_CONTENT.aboutSubtitle);
   setText("aboutCardTitle",SITE_CONTENT.aboutCardTitle);
   setText("aboutDescription",SITE_CONTENT.aboutDescription);
   setText("goalTitle",SITE_CONTENT.goalTitle);
-
   setText("albumTitle",SITE_CONTENT.albumTitle);
   setText("albumSubtitle",SITE_CONTENT.albumSubtitle);
-
   setText("journeyTitle",SITE_CONTENT.journeyTitle);
   setText("journeySubtitle",SITE_CONTENT.journeySubtitle);
-
   setText("rulesTitle",SITE_CONTENT.rulesTitle);
   setText("rulesSubtitle",SITE_CONTENT.rulesSubtitle);
   setText("commitmentEnding",SITE_CONTENT.commitmentEnding);
-
   setText("contactTitle",SITE_CONTENT.contactTitle);
   setText("contactSubtitle",SITE_CONTENT.contactSubtitle);
   setText("contactPerson",SITE_CONTENT.contactPerson);
-
   setText("footerCopyright",SITE_CONTENT.footerCopyright);
   setText("footerCaption",SITE_CONTENT.footerCaption);
 
-  document.getElementById("contactButton").href =
-    "tel:" + SITE_CONTENT.phone;
-
-  document.getElementById("contactButton").textContent =
-    "☎ " + SITE_CONTENT.phone + " কল করুন";
-
+  const contactButton=document.getElementById("contactButton");
+  contactButton.href="tel:"+SITE_CONTENT.phone;
+  contactButton.textContent="☎ "+SITE_CONTENT.phone+" কল করুন";
 }
 
 
@@ -1435,19 +882,17 @@ function applyContent(){
    FRIENDS TOGGLE
 ===================================================== */
 
-let friendsExpanded = false;
+let friendsExpanded=false;
 
 function toggleFriends(){
-
-  friendsExpanded = !friendsExpanded;
+  friendsExpanded=!friendsExpanded;
 
   document.querySelectorAll(".extra-friend").forEach(item=>{
     item.classList.toggle("show",friendsExpanded);
   });
 
-  document.getElementById("showFriendsBtn").textContent =
-    friendsExpanded ? "বন্ধ করুন ▲" : "সকল বন্ধু দেখুন ▼";
-
+  document.getElementById("showFriendsBtn").textContent=
+    friendsExpanded?"বন্ধ করুন ▲":"সকল বন্ধু দেখুন ▼";
 }
 
 
@@ -1455,94 +900,63 @@ function toggleFriends(){
    ROTATING MESSAGES
 ===================================================== */
 
-let messageIndex = 0;
+let messageIndex=0;
 
 function rotateMessage(){
+  const element=document.getElementById("friendMessage");
+  if(!element||!SITE_CONTENT.messages.length) return;
 
-  const element = document.getElementById("friendMessage");
-
-  if(!element || !SITE_CONTENT.messages.length) return;
-
-  element.style.opacity = 0;
+  element.style.opacity=0;
 
   setTimeout(()=>{
-
-    element.textContent =
-      SITE_CONTENT.messages[messageIndex];
-
-    element.style.opacity = 1;
-
-    messageIndex =
-      (messageIndex+1) % SITE_CONTENT.messages.length;
-
+    element.textContent=SITE_CONTENT.messages[messageIndex];
+    element.style.opacity=1;
+    messageIndex=(messageIndex+1)%SITE_CONTENT.messages.length;
   },350);
-
 }
 
 
 /* =====================================================
-   ANIMATED COUNTERS
+   ANIMATIONS
 ===================================================== */
 
-const counterObserver = new IntersectionObserver(entries=>{
-
+const counterObserver=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
-
     if(!entry.isIntersecting) return;
 
-    const counter = entry.target;
-    const target = Number(counter.dataset.target);
-    const suffix = counter.dataset.suffix || "";
-
-    const duration = 1300;
-    const start = performance.now();
+    const counter=entry.target;
+    const target=Number(counter.dataset.target);
+    const suffix=counter.dataset.suffix||"";
+    const duration=1300;
+    const start=performance.now();
 
     function update(now){
+      const progress=Math.min((now-start)/duration,1);
+      const eased=1-Math.pow(1-progress,3);
+      const current=Math.floor(target*eased);
 
-      const progress = Math.min((now-start)/duration,1);
-      const eased = 1-Math.pow(1-progress,3);
+      counter.textContent=current.toLocaleString("bn-BD")+suffix;
 
-      const current = Math.floor(target*eased);
-
-      counter.textContent =
-        current.toLocaleString("bn-BD") + suffix;
-
-      if(progress<1){
-        requestAnimationFrame(update);
-      }
-
+      if(progress<1) requestAnimationFrame(update);
     }
 
     requestAnimationFrame(update);
     counterObserver.unobserve(counter);
-
   });
-
 },{threshold:.5});
 
 
-/* =====================================================
-   SCROLL ANIMATION
-===================================================== */
-
-const revealObserver = new IntersectionObserver(entries=>{
-
+const revealObserver=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{
-
     if(entry.isIntersecting){
-
       entry.target.classList.add("visible");
       revealObserver.unobserve(entry.target);
-
     }
-
   });
-
 },{threshold:.12});
 
 
 function activateAnimations(){
-
   document.querySelectorAll(".reveal").forEach(element=>{
     revealObserver.observe(element);
   });
@@ -1550,7 +964,6 @@ function activateAnimations(){
   document.querySelectorAll(".stat-number").forEach(element=>{
     counterObserver.observe(element);
   });
-
 }
 
 
@@ -1558,25 +971,20 @@ function activateAnimations(){
    PHOTO LIGHTBOX
 ===================================================== */
 
-function openLightbox(image){
+function openLightbox(index){
+  const item=SITE_CONTENT.gallery[index];
+  if(!item) return;
 
-  document.getElementById("lightboxImage").src = image;
+  document.getElementById("lightboxImage").src=item.image;
   document.getElementById("lightbox").classList.add("active");
-
 }
 
 function closeLightbox(){
-
   document.getElementById("lightbox").classList.remove("active");
-
 }
 
 document.addEventListener("keydown",event=>{
-
-  if(event.key==="Escape"){
-    closeLightbox();
-  }
-
+  if(event.key==="Escape") closeLightbox();
 });
 
 
@@ -1585,20 +993,18 @@ document.addEventListener("keydown",event=>{
 ===================================================== */
 
 applyContent();
-
 renderFriends();
+renderNotices();
 renderStats();
 renderGoals();
 renderGallery();
 renderTimeline();
 renderRules();
-
 activateAnimations();
 
 rotateMessage();
 setInterval(rotateMessage,5000);
 
 </script>
-
 </body>
 </html>
