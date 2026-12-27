@@ -30,7 +30,9 @@
   box-sizing:border-box;
 }
 
-html { scroll-behavior:smooth; }
+html {
+  scroll-behavior:smooth;
+}
 
 body {
   font-family:'Hind Siliguri',sans-serif;
@@ -38,10 +40,23 @@ body {
   color:var(--text);
 }
 
-img { max-width:100%; display:block; }
-a { text-decoration:none; }
-button { font-family:inherit; cursor:pointer; }
-[hidden] { display:none!important; }
+img {
+  max-width:100%;
+  display:block;
+}
+
+a {
+  text-decoration:none;
+}
+
+button {
+  font-family:inherit;
+  cursor:pointer;
+}
+
+[hidden] {
+  display:none!important;
+}
 
 .container {
   width:min(1450px,94%);
@@ -64,7 +79,9 @@ button { font-family:inherit; cursor:pointer; }
   font-size:15px;
 }
 
-/* HEADER */
+/* =========================
+   HEADER
+========================= */
 
 header {
   background:#fff;
@@ -111,7 +128,9 @@ header {
   font-weight:700;
 }
 
-/* MAIN SLOGAN */
+/* =========================
+   FRIENDS & SLOGAN
+========================= */
 
 .friends-section {
   padding-top:16px;
@@ -172,7 +191,7 @@ header {
   transform:translateY(7px);
 }
 
-/* FRIENDS */
+/* FRIENDS GRID */
 
 .friends-grid {
   display:grid;
@@ -238,13 +257,17 @@ header {
   transform:translateY(-2px);
 }
 
-.arrow { transition:.3s; }
+.arrow {
+  transition:.3s;
+}
 
 .show-friends-btn[aria-expanded="true"] .arrow {
   transform:rotate(180deg);
 }
 
-/* HERO */
+/* =========================
+   HERO
+========================= */
 
 .hero {
   display:grid;
@@ -273,7 +296,9 @@ header {
   margin-bottom:15px;
 }
 
-.hero h2 span { color:var(--green); }
+.hero h2 span {
+  color:var(--green);
+}
 
 .hero-text p {
   color:#455b7b;
@@ -365,7 +390,9 @@ header {
   line-height:1.9;
 }
 
-/* ABOUT */
+/* =========================
+   ABOUT
+========================= */
 
 .about-section {
   padding:50px 0;
@@ -397,7 +424,9 @@ header {
   line-height:2;
 }
 
-/* OUR GOALS */
+/* =========================
+   GOALS
+========================= */
 
 .goals-section {
   padding:55px 0;
@@ -450,8 +479,9 @@ header {
   line-height:1.8;
 }
 
-  /* OUR COMMITMENT */
-/* ALL INFORMATION LIST */
+/* =========================
+   ALL INFORMATION LIST
+========================= */
 
 .commitment-section {
   padding:55px 0;
@@ -517,106 +547,10 @@ header {
 .commitment-ending span {
   color:var(--gold);
 }
-  /* TRANSPARENCY */
 
-.transparency-section {
-  padding:55px 0;
-}
-
-.transparency-card {
-  max-width:1050px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-}
-
-.transparency-item {
-  display:flex;
-  align-items:flex-start;
-  gap:15px;
-  background:white;
-  padding:23px;
-  border-radius:18px;
-  border:1px solid #dce8f8;
-  box-shadow:var(--shadow);
-}
-
-.transparency-icon {
-  width:52px;
-  height:52px;
-  border-radius:14px;
-  display:grid;
-  place-items:center;
-  background:#e3f7ee;
-  font-size:25px;
-  flex-shrink:0;
-}
-
-.transparency-item h3 {
-  color:var(--navy);
-  font-size:19px;
-  margin-bottom:5px;
-}
-
-.transparency-item p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.8;
-}
-
-/* FEATURES */
-
-.features {
-  padding:15px 0 45px;
-}
-
-.features-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
-
-.feature {
-  background:white;
-  border:1px solid #d8e6f8;
-  border-radius:20px;
-  padding:22px;
-  display:flex;
-  align-items:center;
-  gap:15px;
-  box-shadow:var(--shadow);
-}
-
-.feature-icon {
-  width:58px;
-  height:58px;
-  flex-shrink:0;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  background:var(--blue);
-  color:white;
-  font-size:27px;
-}
-
-.feature:nth-child(2) .feature-icon {
-  background:var(--green);
-}
-
-.feature h3 {
-  color:var(--navy);
-  font-size:19px;
-  margin-bottom:4px;
-}
-
-.feature p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.7;
-}
-
-/* FINAL MESSAGE */
+/* =========================
+   FINAL MESSAGE
+========================= */
 
 .final-message {
   padding:30px 20px;
@@ -638,7 +572,9 @@ header {
   margin-top:8px;
 }
 
-/* CONTACT */
+/* =========================
+   CONTACT
+========================= */
 
 .contact-section {
   padding:40px 0;
@@ -693,9 +629,16 @@ header {
   border-radius:30px;
   font-size:14px;
   font-weight:700;
+  transition:.3s;
 }
 
-/* FOOTER */
+.call-button:hover {
+  background:var(--green-dark);
+}
+
+/* =========================
+   FOOTER
+========================= */
 
 footer {
   text-align:center;
@@ -716,7 +659,9 @@ footer small {
   margin-top:5px;
 }
 
-/* TABLET */
+/* =========================
+   TABLET
+========================= */
 
 @media(max-width:1100px) {
   .friends-grid {
@@ -734,15 +679,14 @@ footer small {
   .goals-grid {
     grid-template-columns:repeat(2,1fr);
   }
-
-  .features-grid {
-    grid-template-columns:1fr;
-  }
 }
 
-/* MOBILE */
+/* =========================
+   MOBILE
+========================= */
 
 @media(max-width:600px) {
+
   header {
     padding:11px 4%;
   }
@@ -847,8 +791,7 @@ footer small {
 
   .about-section,
   .goals-section,
-  .commitment-section,
-  .transparency-section {
+  .commitment-section {
     padding:40px 0;
   }
 
@@ -891,49 +834,13 @@ footer small {
     padding:15px;
   }
 
-  .commitment-list {
-    grid-template-columns:1fr;
-    gap:10px;
-  }
-
   .commitment-item {
     font-size:14px;
-    padding:12px;
+    padding:12px 5px;
   }
 
   .commitment-ending {
     font-size:18px;
-  }
-
-  .transparency-card {
-    grid-template-columns:1fr;
-    gap:12px;
-  }
-
-  .transparency-item {
-    padding:17px;
-  }
-
-  .features {
-    padding:5px 0 30px;
-  }
-
-  .feature {
-    padding:16px;
-  }
-
-  .feature-icon {
-    width:50px;
-    height:50px;
-    font-size:23px;
-  }
-
-  .feature h3 {
-    font-size:17px;
-  }
-
-  .feature p {
-    font-size:13px;
   }
 
   .contact-section {
@@ -961,10 +868,14 @@ footer small {
   }
 }
 
-/* ACCESSIBILITY */
+/* =========================
+   ACCESSIBILITY
+========================= */
 
 @media(prefers-reduced-motion:reduce) {
-  html { scroll-behavior:auto; }
+  html {
+    scroll-behavior:auto;
+  }
 
   *,*::before,*::after {
     animation:none!important;
@@ -976,7 +887,9 @@ footer small {
 
 <body>
 
-<!-- HEADER -->
+<!-- =========================
+     HEADER
+========================= -->
 
 <header>
   <div class="logo">
@@ -998,7 +911,9 @@ footer small {
 
 <main>
 
-<!-- FRIENDS AND SLOGAN -->
+<!-- =========================
+     FRIENDS AND SLOGAN
+========================= -->
 
 <section class="friends-section container">
 
@@ -1023,155 +938,153 @@ footer small {
 
     <!-- FIRST 12 FRIENDS -->
 
-<div class="friends-grid">
+    <div class="friends-grid">
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1OWBgPIoTcg2adLbnPnucsMvOxNi93XOe&sz=w500" alt="AB01">
-    <span>আবদুল মাজেদ</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1OWBgPIoTcg2adLbnPnucsMvOxNi93XOe&sz=w500" alt="AB01">
+        <span>আবদুল মাজেদ</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=19D5d9VWoJPEx4srcS6NX2mQtUpbN0zUw&sz=w500" alt="AB14">
-    <span>শাহাদাত হোসেন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=19D5d9VWoJPEx4srcS6NX2mQtUpbN0zUw&sz=w500" alt="AB14">
+        <span>শাহাদাত হোসেন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1yN71-gKaDY_tdFb78WzF_x9z2fmxqakk&sz=w500" alt="AB02">
-    <span>হাসান তারেক</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1yN71-gKaDY_tdFb78WzF_x9z2fmxqakk&sz=w500" alt="AB02">
+        <span>হাসান তারেক</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1wY67C0KE9AI0kp7iZ0wHp1U5dTdw6yC1&sz=w500" alt="AB01">
-    <span>আরাফাত হোসাইন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1wY67C0KE9AI0kp7iZ0wHp1U5dTdw6yC1&sz=w500" alt="AB01">
+        <span>আরাফাত হোসাইন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1dFEgoFeZpctcihXJJkZ7dQNp573H2yC_&sz=w500" alt="AB54">
-    <span>হাসান মামুন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1dFEgoFeZpctcihXJJkZ7dQNp573H2yC_&sz=w500" alt="AB54">
+        <span>হাসান মামুন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1HHXBrAqCCYVWN8RS6DztWowppaeqGRsm&sz=w500" alt="AB15">
-    <span>শের আলী নয়ন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1HHXBrAqCCYVWN8RS6DztWowppaeqGRsm&sz=w500" alt="AB15">
+        <span>শের আলী নয়ন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=15yzWMLtnBSzHBBV5ENEooEJ_l2dtNWND&sz=w500" alt="AB09">
-    <span>মেহেরাজ উদ্দিন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=15yzWMLtnBSzHBBV5ENEooEJ_l2dtNWND&sz=w500" alt="AB09">
+        <span>মেহেরাজ উদ্দিন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=14n7QQ1S-jn6UcUvCRDeOqDB_7lYXTd5N&sz=w500" alt="AB18">
-    <span>রিপন চৌধুরী</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=14n7QQ1S-jn6UcUvCRDeOqDB_7lYXTd5N&sz=w500" alt="AB18">
+        <span>রিপন চৌধুরী</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1zkhwh0XYw3vMol-3IBSxzha5FkXAp11i&sz=w500" alt="AB13">
-    <span>আহমেদ সজিব</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1zkhwh0XYw3vMol-3IBSxzha5FkXAp11i&sz=w500" alt="AB13">
+        <span>আহমেদ সজিব</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1niFjy2NscsQndmGsB0hMHVHfLBze4ZEN&sz=w500" alt="AB55">
-    <span>আহসান হাবীব</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1niFjy2NscsQndmGsB0hMHVHfLBze4ZEN&sz=w500" alt="AB55">
+        <span>আহসান হাবীব</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=11o7X90AYcIWpLOn2mLIBQ9DdYpW4Rx5Q&sz=w500" alt="AB69">
-    <span>আবদুল মাজেদ(খোকন)</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=11o7X90AYcIWpLOn2mLIBQ9DdYpW4Rx5Q&sz=w500" alt="AB69">
+        <span>আবদুল মাজেদ(খোকন)</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=11aSa5g94eG42-pNSyMZZkheZV0JaGL9j&sz=w500" alt="AB11">
-    <span>মারুফ হোসেন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=11aSa5g94eG42-pNSyMZZkheZV0JaGL9j&sz=w500" alt="AB11">
+        <span>মারুফ হোসেন</span>
+      </div>
 
-</div>
+    </div>
 
+    <!-- EXTRA FRIENDS -->
 
-<!-- EXTRA FRIENDS: ADD FRIEND 13 TO 75 HERE -->
+    <div class="friends-grid" id="extraFriends" hidden>
 
-<div class="friends-grid" id="extraFriends" hidden>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1gUlXO6U7XGKKl-3Q7jw2C25tfFkXnhk_&sz=w500" alt="AB17">
+        <span>ওসমান গনি</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1gUlXO6U7XGKKl-3Q7jw2C25tfFkXnhk_&sz=w500" alt="AB17">
-    <span>ওসমান গনি</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1qrZBYq0DOuOhrZ-l-kVCLHqswgmUt0Iq&sz=w500" alt="AB10">
+        <span>সোহেল উদ্দিন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1qrZBYq0DOuOhrZ-l-kVCLHqswgmUt0Iq&sz=w500" alt="AB10">
-    <span>সোহেল উদ্দিন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1ShJGRyQMpV1n8UPEX-LYUHoop7X2X8lK&sz=w500" alt="AB12">
+        <span>হাম্মাদুর রহমান নাহিদ</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1ShJGRyQMpV1n8UPEX-LYUHoop7X2X8lK&sz=w500" alt="AB12">
-    <span>হাম্মাদুর রহমান নাহিদ</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1m-e9XJ1AUZyxogtbfl9Ewkwn-sofT41Z&sz=w500" alt="AB73">
+        <span>মোঃ আরিফ (স্কয়ার)</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1m-e9XJ1AUZyxogtbfl9Ewkwn-sofT41Z&sz=w500" alt="AB73">
-    <span>মোঃ আরিফ (স্কয়ার)</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1ZYlk-lvXfMB4RhV0bUH4bjj9j_-uMbnp&sz=w500" alt="AB27">
+        <span>আবদুজ জাহের টুটুল</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1ZYlk-lvXfMB4RhV0bUH4bjj9j_-uMbnp&sz=w500" alt="AB27">
-    <span>আবদুজ জাহের টুটুল</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1OKi6-TwKsOm0ntDDHq0Jkw9alj0exXja&sz=w500" alt="AB33">
+        <span>আহমেদ শাকিল</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1OKi6-TwKsOm0ntDDHq0Jkw9alj0exXja&sz=w500" alt="AB33">
-    <span>আহমেদ শাকিল</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=19YKOiKgMjMe74mDJ7lssNo3uN8dIrSK4&sz=w500" alt="AB16">
+        <span>মোঃ আরিফ হোসেন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=19YKOiKgMjMe74mDJ7lssNo3uN8dIrSK4&sz=w500" alt="AB16">
-    <span>মোঃ আরিফ হোসেন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=15b-cVnOr1L-T2frQEjPxcmtwItCOsJJp&sz=w500" alt="AB03">
+        <span>মোঃ বাদশা আলম</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=15b-cVnOr1L-T2frQEjPxcmtwItCOsJJp&sz=w500" alt="AB03">
-    <span>মোঃ বাদশা আলম</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1pw3fJQ_Vvl0qWphlfhrlz-BckpDhPbL3&sz=w500" alt="AB36">
+        <span>সুলতান আহমেদ সজীব</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1pw3fJQ_Vvl0qWphlfhrlz-BckpDhPbL3&sz=w500" alt="AB36">
-    <span>সুলতান আহমেদ সজীব</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1T0tm_HYXcW7oirtLEPPOidOE7MY3oPWc&sz=w500" alt="AB21">
+        <span>রাকিব মিয়া</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1T0tm_HYXcW7oirtLEPPOidOE7MY3oPWc&sz=w500" alt="AB21">
-    <span>রাকিব মিয়া</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1DW2g4mo66FjZEgsXe49Rt3NNT9vvnet6&sz=w500" alt="AB51">
+        <span>ইমরান হোসেন রুবেল</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1DW2g4mo66FjZEgsXe49Rt3NNT9vvnet6&sz=w500" alt="AB51">
-    <span>ইমরান হোসেন রুবেল</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=17LBl4f8IQvk_iDqzmyCXNqLIPahhVWUo&sz=w500" alt="AB34">
+        <span>মোঃ ফয়সেল</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=17LBl4f8IQvk_iDqzmyCXNqLIPahhVWUo&sz=w500" alt="AB34">
-    <span>মোঃ ফয়সেল</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1i5wGnBi-snFGqdbFJOdzCxA2VnN5JQi-&sz=w500" alt="AB05">
+        <span>মোঃ রায়হান উদ্দিন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1i5wGnBi-snFGqdbFJOdzCxA2VnN5JQi-&sz=w500" alt="AB05">
-    <span>মোঃ রায়হান উদ্দিন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1YmG4yTIKXJMcFLb6Khl_9u1Ur__c58L-&sz=w500" alt="AB72">
+        <span>মোঃ সারোয়ার হোসেন</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1YmG4yTIKXJMcFLb6Khl_9u1Ur__c58L-&sz=w500" alt="AB72">
-    <span>মোঃ সারোয়ার হোসেন</span>
-  </div>
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1UFRUrupYzTchS6X3Pccw63VghmSvibAN&sz=w500" alt="AB24">
+        <span>নেওয়াজ শরিফ</span>
+      </div>
 
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1UFRUrupYzTchS6X3Pccw63VghmSvibAN&sz=w500" alt="AB24">
-    <span>নেওয়াজ শরিফ</span>
-  </div>
-
-  <div class="friend">
-    <img src="https://drive.google.com/thumbnail?id=1Bjh7BXbadfu08eHlKPUrZICMy_tg4yo-&sz=w500" alt="AB49">
-    <span>সাইফুল ইসলাম সুজন</span>
-  </div>
-
+      <div class="friend">
+        <img src="https://drive.google.com/thumbnail?id=1Bjh7BXbadfu08eHlKPUrZICMy_tg4yo-&sz=w500" alt="AB49">
+        <span>সাইফুল ইসলাম সুজন</span>
+      </div>
 
       <!-- নতুন বন্ধু যোগ করতে এখানে একই নিয়ম অনুসরণ করুন -->
 
@@ -1192,7 +1105,9 @@ footer small {
   </div>
 </section>
 
-<!-- HERO -->
+<!-- =========================
+     HERO
+========================= -->
 
 <section class="hero container">
 
@@ -1252,7 +1167,9 @@ footer small {
 
 </section>
 
-<!-- ABOUT US -->
+<!-- =========================
+     ABOUT US
+========================= -->
 
 <section class="about-section">
 
@@ -1279,7 +1196,9 @@ footer small {
 
 </section>
 
-<!-- OUR GOALS -->
+<!-- =========================
+     OUR GOALS
+========================= -->
 
 <section class="goals-section">
 
@@ -1322,7 +1241,9 @@ footer small {
 
 </section>
 
-<!-- ALL INFORMATION LIST -->
+<!-- =========================
+     ALL INFORMATION & RULES
+========================= -->
 
 <section class="commitment-section">
 
@@ -1337,35 +1258,80 @@ footer small {
 
       <div class="commitment-list">
 
-        <div class="commitment-item"><span>✓</span><div>এ বি সমিতি ২০১২ আমাদের বন্ধুত্ব, ঐক্য ও পারস্পরিক সহযোগিতার একটি সম্মিলিত উদ্যোগ।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>এ বি সমিতি ২০১২ আমাদের বন্ধুত্ব, ঐক্য ও পারস্পরিক সহযোগিতার একটি সম্মিলিত উদ্যোগ।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>আমাদের মূল লক্ষ্য সম্মিলিত সঞ্চয়, আর্থিক উন্নয়ন ও সুন্দর ভবিষ্যৎ গড়ে তোলা।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>আমাদের মূল লক্ষ্য সম্মিলিত সঞ্চয়, আর্থিক উন্নয়ন ও সুন্দর ভবিষ্যৎ গড়ে তোলা।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>প্রত্যেক সদস্যের প্রতি সম্মান, বিশ্বাস ও দায়িত্বশীল আচরণ বজায় রাখতে হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>প্রত্যেক সদস্যের প্রতি সম্মান, বিশ্বাস ও দায়িত্বশীল আচরণ বজায় রাখতে হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>প্রতি শেয়ারের মাসিক জমা নির্ধারিত নিয়ম অনুযায়ী প্রদান করতে হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>প্রতি শেয়ারের মাসিক জমা নির্ধারিত নিয়ম অনুযায়ী প্রদান করতে হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>নির্ধারিত সময়ের মধ্যে মাসিক জমা পরিশোধ করতে হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>নির্ধারিত সময়ের মধ্যে মাসিক জমা পরিশোধ করতে হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>বিলম্বে জমা প্রদান করলে সমিতির নির্ধারিত নিয়ম অনুযায়ী জরিমানা প্রযোজ্য হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>বিলম্বে জমা প্রদান করলে সমিতির নির্ধারিত নিয়ম অনুযায়ী জরিমানা প্রযোজ্য হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>প্রত্যেক সদস্যের জমা, বকেয়া ও আর্থিক লেনদেনের হিসাব সংরক্ষণ করা হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>প্রত্যেক সদস্যের জমা, বকেয়া ও আর্থিক লেনদেনের হিসাব সংরক্ষণ করা হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>সমিতির আয়, ব্যয়, সঞ্চয় ও বিনিয়োগের হিসাব স্বচ্ছভাবে পরিচালিত হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>সমিতির আয়, ব্যয়, সঞ্চয় ও বিনিয়োগের হিসাব স্বচ্ছভাবে পরিচালিত হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>সমিতির অর্থ ব্যবহারে সততা, দায়িত্বশীলতা ও জবাবদিহিতা বজায় রাখতে হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>সমিতির অর্থ ব্যবহারে সততা, দায়িত্বশীলতা ও জবাবদিহিতা বজায় রাখতে হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>প্রত্যেক সদস্য নিজের জমা ও বকেয়ার বিষয়ে সচেতন থাকবেন।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>প্রত্যেক সদস্য নিজের জমা ও বকেয়ার বিষয়ে সচেতন থাকবেন।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>সমিতির গুরুত্বপূর্ণ সিদ্ধান্ত পারস্পরিক আলোচনা ও সম্মতির ভিত্তিতে গ্রহণ করা হবে।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>সমিতির গুরুত্বপূর্ণ সিদ্ধান্ত পারস্পরিক আলোচনা ও সম্মতির ভিত্তিতে গ্রহণ করা হবে।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>বিপদে একজন, পাশে থাকব সবাই।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>বিপদে একজন, পাশে থাকব সবাই।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>কারও সাফল্যে হিংসা নয়, আনন্দ ভাগাভাগি।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>কারও সাফল্যে হিংসা নয়, আনন্দ ভাগাভাগি।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>সুখে-দুঃখে একে অপরের পাশে থাকব।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>সুখে-দুঃখে একে অপরের পাশে থাকব।</div>
+        </div>
 
-        <div class="commitment-item"><span>✓</span><div>বন্ধুত্বের বন্ধন অটুট রাখব আজীবন।</div></div>
+        <div class="commitment-item">
+          <span>✓</span>
+          <div>বন্ধুত্বের বন্ধন অটুট রাখব আজীবন।</div>
+        </div>
 
       </div>
 
@@ -1380,114 +1346,9 @@ footer small {
 
 </section>
 
-<section class="transparency-section">
-
-  <div class="container">
-
-    <div class="section-title">
-      <h2>স্বচ্ছতা ও দায়িত্বশীলতা</h2>
-      <p>বিশ্বাসের ভিত্তি হোক স্বচ্ছ হিসাব ও নিয়মিত অংশগ্রহণ</p>
-    </div>
-
-    <div class="transparency-card">
-
-      <div class="transparency-item">
-        <div class="transparency-icon">📊</div>
-        <div>
-          <h3>স্বচ্ছ হিসাব</h3>
-          <p>
-            আয়, ব্যয়, সঞ্চয় ও বিনিয়োগের হিসাব
-            সঠিকভাবে সংরক্ষণ এবং সদস্যদের জন্য
-            তথ্য দেখার সুযোগ নিশ্চিত করা।
-          </p>
-        </div>
-      </div>
-
-      <div class="transparency-item">
-        <div class="transparency-icon">📅</div>
-        <div>
-          <h3>নিয়মিত সঞ্চয়</h3>
-          <p>
-            প্রত্যেক সদস্যের নিয়মিত জমা ও
-            আর্থিক দায়িত্বশীল অংশগ্রহণকে
-            উৎসাহিত করা।
-          </p>
-        </div>
-      </div>
-
-      <div class="transparency-item">
-        <div class="transparency-icon">🤝</div>
-        <div>
-          <h3>সবার অধিকার</h3>
-          <p>
-            প্রতিটি সদস্যের সম্মান, অংশগ্রহণ
-            ও ন্যায্য অধিকারকে গুরুত্ব দেওয়া।
-          </p>
-        </div>
-      </div>
-
-      <div class="transparency-item">
-        <div class="transparency-icon">📋</div>
-        <div>
-          <h3>বকেয়া সম্পর্কে সচেতনতা</h3>
-          <p>
-            নির্ধারিত সময়ে জমা পরিশোধ এবং
-            বকেয়া হালনাগাদ রাখার মাধ্যমে
-            সমিতির শৃঙ্খলা বজায় রাখা।
-          </p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FEATURES -->
-
-<section class="features">
-
-  <div class="container">
-
-    <div class="section-title">
-      <h2>আমাদের বিশেষ বৈশিষ্ট্য</h2>
-      <p>যে আদর্শগুলো আমাদের একসাথে এগিয়ে যেতে সাহায্য করে</p>
-    </div>
-
-    <div class="features-grid">
-
-      <div class="feature">
-        <div class="feature-icon">🤝</div>
-        <div>
-          <h3>ঐক্য ও বন্ধুত্ব</h3>
-          <p>পারস্পরিক বিশ্বাস ও সহযোগিতায় আমাদের সম্মিলিত পথচলা।</p>
-        </div>
-      </div>
-
-      <div class="feature">
-        <div class="feature-icon">💰</div>
-        <div>
-          <h3>সম্মিলিত সঞ্চয়</h3>
-          <p>সুশৃঙ্খল সঞ্চয় ও পরিকল্পিত আর্থিক ব্যবস্থাপনা।</p>
-        </div>
-      </div>
-
-      <div class="feature">
-        <div class="feature-icon">🛡️</div>
-        <div>
-          <h3>স্বচ্ছ হিসাব</h3>
-          <p>হিসাবের স্বচ্ছতা ও দায়িত্বশীল ব্যবস্থাপনায় আমাদের অঙ্গীকার।</p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- FINAL MESSAGE -->
+<!-- =========================
+     FINAL MESSAGE
+========================= -->
 
 <section class="final-message">
 
@@ -1504,7 +1365,9 @@ footer small {
 
 </section>
 
-<!-- CONTACT -->
+<!-- =========================
+     CONTACT
+========================= -->
 
 <section class="contact-section">
 
@@ -1543,12 +1406,14 @@ footer small {
 
 </main>
 
-<!-- FOOTER -->
+<!-- =========================
+     FOOTER
+========================= -->
 
 <footer>
 
   <div>
-    © 2026 <span>এ বি সমিতি ২০১২</span>
+    © 2025 <span>এ বি সমিতি ২০১২</span>
   </div>
 
   <small>
@@ -1557,7 +1422,9 @@ footer small {
 
 </footer>
 
-<!-- JAVASCRIPT -->
+<!-- =========================
+     JAVASCRIPT
+========================= -->
 
 <script>
 
@@ -1588,7 +1455,7 @@ showFriendsBtn.addEventListener("click", function() {
 
 });
 
-/* MESSAGE SLIDER */
+/* ROTATING MESSAGES */
 
 const messages = [
 
