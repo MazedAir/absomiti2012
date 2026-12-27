@@ -281,17 +281,92 @@ header{
 
 /* CONTACT */
 .contact-section{
-  background:linear-gradient(120deg,#092d67,#0756b5);
-  color:white;text-align:center;
+  padding:75px 0;
+  background:linear-gradient(135deg,#edf5ff,#f4f7fc);
 }
-.contact-section h2{font-size:32px;margin-bottom:10px}
-.contact-section p{color:#e4edff}
-.contact-button{
-  display:inline-block;background:white;color:var(--navy);
-  padding:12px 25px;border-radius:30px;margin-top:20px;font-weight:700;
+.contact-heading{text-align:center;margin-bottom:38px}
+.contact-tag{
+  display:inline-block;
+  background:#e4f7ee;color:var(--green);
+  padding:5px 16px;border-radius:30px;
+  font-size:13px;font-weight:700;
+}
+.contact-heading h2{
+  color:var(--navy);font-size:clamp(27px,4vw,36px);
+  margin-top:12px;line-height:1.4;
+}
+.contact-heading p{color:var(--muted);margin-top:6px}
+
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.contact-card{
+  background:white;
+  border:1px solid #e4ebf5;
+  border-radius:20px;
+  padding:28px 22px;
+  text-align:center;
+  box-shadow:var(--shadow);
+  transition:transform .3s,box-shadow .3s;
+}
+.contact-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 18px 38px rgba(9,45,103,.13);
+}
+.contact-icon{
+  width:65px;height:65px;
+  margin:0 auto 15px;
+  display:grid;place-items:center;
+  background:#eaf3ff;
+  border-radius:18px;
+  font-size:29px;
+}
+.contact-label{
+  color:var(--blue);
+  font-size:11px;font-weight:800;
+  letter-spacing:1px;
+}
+.contact-card h3{
+  color:var(--navy);
+  font-size:21px;margin:9px 0;
+}
+.contact-card p{
+  color:var(--muted);
+  font-size:14px;line-height:1.8;
+  min-height:76px;
+}
+.contact-person{
+  border-top:1px solid #edf1f6;
+  padding:15px 0 12px;
+  margin-top:15px;
+  color:var(--navy);
+  font-size:15px;
+  font-weight:700;
+}
+.contact-call{
+  display:block;
+  background:var(--blue);
+  color:white!important;
+  padding:12px 15px;
+  border-radius:11px;
+  font-size:15px;
+  font-weight:700;
+  transition:.3s;
+}
+.contact-call:hover{background:var(--navy)}
+.contact-footer-note{
+  margin-top:28px;
+  padding:16px;
+  border-radius:13px;
+  background:#e5f1ff;
+  color:var(--navy);
+  text-align:center;
+  font-weight:600;
 }
 
-/* FOOTER - CONTACT REMOVED */
+/* FOOTER */
 footer{
   background:#061d42;color:white;
   padding:22px 15px;text-align:center;
@@ -321,7 +396,9 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   .friends-grid{grid-template-columns:repeat(4,1fr)}
   .hero-grid{gap:25px}
   .album-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:repeat(2,1fr)}
 }
+
 @media(max-width:650px){
   section{padding:55px 0}
   .navbar{min-height:68px}
@@ -357,8 +434,11 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   .about-card{padding:23px}
   .timeline-item{padding-left:48px}
   .commitment-item{padding:12px;font-size:14px}
-  .contact-section h2{font-size:27px}
+  .contact-grid{grid-template-columns:1fr}
+  .contact-card{padding:25px 20px}
+  .contact-card p{min-height:auto}
 }
+
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{
     scroll-behavior:auto!important;
@@ -500,17 +580,73 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.7}
   </div>
 </section>
 
-<!-- CONTACT: CONTACT DETAILS APPEAR ONLY HERE -->
+<!-- CONTACT -->
 <section class="contact-section" id="contact">
-  <div class="container reveal">
-    <h2 id="contactTitle"></h2>
-    <p id="contactSubtitle"></p>
-    <p style="margin-top:12px;font-size:18px" id="contactPerson"></p>
-    <a class="contact-button" id="contactButton" href="tel:+8801866416007"></a>
+  <div class="container">
+
+    <div class="contact-heading reveal">
+      <span class="contact-tag">GET IN TOUCH</span>
+      <h2>📞 আমাদের সাথে যোগাযোগ</h2>
+      <p>এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- INVESTMENT -->
+      <div class="contact-card reveal">
+        <div class="contact-icon">💼</div>
+        <span class="contact-label">INVESTMENT PROPOSAL</span>
+        <h3>বিনিয়োগের প্রস্তাব</h3>
+        <p>
+          সমিতির জন্য কোনো বিনিয়োগের প্রস্তাব থাকলে
+          বিস্তারিত আলোচনার জন্য যোগাযোগ করুন।
+        </p>
+        <div class="contact-person">MD HASAN TAREQ</div>
+        <a class="contact-call" href="tel:+8801715273069">
+          📞 01715273069
+        </a>
+      </div>
+
+      <!-- DEPOSIT ACCOUNT -->
+      <div class="contact-card reveal">
+        <div class="contact-icon">💰</div>
+        <span class="contact-label">DEPOSIT ACCOUNT</span>
+        <h3>জমার হিসাব আপডেট</h3>
+        <p>
+          আপনার জমার হিসাব আপডেট না হলে
+          অথবা কোনো অসংগতি থাকলে যোগাযোগ করুন।
+        </p>
+        <div class="contact-person">MD SOHEL UDDIN</div>
+        <a class="contact-call" href="tel:+8801831554818">
+          📞 01831554818
+        </a>
+      </div>
+
+      <!-- WEBSITE SUPPORT -->
+      <div class="contact-card reveal">
+        <div class="contact-icon">🌐</div>
+        <span class="contact-label">WEBSITE SUPPORT</span>
+        <h3>ওয়েবসাইট আপডেট</h3>
+        <p>
+          ওয়েবসাইটে কোনো তথ্য সংযোজন, সংশোধন
+          বা আপডেটের জন্য যোগাযোগ করুন।
+        </p>
+        <div class="contact-person">MD ABDUL MAZED</div>
+        <a class="contact-call" href="tel:+8801866416007">
+          📞 01866416007
+        </a>
+      </div>
+
+    </div>
+
+    <div class="contact-footer-note reveal">
+      🤝 আপনাদের সহযোগিতা ও অংশগ্রহণই আমাদের সমিতির শক্তি।
+    </div>
+
   </div>
 </section>
 
-<!-- FOOTER: NO DUPLICATE CONTACT -->
+<!-- FOOTER -->
 <footer>
   <div class="container footer-content">
     <p id="footerCopyright">© 2026 এ বি সমিতি ২০১২</p>
@@ -635,11 +771,6 @@ const SITE_CONTENT = {
 
   commitmentEnding:"সমিতি থাকবে, হিসাব থাকবে, কিন্তু সবার আগে থাকবে আমাদের বন্ধুত্ব। ❤️",
 
-  contactTitle:"আমাদের সাথে যোগাযোগ",
-  contactSubtitle:"এ বি সমিতি ২০১২ | বন্ধুত্বের বন্ধন",
-  contactPerson:"Abdul Mazed",
-  phone:"+8801866416007",
-
   footerCopyright:"© 2026 এ বি সমিতি ২০১২",
   footerCaption:"বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা"
 };
@@ -647,9 +778,7 @@ const SITE_CONTENT = {
 
 /* =====================================================
    NOTICE BOARD
-   নতুন নোটিশ যোগ করতে নিচের তালিকায় item যোগ করুন।
 ===================================================== */
-
 
 const NOTICES = [
   {
@@ -689,7 +818,6 @@ const NOTICES = [
     isNew:false
   }
 ];
-
 
 
 /* =====================================================
@@ -880,15 +1008,8 @@ function applyContent(){
   setText("rulesTitle",SITE_CONTENT.rulesTitle);
   setText("rulesSubtitle",SITE_CONTENT.rulesSubtitle);
   setText("commitmentEnding",SITE_CONTENT.commitmentEnding);
-  setText("contactTitle",SITE_CONTENT.contactTitle);
-  setText("contactSubtitle",SITE_CONTENT.contactSubtitle);
-  setText("contactPerson",SITE_CONTENT.contactPerson);
   setText("footerCopyright",SITE_CONTENT.footerCopyright);
   setText("footerCaption",SITE_CONTENT.footerCaption);
-
-  const contactButton=document.getElementById("contactButton");
-  contactButton.href="tel:"+SITE_CONTENT.phone;
-  contactButton.textContent="☎ "+SITE_CONTENT.phone+" কল করুন";
 }
 
 
