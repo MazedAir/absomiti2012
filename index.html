@@ -455,6 +455,29 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* NEW YEAR & BIRTHDAY CELEBRATION */
+.celebration-section{padding:34px 0;background:linear-gradient(135deg,#fff8e7,#eef7ff)}
+.celebration-card{max-width:1080px;margin:auto;position:relative;overflow:hidden;border-radius:25px;padding:34px 28px;color:#fff;text-align:center;background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.2),transparent 25%),linear-gradient(120deg,#092d67,#0756b5 58%,#07834f);box-shadow:0 18px 42px rgba(9,45,103,.16)}
+.celebration-card:before,.celebration-card:after{content:"✦";position:absolute;color:rgba(255,255,255,.18);font-size:100px;line-height:1}
+.celebration-card:before{left:18px;top:5px}.celebration-card:after{right:20px;bottom:-18px}
+.celebration-inner{position:relative;z-index:1}
+.celebration-kicker{display:inline-block;padding:5px 15px;border:1px solid rgba(255,255,255,.45);border-radius:30px;font-size:13px;font-weight:700;letter-spacing:.4px}
+.celebration-card h2{font-size:clamp(29px,5vw,48px);line-height:1.2;margin:14px 0 8px;color:#ffe98a}
+.celebration-card .celebration-sub{font-size:17px;color:#f0f7ff}
+.celebration-wish{max-width:790px;margin:18px auto 0;font-size:15px;color:#fff;line-height:1.9}
+.birthday-panel{max-width:1080px;margin:22px auto 0;background:#fff;border:1px solid #e7edf6;border-radius:22px;padding:25px;box-shadow:var(--shadow)}
+.birthday-heading{text-align:center;margin-bottom:18px}
+.birthday-heading .cake{font-size:30px}
+.birthday-heading h3{font-size:24px;color:var(--navy)}
+.birthday-heading p{color:var(--muted);font-size:14px}
+.birthday-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.birthday-person{padding:17px;border-radius:15px;text-align:center;background:linear-gradient(145deg,#fff8e9,#f1f7ff);border:1px solid #e8edf5}
+.birthday-person strong{display:block;color:var(--navy);font-size:17px}
+.birthday-person small{color:var(--green);font-weight:700}
+.birthday-empty{text-align:center;color:var(--muted);padding:18px;background:#f7f9fc;border-radius:13px}
+@media(max-width:650px){.celebration-card{padding:27px 17px}.celebration-card .celebration-sub{font-size:15px}.birthday-panel{padding:19px 14px}}
+
 </style>
 </head>
 
@@ -490,6 +513,37 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
     <button class="show-friends" id="showFriendsBtn" onclick="toggleFriends()">সকল বন্ধু দেখুন ▼</button>
   </div>
 </div>
+
+
+<!-- NEW YEAR & BIRTHDAY WISHES -->
+<section class="celebration-section" id="celebration">
+  <div class="container">
+    <div class="celebration-card reveal">
+      <div class="celebration-inner">
+        <span class="celebration-kicker">এ বি সমিতি ২০১২ • বন্ধুত্বের বন্ধন</span>
+        <h2>🎉 HAPPY NEW YEAR 2027 🎊</h2>
+        <p class="celebration-sub">নতুন বছর হোক আনন্দ, সুস্বাস্থ্য, শান্তি ও সাফল্যে ভরপুর।</p>
+        <p class="celebration-wish">পুরোনো বছরের সব স্মৃতি সঙ্গে নিয়ে নতুন বছরে আমাদের বন্ধুত্ব, ভালোবাসা ও পারস্পরিক সহযোগিতার বন্ধন আরও দৃঢ় হোক। এ বি সমিতি ২০১২-এর সকল সদস্য ও তাঁদের পরিবারের জন্য রইল আন্তরিক শুভেচ্ছা ও অফুরন্ত শুভকামনা। ❤️</p>
+      </div>
+    </div>
+    <div class="birthday-panel reveal">
+      <div class="birthday-heading">
+        <div class="cake">🎂🎈</div>
+        <h3>জন্মদিনের আন্তরিক শুভেচ্ছা</h3>
+        <p>এ বি সমিতি ২০১২ পরিবারের সকল সদস্যের জন্য রইল ভালোবাসা ও শুভকামনা।</p>
+      </div>
+      <div class="birthday-list">
+        <div class="birthday-person">
+          <div style="font-size:27px;margin-bottom:5px">🎉🎂</div>
+          <strong>শুভ জন্মদিন!</strong>
+          <p style="margin-top:10px;color:#53657a;font-size:14px;line-height:1.8">
+            এ বি সমিতি-২০১২ পরিবারের পক্ষ থেকে জন্মদিন উপলক্ষে সকল সদস্যের জন্য রইল আন্তরিক শুভেচ্ছা ও ভালোবাসা। সবার জীবন আনন্দ, সুস্বাস্থ্য, শান্তি ও সাফল্যে ভরে উঠুক। মহান আল্লাহ সবার নেক আশা পূরণ করুন। আমাদের বন্ধুত্বের বন্ধন অটুট থাকুক সবসময়। ❤️
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- NOTICE -->
 <section class="notice-section" id="notice">
@@ -656,7 +710,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 <!-- FOOTER -->
 <footer>
   <div class="container footer-content">
-    <p id="footerCopyright">© 2026 এ বি সমিতি ২০১২</p>
+    <p id="footerCopyright">© 2027 এ বি সমিতি ২০১২</p>
     <p id="footerCaption">বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা</p>
   </div>
 </footer>
@@ -784,7 +838,7 @@ const SITE_CONTENT = {
   ],
 
   commitmentEnding:"সমিতি থাকবে, হিসাব থাকবে, কিন্তু সবার আগে থাকবে আমাদের বন্ধুত্ব। ❤️",
-  footerCopyright:"© 2026 এ বি সমিতি ২০১২",
+  footerCopyright:"© 2027 এ বি সমিতি ২০১২",
   footerCaption:"বন্ধুত্বের বন্ধন | আমাদের সম্মিলিত পথচলা"
 };
 
@@ -868,6 +922,7 @@ const FRIENDS = [
   ["AB49","সাইফুল ইসলাম সুজন","1Bjh7BXbadfu08eHlKPUrZICMy_tg4yo-"],
   ["AB55","আহসান হাবীব","1niFjy2NscsQndmGsB0hMHVHfLBze4ZEN"]
 ];
+
 
 
 /* =====================================================
