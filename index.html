@@ -458,12 +458,12 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 
 /* NEW YEAR & BIRTHDAY CELEBRATION */
 .celebration-section{padding:34px 0;background:linear-gradient(135deg,#fff8e7,#eef7ff)}
-.celebration-card{max-width:1080px;margin:auto;position:relative;overflow:hidden;border-radius:25px;padding:34px 28px;color:#fff;text-align:center;background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.2),transparent 25%),linear-gradient(120deg,#092d67,#0756b5 58%,#07834f);box-shadow:0 18px 42px rgba(9,45,103,.16)}
+.celebration-card{max-width:1080px;margin:auto;position:relative;overflow:hidden;border-radius:25px;padding:34px 28px;color:#fff;text-align:center;background:linear-gradient(120deg,#092d67,#0756b5,#07834f,#0756b5,#092d67);background-size:260% 260%;animation:newYearGradient 12s ease infinite;box-shadow:0 18px 42px rgba(9,45,103,.20)}
 .celebration-card:before,.celebration-card:after{content:"✦";position:absolute;color:rgba(255,255,255,.18);font-size:100px;line-height:1}
-.celebration-card:before{left:18px;top:5px}.celebration-card:after{right:20px;bottom:-18px}
+.celebration-card:before{left:18px;top:5px;animation:starFloat 4s ease-in-out infinite}.celebration-card:after{right:20px;bottom:-18px;animation:starFloat 5s ease-in-out infinite reverse}
 .celebration-inner{position:relative;z-index:1}
-.celebration-kicker{display:inline-block;padding:5px 15px;border:1px solid rgba(255,255,255,.45);border-radius:30px;font-size:13px;font-weight:700;letter-spacing:.4px}
-.celebration-card h2{font-size:clamp(29px,5vw,48px);line-height:1.2;margin:14px 0 8px;color:#ffe98a}
+.celebration-kicker{display:inline-block;padding:5px 15px;border:1px solid rgba(255,255,255,.45);border-radius:30px;font-size:13px;font-weight:700;letter-spacing:.4px;animation:kickerShine 3s ease-in-out infinite}
+.celebration-card h2{font-size:clamp(29px,5vw,48px);line-height:1.2;margin:14px 0 8px;color:#ffe98a;animation:newYearGlow 2.8s ease-in-out infinite;transform-origin:center}
 .celebration-card .celebration-sub{font-size:17px;color:#f0f7ff}
 .celebration-wish{max-width:790px;margin:18px auto 0;font-size:15px;color:#fff;line-height:1.9}
 .birthday-panel{max-width:1080px;margin:22px auto 0;background:#fff;border:1px solid #e7edf6;border-radius:22px;padding:25px;box-shadow:var(--shadow)}
@@ -476,6 +476,11 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 .birthday-person strong{display:block;color:var(--navy);font-size:17px}
 .birthday-person small{color:var(--green);font-weight:700}
 .birthday-empty{text-align:center;color:var(--muted);padding:18px;background:#f7f9fc;border-radius:13px}
+@keyframes newYearGradient{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes newYearGlow{0%,100%{transform:scale(1);text-shadow:0 0 5px rgba(255,233,138,.25),0 0 14px rgba(255,233,138,.18)}50%{transform:scale(1.045);text-shadow:0 0 10px rgba(255,233,138,.85),0 0 26px rgba(255,233,138,.55),0 0 42px rgba(255,255,255,.22)}}
+@keyframes starFloat{0%,100%{transform:translateY(0) rotate(0deg);opacity:.45}50%{transform:translateY(-12px) rotate(18deg);opacity:.9}}
+@keyframes kickerShine{0%,100%{box-shadow:0 0 0 rgba(255,255,255,0)}50%{box-shadow:0 0 18px rgba(255,255,255,.22)}}
+@media(prefers-reduced-motion:reduce){.celebration-card,.celebration-card h2,.celebration-card:before,.celebration-card:after,.celebration-kicker{animation:none!important}}
 @media(max-width:650px){.celebration-card{padding:27px 17px}.celebration-card .celebration-sub{font-size:15px}.birthday-panel{padding:19px 14px}}
 
 </style>
