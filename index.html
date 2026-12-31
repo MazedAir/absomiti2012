@@ -484,25 +484,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 @media(prefers-reduced-motion:reduce){.celebration-card,.celebration-card h2,.celebration-card:before,.celebration-card:after,.celebration-kicker{animation:none!important}}
 @media(max-width:650px){.celebration-card{padding:27px 17px}.celebration-card .celebration-sub{font-size:15px}.birthday-panel{padding:19px 14px}}
 
-
-/* PUBLIC VISITOR COUNTER */
-.visitor-section{padding:52px 0;background:linear-gradient(135deg,#edf5ff,#f3fff8)}
-.visitor-wrap{max-width:1080px;margin:auto}
-.visitor-heading{text-align:center;margin-bottom:25px}
-.visitor-heading span{display:inline-block;padding:5px 15px;border-radius:30px;background:#e4f7ee;color:var(--green);font-size:13px;font-weight:700}
-.visitor-heading h2{color:var(--navy);font-size:clamp(25px,4vw,34px);margin-top:9px}
-.visitor-heading p{color:var(--muted);margin-top:4px;font-size:14px}
-.visitor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.visitor-card{position:relative;overflow:hidden;text-align:center;background:#fff;border:1px solid #e4ebf5;border-radius:19px;padding:24px 14px;box-shadow:0 8px 24px rgba(9,45,103,.07);transition:transform .25s,box-shadow .25s}
-.visitor-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.visitor-card:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--green))}
-.visitor-icon{font-size:28px;margin-bottom:5px}
-.visitor-number{font-size:clamp(25px,4vw,36px);font-weight:800;line-height:1.35;color:var(--blue);min-height:49px}
-.visitor-label{color:var(--navy);font-weight:700;font-size:15px}
-.visitor-note{font-size:11px;color:var(--muted);margin-top:5px}
-.visitor-card .counterapi{min-height:49px;display:flex;align-items:center;justify-content:center;font-size:clamp(25px,4vw,36px);font-weight:800;color:var(--blue)}
-@media(max-width:650px){.visitor-section{padding:42px 0}.visitor-grid{gap:9px}.visitor-card{padding:19px 6px;border-radius:15px}.visitor-icon{font-size:23px}.visitor-label{font-size:12px}.visitor-note{font-size:10px}.visitor-number{font-size:25px}}
-
 </style>
 </head>
 
@@ -669,47 +650,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
   </div>
 </section>
 
-
-<!-- PUBLIC VISITOR COUNTER -->
-<section class="visitor-section" id="visitor-count">
-  <div class="container visitor-wrap">
-    <div class="visitor-heading reveal">
-      <span>🌐 WEBSITE ACTIVITY</span>
-      <h2>এ বি পরিবারের অনলাইন উপস্থিতি</h2>
-      <p>আমাদের ব্যাচের বন্ধুদের অংশগ্রহণেই প্রাণবন্ত আমাদের এই ডিজিটাল মিলনমেলা। ❤️</p>
-    </div>
-    <!-- প্রতিটি পেজ ভিজিট একবার করে গণনা করার অদৃশ্য ট্র্যাকার -->
-    <div class="counterapi" ns="ab-somiti-2012" action="view" key="homepage" invisible="true" noCss="true"></div>
-    <div class="visitor-grid">
-      <div class="visitor-card reveal">
-        <div class="visitor-icon">👥</div>
-        <div class="visitor-number">
-          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="total" unique="true" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
-        </div>
-        <div class="visitor-label">সর্বমোট উপস্থিতি</div>
-        <div class="visitor-note">শুরু থেকে এখন পর্যন্ত</div>
-      </div>
-      <div class="visitor-card reveal">
-        <div class="visitor-icon">📅</div>
-        <div class="visitor-number">
-          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="24h" unique="true" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
-        </div>
-        <div class="visitor-label">গত ২৪ ঘণ্টায় উপস্থিতি</div>
-        <div class="visitor-note">গত ২৪ ঘণ্টার ইউনিক উপস্থিতি</div>
-      </div>
-      <div class="visitor-card reveal">
-        <div class="visitor-icon">🟢</div>
-        <div class="visitor-number">
-          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="30m" unique="true" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
-        </div>
-        <div class="visitor-label">সাম্প্রতিক সক্রিয় বন্ধু</div>
-        <div class="visitor-note">গত ৩০ মিনিটে ভিজিট করেছেন</div>
-      </div>
-    </div>
-    <div class="visitor-note" style="text-align:center;margin-top:14px">ভিজিটর পরিসংখ্যান CounterAPI-এর মাধ্যমে গণনা করা হয়।</div>
-  </div>
-</section>
-
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
   <div class="container">
@@ -793,8 +733,6 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
   <button class="lightbox-close" onclick="event.stopPropagation();closeLightbox()">×</button>
   <img id="lightboxImage" src="" alt="বড় ছবি" onclick="event.stopPropagation()">
 </div>
-
-<script src="https://counterapi.com/c.js" async></script>
 
 <script>
 /* =====================================================
