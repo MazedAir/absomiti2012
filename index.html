@@ -671,6 +671,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
 
 
 
+
 <!-- PUBLIC VISITOR COUNTER -->
 <section class="visitor-section" id="visitor-count">
   <div class="container visitor-wrap">
@@ -681,7 +682,7 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
       <p>আমাদের ব্যাচের বন্ধুদের অংশগ্রহণেই প্রাণবন্ত আমাদের এই ডিজিটাল মিলনমেলা। ❤️</p>
     </div>
 
-    <!-- প্রতিবার ওয়েবসাইট ভিজিট গণনা -->
+    <!-- Hidden Visit Tracker -->
     <div class="counterapi"
          ns="ab-somiti-2012"
          action="view"
@@ -689,91 +690,111 @@ footer p{font-size:13px;color:#d4e1f5;line-height:1.8}
          invisible="true"
          noCss="true"></div>
 
-    <div class="visitor-grid">
+    <div class="visitor-card visitor-compact reveal">
 
-      <!-- TOTAL UNIQUE VISITORS -->
-      <div class="visitor-card reveal">
+      <div class="visitor-stat">
         <div class="visitor-icon">👥</div>
         <div class="visitor-number">
-          <div class="counterapi"
-               ns="ab-somiti-2012"
-               action="view"
-               key="any"
-               timeline="total"
-               unique="true"
-               readOnly="true"
-               noCss="true"
-               noIcon="true"
-               noLink="true">লোড হচ্ছে...</div>
+          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="total" unique="true" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
         </div>
         <div class="visitor-label">সর্বমোট উপস্থিতি</div>
-        <div class="visitor-note">শুরু থেকে এখন পর্যন্ত</div>
       </div>
 
-      <!-- LAST 24 HOURS UNIQUE -->
-      <div class="visitor-card reveal">
+      <div class="visitor-divider"></div>
+
+      <div class="visitor-stat">
         <div class="visitor-icon">📅</div>
         <div class="visitor-number">
-          <div class="counterapi"
-               ns="ab-somiti-2012"
-               action="view"
-               key="any"
-               timeline="24h"
-               unique="true"
-               readOnly="true"
-               noCss="true"
-               noIcon="true"
-               noLink="true">লোড হচ্ছে...</div>
+          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="24h" unique="true" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
         </div>
-        <div class="visitor-label">গত ২৪ ঘণ্টায় উপস্থিতি</div>
-        <div class="visitor-note">গত ২৪ ঘণ্টার আলাদা ভিজিটর</div>
+        <div class="visitor-label">গত ২৪ ঘণ্টা</div>
       </div>
 
-      <!-- LAST 30 MINUTES UNIQUE -->
-      <div class="visitor-card reveal">
+      <div class="visitor-divider"></div>
+
+      <div class="visitor-stat">
         <div class="visitor-icon">🟢</div>
         <div class="visitor-number">
-          <div class="counterapi"
-               ns="ab-somiti-2012"
-               action="view"
-               key="any"
-               timeline="30m"
-               unique="true"
-               readOnly="true"
-               noCss="true"
-               noIcon="true"
-               noLink="true">লোড হচ্ছে...</div>
+          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="30m" unique="true" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
         </div>
-        <div class="visitor-label">সাম্প্রতিক সক্রিয় বন্ধু</div>
-        <div class="visitor-note">গত ৩০ মিনিটের আলাদা ভিজিটর</div>
+        <div class="visitor-label">আলাদা সক্রিয় বন্ধু</div>
       </div>
 
-      <!-- LAST 30 MINUTES ALL VISITS -->
-      <div class="visitor-card reveal">
+      <div class="visitor-divider"></div>
+
+      <div class="visitor-stat">
         <div class="visitor-icon">🔄</div>
         <div class="visitor-number">
-          <div class="counterapi"
-               ns="ab-somiti-2012"
-               action="view"
-               key="any"
-               timeline="30m"
-               readOnly="true"
-               noCss="true"
-               noIcon="true"
-               noLink="true">লোড হচ্ছে...</div>
+          <div class="counterapi" ns="ab-somiti-2012" action="view" key="any" timeline="30m" readOnly="true" noCss="true" noIcon="true" noLink="true">লোড হচ্ছে...</div>
         </div>
-        <div class="visitor-label">বারবার ওয়েবসাইট ভিজিট</div>
-        <div class="visitor-note">গত ৩০ মিনিটের মোট ভিজিট</div>
+        <div class="visitor-label">মোট ভিজিট (৩০ মিনিট)</div>
       </div>
 
     </div>
 
-    <div class="visitor-note" style="text-align:center;margin-top:14px">
-      ভিজিটর পরিসংখ্যান CounterAPI-এর মাধ্যমে গণনা করা হয়।
+    <div class="visitor-note" style="text-align:center;margin-top:12px">
+      আমাদের বন্ধুদের ওয়েবসাইটে অংশগ্রহণের পরিসংখ্যান ❤️
     </div>
 
   </div>
 </section>
+
+<style>
+.visitor-compact {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.visitor-stat {
+  min-width: 0;
+}
+
+.visitor-stat .visitor-icon {
+  font-size: 23px;
+  margin-bottom: 5px;
+}
+
+.visitor-stat .visitor-number {
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.visitor-stat .visitor-label {
+  font-size: 12px;
+  margin-top: 5px;
+  line-height: 1.4;
+}
+
+.visitor-divider {
+  width: 1px;
+  height: 48px;
+  background: var(--border, #ddd);
+  justify-self: center;
+}
+
+@media (max-width: 600px) {
+  .visitor-compact {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 18px;
+    padding: 16px 8px;
+  }
+
+  .visitor-divider {
+    display: none;
+  }
+
+  .visitor-stat .visitor-number {
+    font-size: 22px;
+  }
+}
+</style>
 
 
 <!-- CONTACT -->
